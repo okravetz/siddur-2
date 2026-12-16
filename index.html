@@ -14,6 +14,11 @@
     <header class="topbar">
       <a class="home" href="#/" aria-label="Home">⌂</a>
       <nav id="crumbs" dir="rtl"></nav>
+      <button id="toc-btn" aria-label="Jump to a section" hidden>
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01" />
+        </svg>
+      </button>
       <button id="settings-btn" aria-label="Settings">
         <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="12" cy="12" r="3" />
@@ -28,7 +33,17 @@
       Texts from <a href="https://www.sefaria.org" target="_blank" rel="noopener">Sefaria</a>, under their respective licenses.
     </footer>
 
-    <dialog id="settings" aria-labelledby="settings-title">
+    <dialog id="toc" class="sheet" aria-labelledby="toc-title">
+      <form method="dialog">
+        <header class="sheet-head">
+          <h2 id="toc-title">Jump to</h2>
+          <button value="close" class="done">Close</button>
+        </header>
+        <ul class="toc-list"></ul>
+      </form>
+    </dialog>
+
+    <dialog id="settings" class="sheet" aria-labelledby="settings-title">
       <form method="dialog">
         <header class="sheet-head">
           <h2 id="settings-title">Settings</h2>

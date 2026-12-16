@@ -107,6 +107,9 @@ function setCrumbs(chain: SchemaNode[], path: string[]) {
     const href = i === 0 && path[0] === settings.nusach ? '#/' : hashFor('browse', path.slice(0, i + 1));
     crumbsEl.append(last ? h('span', {}, label) : h('a', { href }, label));
   });
+  // The bar scrolls when the trail is long: show its end (the current page), which in RTL is the far left.
+  // Wait a frame: the top bar's buttons may still change width after this.
+  requestAnimationFrame(() => (crumbsEl.scrollLeft = -crumbsEl.scrollWidth));
 }
 
 function showError(msg: string, retry?: () => void) {
@@ -125,12 +128,10 @@ function showError(msg: string, retry?: () => void) {
 function homeView() {
   const book = settings.nusach;
   const parts: Node[] = [];
-  const last = localStorage.getItem('siddur.lastRead');
-  if (last) {
-    const path = JSON.parse(last) as string[];
-    if (path[0] === book && path.length > 1) {
-      parts.push(h('a', { class: 'resume', href: hashFor('read', path) }, 'Continue: ', h('span', {}, path.slice(1).join(' › '))));
-    }
+  const last = getLastRead();
+  if (last && last.path[0] === book && last.path.length > 1) {
+    const where = [...last.path.slice(1), ...(last.at ?? [])].join(' › ');
+    parts.push(h('a', { class: 'resume', href: readHref(last.path, last.at) }, 'Continue: ', h('span', {}, where)));
   }
   const groups = HOME[book];
   if (!groups) return browseView([book], parts);
@@ -208,7 +209,7 @@ async function browseView(path: string[], before: Node[] = []) {
       row.append(
         h(
           'a',
-          { href: hashFor('read', path) + '?at=' + encodeURIComponent(child.title) },
+          { href: readHref(path, [child.title]) },
           h('span', { class: 'he' }, child.heTitle),
           h('span', { class: 'en' }, child.title),
         ),
@@ -233,9 +234,48 @@ function collectLeaves(chain: SchemaNode[], depth = 0, out: Leaf[] = []): Leaf[]
   return out;
 }
 
+// ---------- reader ----------
+
+/** Where you were reading: the section opened, and the heading you'd reached inside it. */
+interface LastRead {
+  path: string[];
+  at?: string[]; // titles from the opened section down to a heading inside it
+}
+const LAST_READ_KEY = 'siddur.lastRead';
+
+function getLastRead(): LastRead | null {
+  try {
+    const v = JSON.parse(localStorage.getItem(LAST_READ_KEY) ?? 'null');
+    if (Array.isArray(v)) return { path: v }; // older format: just the path
+    return v?.path ? v : null;
+  } catch {
+    return null;
+  }
+}
+
+function readHref(path: string[], at?: string[]) {
+  return hashFor('read', path) + (at?.length ? '?at=' + at.map(encodeURIComponent).join('/') : '');
+}
+
+/** One heading in the open reader, for the jump menu and for remembering your place. */
+interface TocEntry {
+  el: HTMLElement; // the heading (group) or the section (prayer)
+  sub: string[]; // titles from the opened section down to this heading
+  level: number; // indentation in the jump menu
+  he: string;
+  en: string;
+}
+
+interface ReaderState {
+  path: string[];
+  toc: TocEntry[];
+}
+let reader: ReaderState | null = null;
 let readerObserver: IntersectionObserver | null = null;
 
-async function readView(path: string[], at?: string) {
+const tocBtn = document.getElementById('toc-btn') as HTMLButtonElement;
+
+async function readView(path: string[], at?: string[]) {
   app.replaceChildren(h('p', { class: 'loading' }, 'Loading…'));
   let root: SchemaNode;
   try {
@@ -248,12 +288,11 @@ async function readView(path: string[], at?: string) {
   const node = chain[chain.length - 1];
   setCrumbs(chain, path);
   document.title = node.title;
-  localStorage.setItem('siddur.lastRead', JSON.stringify(path));
 
   const leaves = collectLeaves(chain);
   const article = h('article', { class: 'reader' });
+  const toc: TocEntry[] = [];
   let lastHeadings: SchemaNode[] = [];
-  let target: HTMLElement | null = null;
 
   for (const leaf of leaves) {
     // Emit a heading for each intermediate group we enter (e.g. "Korbanot").
@@ -262,9 +301,9 @@ async function readView(path: string[], at?: string) {
     groups.forEach((g, i) => {
       if (diverged || lastHeadings[i] !== g) {
         diverged = true;
-        article.append(
-          h('h2', { class: `group level-${i}` }, h('span', { class: 'he' }, g.heTitle), h('span', { class: 'en' }, g.title)),
-        );
+        const el = h('h2', { class: `group level-${i}` }, h('span', { class: 'he' }, g.heTitle), h('span', { class: 'en' }, g.title));
+        article.append(el);
+        toc.push({ el, sub: groups.slice(0, i + 1).map((n) => n.title), level: i, he: g.heTitle, en: g.title });
       }
     });
     lastHeadings = groups;
@@ -273,13 +312,21 @@ async function readView(path: string[], at?: string) {
     const section = h('section', { class: 'leaf', 'data-ref': refFor(leaf.chain) });
     if (leaf.depth > 0) {
       section.append(h('h3', {}, h('span', { class: 'he' }, leafNode.heTitle), h('span', { class: 'en' }, leafNode.title)));
+      toc.push({
+        el: section,
+        sub: leaf.chain.slice(chain.length).map((n) => n.title),
+        level: groups.length,
+        he: leafNode.heTitle,
+        en: leafNode.title,
+      });
     }
     section.append(h('div', { class: 'body pending' }, h('p', { class: 'loading' }, '…')));
-    if (at && leaf.chain[chain.length]?.title === at && !target) target = section;
     article.append(section);
   }
 
   app.replaceChildren(article);
+  reader = { path, toc };
+  tocBtn.hidden = toc.length < 2;
 
   readerObserver?.disconnect();
   readerObserver = new IntersectionObserver(
@@ -294,16 +341,92 @@ async function readView(path: string[], at?: string) {
   );
   article.querySelectorAll<HTMLElement>('section.leaf').forEach((s) => readerObserver!.observe(s));
 
-  if (target) {
-    // Load the target and everything before it first, so the scroll position holds.
-    const sections = [...article.querySelectorAll<HTMLElement>('section.leaf')];
-    const idx = sections.indexOf(target);
-    await Promise.all(sections.slice(Math.max(0, idx - 2), idx + 1).map(loadLeaf));
-    target.scrollIntoView();
-  } else {
-    window.scrollTo(0, 0);
+  // Open at the requested heading: an exact match, or the deepest heading on the way to it.
+  let target: TocEntry | undefined;
+  if (at?.length) {
+    for (let n = at.length; n > 0 && !target; n--) {
+      target = toc.find((e) => e.sub.length === n && e.sub.every((t, i) => t === at[i]));
+    }
   }
+  if (target) await jumpTo(target);
+  else window.scrollTo(0, 0);
+  saveReadingPosition(true);
 }
+
+/** Scroll to a heading. Text above it loads later; loadLeaf keeps the view steady when it does. */
+async function jumpTo(entry: TocEntry) {
+  const section = entry.el.matches('section.leaf') ? entry.el : (entry.el.nextElementSibling as HTMLElement | null);
+  if (section?.matches('section.leaf')) await loadLeaf(section);
+  entry.el.scrollIntoView();
+}
+
+/** The last heading at or above the top of the screen. */
+function currentTocEntry(): TocEntry | undefined {
+  if (!reader) return;
+  const line = (document.querySelector('.topbar') as HTMLElement).offsetHeight + 8;
+  let cur: TocEntry | undefined;
+  for (const e of reader.toc) {
+    if (e.el.getBoundingClientRect().top <= line) cur = e;
+    else break;
+  }
+  return cur;
+}
+
+let lastSavedAt = '';
+function saveReadingPosition(force = false) {
+  if (!reader) return;
+  const at = currentTocEntry()?.sub;
+  const key = JSON.stringify(at ?? []);
+  if (!force && key === lastSavedAt) return;
+  lastSavedAt = key;
+  const v: LastRead = { path: reader.path, at };
+  localStorage.setItem(LAST_READ_KEY, JSON.stringify(v));
+}
+
+let scrollQueued = false;
+window.addEventListener(
+  'scroll',
+  () => {
+    if (scrollQueued || !reader) return;
+    scrollQueued = true;
+    requestAnimationFrame(() => {
+      scrollQueued = false;
+      saveReadingPosition();
+    });
+  },
+  { passive: true },
+);
+
+function initTocPanel() {
+  const dialog = document.getElementById('toc') as HTMLDialogElement;
+  const list = dialog.querySelector<HTMLElement>('.toc-list')!;
+  dialog.addEventListener('click', (e) => {
+    if (e.target === dialog) dialog.close();
+  });
+  tocBtn.onclick = () => {
+    if (!reader) return;
+    const current = currentTocEntry() ?? reader.toc[0];
+    list.replaceChildren();
+    let currentLi: HTMLElement | null = null;
+    for (const entry of reader.toc) {
+      const btn = h('button', { type: 'button', class: `toc-item level-${Math.min(entry.level, 3)}` }, h('span', { class: 'he' }, entry.he), h('span', { class: 'en' }, entry.en));
+      btn.onclick = () => {
+        dialog.close();
+        jumpTo(entry);
+      };
+      const li = h('li', {}, btn);
+      if (entry === current) {
+        li.classList.add('current');
+        btn.setAttribute('aria-current', 'true');
+        currentLi = li;
+      }
+      list.append(li);
+    }
+    dialog.showModal();
+    (currentLi as HTMLElement | null)?.scrollIntoView({ block: 'center' });
+  };
+}
+initTocPanel();
 
 async function loadLeaf(section: HTMLElement) {
   const body = section.querySelector<HTMLElement>('.body')!;
@@ -323,7 +446,12 @@ async function loadLeaf(section: HTMLElement) {
       frag.append(row);
     }
     if (!rows) frag.append(h('p', { class: 'empty' }, 'No text available.'));
+    // If this section is above the screen, growing it would push what you're reading down.
+    // Compensate, so the view stays put (browsers' own scroll anchoring isn't reliable on iOS).
+    const above = section.getBoundingClientRect().top < 0;
+    const before = section.offsetHeight;
     body.replaceChildren(frag);
+    if (above) window.scrollBy(0, section.offsetHeight - before);
   } catch (e) {
     const b = h('button', {}, 'Retry');
     b.onclick = () => {
@@ -393,7 +521,11 @@ function route() {
   const [pathPart, query = ''] = raw.split('?');
   const [mode, ...segs] = pathPart.split('/').filter(Boolean);
   const path = segs.map(decodeURIComponent);
-  const at = new URLSearchParams(query).get('at') ?? undefined;
+  // `at` is a '/'-separated list of encoded titles; read it raw so a '/' inside a title survives.
+  const atRaw = /(?:^|&)at=([^&]*)/.exec(query)?.[1];
+  const at = atRaw ? atRaw.split('/').map(decodeURIComponent) : undefined;
+  reader = null;
+  tocBtn.hidden = true;
   if (mode === 'browse' && path.length) browseView(path);
   else if (mode === 'read' && path.length) readView(path, at);
   else homeView();
