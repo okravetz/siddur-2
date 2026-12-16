@@ -1,0 +1,35 @@
+# Siddur
+
+A siddur reader as an installable web app (PWA), using texts from [Sefaria](https://www.sefaria.org).
+
+## What it does today
+
+- Browse Siddur Ashkenaz, Sefard, and Edot HaMizrach by Sefaria's table of contents.
+- Read a whole service (e.g. weekday Shacharit) as one continuous scroll; sections load as you approach them.
+- Hebrew, English, or both (side by side on wide screens); adjustable text size; light/dark/auto theme.
+- Works offline for anything you've already opened (Sefaria responses are cached by the service worker).
+- "Continue" link on the home screen returns to the last section you read.
+
+## Develop
+
+```bash
+npm install
+npm run dev
+```
+
+`npm run build` type-checks and writes the static site to `dist/`.
+
+## Deploy
+
+Pushing to `main` runs `.github/workflows/deploy.yml`, which builds and publishes to GitHub Pages.
+One-time setup: in the repo's **Settings → Pages**, set **Source** to **GitHub Actions**.
+
+## Install on a phone
+
+- **iOS (Safari):** Share → Add to Home Screen.
+- **Android (Chrome):** menu → Install app.
+
+## Texts
+
+All liturgical text and translations come from Sefaria's public API and remain under their original licenses
+(e.g. the Metsudah Siddur text and translation in Siddur Ashkenaz).
