@@ -10,19 +10,33 @@ registerSW({ immediate: true });
 
 type Lang = 'he' | 'en' | 'both';
 type Theme = 'auto' | 'light' | 'dark';
+type Region = 'diaspora' | 'israel';
 interface Settings {
+  nusach: string; // a Sefaria book title from BOOKS
+  region: Region;
   lang: Lang;
   fontScale: number;
   theme: Theme;
 }
 
+// ---------- siddurim on offer ----------
+
+const BOOKS = [
+  { title: 'Siddur Ashkenaz', he: 'אשכנז', en: 'Ashkenaz' },
+  { title: 'Siddur Sefard', he: 'ספרד', en: 'Sefard' },
+  { title: 'Siddur Edot HaMizrach', he: 'עדות המזרח', en: 'Edot HaMizrach' },
+];
+
 const SETTINGS_KEY = 'siddur.settings';
 const settings: Settings = {
+  nusach: BOOKS[0].title,
+  region: 'diaspora',
   lang: 'he',
   fontScale: 1,
   theme: 'auto',
   ...JSON.parse(localStorage.getItem(SETTINGS_KEY) ?? '{}'),
 };
+if (!BOOKS.some((b) => b.title === settings.nusach)) settings.nusach = BOOKS[0].title;
 
 function applySettings() {
   const root = document.documentElement;
@@ -32,14 +46,6 @@ function applySettings() {
   localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings));
 }
 applySettings();
-
-// ---------- siddurim on offer ----------
-
-const BOOKS = [
-  { title: 'Siddur Ashkenaz', he: 'סידור אשכנז', note: 'Metsudah (1981)' },
-  { title: 'Siddur Sefard', he: 'סידור ספרד', note: 'Nusach Sefard' },
-  { title: 'Siddur Edot HaMizrach', he: 'סידור עדות המזרח', note: 'Edot HaMizrach' },
-];
 
 // ---------- helpers ----------
 
@@ -94,7 +100,8 @@ function setCrumbs(chain: SchemaNode[], path: string[]) {
     if (i > 0) crumbsEl.append(h('span', { class: 'sep' }, '‹'));
     const last = i === chain.length - 1;
     const label = n.heTitle || n.title;
-    crumbsEl.append(last ? h('span', {}, label) : h('a', { href: hashFor('browse', path.slice(0, i + 1)) }, label));
+    const href = i === 0 && path[0] === settings.nusach ? '#/' : hashFor('browse', path.slice(0, i + 1));
+    crumbsEl.append(last ? h('span', {}, label) : h('a', { href }, label));
   });
 }
 
@@ -110,32 +117,27 @@ function showError(msg: string, retry?: () => void) {
 
 // ---------- views ----------
 
+/** Home: the chosen nusach's table of contents, with a link back to where you left off. */
 function homeView() {
-  crumbsEl.replaceChildren(h('span', {}, 'סידור'));
-  document.title = 'Siddur';
-  const last = localStorage.getItem('siddur.lastRead');
-  const list = h('ul', { class: 'nav-list' });
-  for (const b of BOOKS) {
-    list.append(
-      h('li', {}, h('a', { href: hashFor('browse', [b.title]) }, h('span', { class: 'he' }, b.he), h('span', { class: 'en' }, b.title), h('span', { class: 'note' }, b.note))),
-    );
-  }
+  const book = settings.nusach;
   const parts: Node[] = [];
+  const last = localStorage.getItem('siddur.lastRead');
   if (last) {
     const path = JSON.parse(last) as string[];
-    parts.push(h('a', { class: 'resume', href: hashFor('read', path) }, 'Continue: ', h('span', {}, path.slice(1).join(' › '))));
+    if (path[0] === book && path.length > 1) {
+      parts.push(h('a', { class: 'resume', href: hashFor('read', path) }, 'Continue: ', h('span', {}, path.slice(1).join(' › '))));
+    }
   }
-  parts.push(list);
-  app.replaceChildren(...parts);
+  return browseView([book], parts);
 }
 
-async function browseView(path: string[]) {
+async function browseView(path: string[], before: Node[] = []) {
   app.replaceChildren(h('p', { class: 'loading' }, 'Loading…'));
   let root: SchemaNode;
   try {
     root = await getIndex(path[0]);
   } catch (e) {
-    return showError(`Couldn't load the table of contents. ${(e as Error).message}`, () => browseView(path));
+    return showError(`Couldn't load the table of contents. ${(e as Error).message}`, () => browseView(path, before));
   }
   const chain = resolvePath(root, path.slice(1));
   if (!chain) return showError('That section was not found.');
@@ -166,7 +168,7 @@ async function browseView(path: string[]) {
     }
     list.append(row);
   }
-  app.replaceChildren(list);
+  app.replaceChildren(...before, list);
 }
 
 interface Leaf {
@@ -291,15 +293,29 @@ function initSettingsPanel() {
     if (e.target === dialog) dialog.close();
   });
 
-  const bindRadios = (name: 'lang' | 'theme') => {
+  // Nusach choices come from BOOKS.
+  const nusachSet = dialog.querySelector<HTMLElement>('[data-group=nusach]')!;
+  for (const b of BOOKS) {
+    nusachSet.append(
+      h('label', {}, h('input', { type: 'radio', name: 'nusach', value: b.title }), ' ', h('span', { lang: 'he' }, b.he), ' ', h('span', { class: 'hint' }, b.en)),
+    );
+  }
+
+  const bindRadios = (name: 'nusach' | 'region' | 'lang' | 'theme', onChange?: () => void) => {
     dialog.querySelectorAll<HTMLInputElement>(`input[name=${name}]`).forEach((r) => {
       r.checked = r.value === settings[name];
       r.onchange = () => {
         (settings as any)[name] = r.value;
         applySettings();
+        onChange?.();
       };
     });
   };
+  bindRadios('nusach', () => {
+    // The home screen shows the chosen nusach: refresh it if that's where we are.
+    if (!location.hash || location.hash === '#/') route();
+  });
+  bindRadios('region');
   bindRadios('lang');
   bindRadios('theme');
 

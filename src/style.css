@@ -292,39 +292,100 @@ button {
 
 /* ---------- settings ---------- */
 
-dialog {
-  width: min(24rem, calc(100vw - 2rem));
+dialog#settings {
+  width: min(28rem, 100vw);
+  max-height: min(90dvh, 44rem);
+  margin: auto auto 0;
+  padding: 0;
   border: 1px solid var(--line);
-  border-radius: 0.8rem;
+  border-radius: 1rem 1rem 0 0;
   background: var(--card);
   color: var(--fg);
-  padding: 1.25rem;
+}
+@media (min-width: 40rem) {
+  dialog#settings {
+    margin: auto;
+    border-radius: 1rem;
+  }
 }
 dialog::backdrop {
   background: rgb(0 0 0 / 0.35);
 }
-dialog h2 {
-  margin: 0 0 0.75rem;
+dialog form {
+  padding: 0 1.25rem calc(env(safe-area-inset-bottom) + 1.25rem);
+}
+.sheet-head {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 -1.25rem;
+  padding: 0.9rem 1.25rem 0.7rem;
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+}
+.sheet-head h2 {
+  margin: 0;
   font-size: 1.1rem;
+}
+.sheet-head .done {
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font-weight: 600;
+  padding: 0.3rem 0;
+}
+dialog section {
+  padding-top: 1rem;
+}
+dialog section + section {
+  border-top: 1px solid var(--line);
+  margin-top: 0.25rem;
+}
+dialog h3 {
+  margin: 0 0 0.75rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
 }
 dialog fieldset {
   border: 0;
   padding: 0;
-  margin: 0 0 1rem;
+  margin: 0 0 1.1rem;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem;
+  gap: 0.6rem 1.1rem;
 }
 dialog legend {
   width: 100%;
-  margin-bottom: 0.4rem;
-  font-size: 0.85rem;
+  margin-bottom: 0.45rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+dialog fieldset[data-group='nusach'] {
+  flex-direction: column;
+}
+dialog label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2rem;
+}
+dialog label [lang='he'] {
+  font-family: var(--he-font);
+  font-size: 1.15rem;
+}
+.hint {
   color: var(--muted);
+  font-size: 0.8rem;
+}
+dialog p.hint {
+  width: 100%;
+  margin: 0;
 }
 dialog input[type='range'] {
-  width: 100%;
-}
-dialog form > button {
   width: 100%;
 }
 
