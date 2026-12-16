@@ -179,7 +179,11 @@ h2.home-group {
 h2.home-group:first-of-type {
   margin-top: 0.5rem;
 }
+h2.home-group .en {
+  order: 1;
+}
 h2.home-group .he {
+  order: 2;
   font-family: var(--he-font);
   font-size: 1.25em;
   direction: rtl;
