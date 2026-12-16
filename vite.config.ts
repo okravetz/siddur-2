@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
-// BASE_PATH is set by the GitHub Pages workflow (e.g. "/siddur-2/").
+// Served from the domain root. Set BASE_PATH (e.g. "/siddur/") to host under a subpath.
 const base = process.env.BASE_PATH ?? '/';
 
 export default defineConfig({

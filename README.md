@@ -21,8 +21,8 @@ npm run dev
 
 ## Deploy
 
-Pushing to `main` runs `.github/workflows/deploy.yml`, which builds and publishes to GitHub Pages.
-One-time setup: in the repo's **Settings → Pages**, set **Source** to **GitHub Actions**.
+Hosted on Vercel, connected to this repo: every push to `main` deploys to production, and other branches
+and PRs get preview URLs. Vercel detects Vite automatically (`npm run build`, output `dist/`).
 
 ## Install on a phone
 
