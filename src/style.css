@@ -164,6 +164,45 @@ main {
   color: var(--fg);
 }
 
+h2.home-group {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin: 1.75rem 0 0.25rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 2px solid var(--accent);
+  color: var(--accent);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+h2.home-group:first-of-type {
+  margin-top: 0.5rem;
+}
+h2.home-group .he {
+  font-family: var(--he-font);
+  font-size: 1.25em;
+  direction: rtl;
+}
+.all-sections {
+  display: block;
+  margin-top: 1.5rem;
+  padding: 0.8rem;
+  text-align: center;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  text-decoration: none;
+}
+.nav-list li.learning > a:first-child::after {
+  content: 'learning';
+  order: 4;
+  font-size: 0.7rem;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.05rem 0.5rem;
+}
+
 /* ---------- reader ---------- */
 
 .reader h2.group,
