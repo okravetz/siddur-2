@@ -33,3 +33,9 @@ and PRs get preview URLs. Vercel detects Vite automatically (`npm run build`, ou
 
 All liturgical text and translations come from Sefaria's public API and remain under their original licenses
 (e.g. the Metsudah Siddur text and translation in Siddur Ashkenaz).
+
+## Plan
+
+Tracked in GitHub: [milestones](https://github.com/okravetz/siddur-2/milestones) are phases,
+[issues](https://github.com/okravetz/siddur-2/issues) are tasks, and the `backlog` label holds unscheduled ideas.
+Decisions so far are recorded in [#2](https://github.com/okravetz/siddur-2/issues/2).
