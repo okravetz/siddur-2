@@ -184,6 +184,8 @@ h2.home-group .en {
 }
 h2.home-group .he {
   order: 2;
+  margin-left: auto;
+  text-align: right;
   font-family: var(--he-font);
   font-size: 1.25em;
   direction: rtl;
@@ -235,6 +237,9 @@ h2.home-group .he {
 .reader h2 .he,
 .reader h3 .he {
   order: 2;
+  /* Push Hebrew to the right edge even when the English is hidden (Hebrew-only mode). */
+  margin-left: auto;
+  text-align: right;
   font-family: var(--he-font);
   font-size: 1.3em;
   direction: rtl;
