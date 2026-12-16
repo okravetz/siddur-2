@@ -3,6 +3,7 @@ import '@fontsource/frank-ruhl-libre/hebrew-700.css';
 import './style.css';
 import { registerSW } from 'virtual:pwa-register';
 import { getIndex, getText, refFor, resolvePath, type SchemaNode } from './sefaria';
+import { HOME, isLearningOnly, type HomeGroup } from './weekday';
 
 registerSW({ immediate: true });
 
@@ -17,6 +18,8 @@ interface Settings {
   lang: Lang;
   fontScale: number;
   theme: Theme;
+  /** Show Shabbat & Yom Tov-only sections, for learning. */
+  showLearning: boolean;
 }
 
 // ---------- siddurim on offer ----------
@@ -34,6 +37,7 @@ const settings: Settings = {
   lang: 'he',
   fontScale: 1,
   theme: 'auto',
+  showLearning: false,
   ...JSON.parse(localStorage.getItem(SETTINGS_KEY) ?? '{}'),
 };
 if (!BOOKS.some((b) => b.title === settings.nusach)) settings.nusach = BOOKS[0].title;
@@ -117,7 +121,7 @@ function showError(msg: string, retry?: () => void) {
 
 // ---------- views ----------
 
-/** Home: the chosen nusach's table of contents, with a link back to where you left off. */
+/** Home: the chosen nusach's weekday prayers, with a link back to where you left off. */
 function homeView() {
   const book = settings.nusach;
   const parts: Node[] = [];
@@ -128,7 +132,49 @@ function homeView() {
       parts.push(h('a', { class: 'resume', href: hashFor('read', path) }, 'Continue: ', h('span', {}, path.slice(1).join(' › '))));
     }
   }
-  return browseView([book], parts);
+  const groups = HOME[book];
+  if (!groups) return browseView([book], parts);
+  return curatedHome(book, groups, parts);
+}
+
+async function curatedHome(book: string, groups: HomeGroup[], before: Node[]) {
+  app.replaceChildren(h('p', { class: 'loading' }, 'Loading…'));
+  let root: SchemaNode;
+  try {
+    root = await getIndex(book);
+  } catch (e) {
+    return showError(`Couldn't load the table of contents. ${(e as Error).message}`, () => curatedHome(book, groups, before));
+  }
+  setCrumbs([root], [book]);
+  document.title = 'Siddur';
+
+  const out: Node[] = [...before];
+  for (const g of groups) {
+    if (g.learningOnly && !settings.showLearning) continue;
+    const list = h('ul', { class: 'nav-list' });
+    for (const item of g.items) {
+      const chain = resolvePath(root, item.path);
+      if (!chain) {
+        console.warn('Home item not found in Sefaria index:', item.path.join(' / '));
+        continue;
+      }
+      const node = chain[chain.length - 1];
+      const path = [book, ...item.path];
+      const open = item.open ?? 'read';
+      const row = h(
+        'li',
+        {},
+        h('a', { href: hashFor(open, path) }, h('span', { class: 'he' }, item.he ?? node.heTitle), h('span', { class: 'en' }, item.en ?? node.title)),
+      );
+      if (open === 'read' && node.nodes) {
+        row.append(h('a', { class: 'read-all', href: hashFor('browse', path), title: 'Show the sections' }, 'Contents'));
+      }
+      list.append(row);
+    }
+    out.push(h('h2', { class: 'home-group' }, h('span', { class: 'he' }, g.he), h('span', { class: 'en' }, g.en)), list);
+  }
+  out.push(h('a', { class: 'all-sections', href: hashFor('browse', [book]) }, 'All sections'));
+  app.replaceChildren(...out);
 }
 
 async function browseView(path: string[], before: Node[] = []) {
@@ -149,7 +195,9 @@ async function browseView(path: string[], before: Node[] = []) {
   const list = h('ul', { class: 'nav-list' });
   for (const child of node.nodes) {
     const childPath = [...path, child.title];
-    const row = h('li', {});
+    const learning = isLearningOnly(childPath);
+    if (learning && !settings.showLearning) continue;
+    const row = h('li', learning ? { class: 'learning' } : {});
     if (child.nodes) {
       row.append(
         h('a', { href: hashFor('browse', childPath) }, h('span', { class: 'he' }, child.heTitle), h('span', { class: 'en' }, child.title)),
@@ -178,6 +226,8 @@ interface Leaf {
 
 function collectLeaves(chain: SchemaNode[], depth = 0, out: Leaf[] = []): Leaf[] {
   const node = chain[chain.length - 1];
+  // Skip Shabbat/Yom Tov-only parts when reading a larger section, unless asked for.
+  if (depth > 0 && !settings.showLearning && isLearningOnly(chain.map((n) => n.title))) return out;
   if (!node.nodes) out.push({ chain, depth });
   else for (const c of node.nodes) collectLeaves([...chain, c], depth + 1, out);
   return out;
@@ -316,6 +366,14 @@ function initSettingsPanel() {
     if (!location.hash || location.hash === '#/') route();
   });
   bindRadios('region');
+
+  const learning = dialog.querySelector<HTMLInputElement>('input[name=showLearning]')!;
+  learning.checked = settings.showLearning;
+  learning.onchange = () => {
+    settings.showLearning = learning.checked;
+    applySettings();
+    route(); // re-render so sections appear or disappear
+  };
   bindRadios('lang');
   bindRadios('theme');
 
