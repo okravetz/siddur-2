@@ -126,9 +126,10 @@ const noteMarker = (label: string, cls = '') =>
 /**
  * An instruction: a Hebrew segment that is all small print (e.g. "ואומר החזן חצי קדיש:").
  * Some optional prayers (נחם, עננו, מודים דרבנן) are also printed small, but they are
- * vocalized, so anything with niqqud stays. Lines ending in ":" introduce the text after
- * them ("בקיץ:", "קהל וחזן:", "בראש חדש ובחול המועד אומרים זה:"): they say when or by whom
- * it is said, so they stay too. What's left is mostly halachic notes and kavanot.
+ * vocalized throughout, while notes at most quote a vocalized word or two ("אם שכח לומר טַל
+ * וּמָטָר…"): so a segment with at least half its words vocalized stays. Lines ending in ":"
+ * introduce the text after them ("בקיץ:", "קהל וחזן:", "בראש חדש ובחול המועד אומרים זה:"):
+ * they say when or by whom it is said, so they stay too.
  */
 function isInstruction(he: HTMLElement): boolean {
   if (!he.querySelector('small')) return false;
@@ -136,9 +137,11 @@ function isInstruction(he: HTMLElement): boolean {
     (n) => (n as Element).tagName === 'SMALL' || (n as Element).tagName === 'BR' || !/[\p{L}\p{N}]/u.test(n.textContent ?? ''),
   );
   const text = he.textContent ?? '';
-  const vocalized = /[\u05B0-\u05BC\u05C1\u05C2\u05C7]/.test(text);
+  const words = text.split(/\s+/).filter((w) => /[\u05D0-\u05EA]/.test(w));
+  const vocalized = words.filter((w) => /[\u05B0-\u05BC\u05C1\u05C2\u05C7]/.test(w)).length;
+  const mostlyVocalized = words.length > 0 && vocalized / words.length >= 0.5;
   const introducesNext = /:\s*\)?\s*$/.test(text);
-  return allSmall && !vocalized && !introducesNext;
+  return allSmall && !mostlyVocalized && !introducesNext;
 }
 
 function setCrumbs(chain: SchemaNode[], path: string[]) {
