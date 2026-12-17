@@ -3,7 +3,7 @@
 How the app stores its own copy of the siddur text (phase 2, #8). It covers
 Siddur Ashkenaz, weekday only. Everything else keeps reading live from Sefaria.
 
-Status: **draft for review**. Decisions still open are listed at the end.
+Status: **agreed** (December 2026). The decisions are recorded at the end.
 
 ## What we're starting from
 
@@ -122,7 +122,7 @@ content/
 
 `tzibur` and `yachid` could be `when` conditions instead. A segment has exactly
 one kind, though, and making them kinds keeps `when` purely about the calendar.
-This is Decision 3 below.
+(Decision 3.)
 
 ### IDs
 
@@ -232,9 +232,13 @@ that runs into the text). The import flags those segments instead of guessing.
 - **Until phase 3:** with no calendar yet, every `when` counts as "unknown".
   Everything is shown with its label, as now.
 
-## Decisions to make
+## Decisions
 
-1. **File layout:** one file per Sefaria leaf (recommended above), or one per service?
-2. **IDs:** dotted English paths with numbers at import, renamed to readable names during labeling, as above?
-3. **Minyan-only text:** `tzibur`/`yachid` as kinds (above) or as `when` conditions?
-4. **Opinion variants:** use the same `alt`/`when` mechanism as calendar alternatives (above), instead of a separate `variants` field as in the first draft?
+Agreed in #8:
+
+1. **Files:** one file per Sefaria leaf, with a manifest.
+2. **IDs:** dotted English paths, numbered at import and renamed to readable
+   names during labeling. They freeze once anything refers to them.
+3. **Minyan-only text:** `tzibur` and `yachid` are kinds, not `when` conditions.
+4. **Opinion variants:** Gra and Rav Soloveitchik use the same `alt`/`when`
+   mechanism as calendar alternatives, with an `opinion` condition.
