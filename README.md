@@ -7,6 +7,7 @@ A siddur reader as an installable web app (PWA), using texts from [Sefaria](http
 - Browse Siddur Ashkenaz, Sefard, and Edot HaMizrach by Sefaria's table of contents.
 - Read a whole service (e.g. weekday Shacharit) as one continuous scroll; sections load as you approach them.
 - Hebrew, English, or both (side by side on wide screens); adjustable text size; light/dark/auto theme.
+- Choice of seven Hebrew fonts with full niqqud and t'amim (Ezra SIL by default).
 - Works offline for anything you've already opened (Sefaria responses are cached by the service worker).
 - "Continue" link on the home screen returns to the last section you read.
 
@@ -33,6 +34,11 @@ and PRs get preview URLs. Vercel detects Vite automatically (`npm run build`, ou
 
 All liturgical text and translations come from Sefaria's public API and remain under their original licenses
 (e.g. the Metsudah Siddur text and translation in Siddur Ashkenaz).
+
+## Fonts
+
+The Hebrew fonts come from the [Open Siddur Project's font list](https://opensiddur.org/help/fonts/). Sources, licences
+(SIL OFL 1.1 and GPL 2 with the font exception) and what was changed are in [public/fonts/README.md](public/fonts/README.md).
 
 ## Plan
 

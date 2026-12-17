@@ -1,9 +1,8 @@
-import '@fontsource/frank-ruhl-libre/hebrew-400.css';
-import '@fontsource/frank-ruhl-libre/hebrew-700.css';
 import './style.css';
 import { registerSW } from 'virtual:pwa-register';
 import { getIndex, getText, refFor, resolvePath, type SchemaNode } from './sefaria';
 import { HOME, isLearningOnly, type HomeGroup } from './weekday';
+import { DEFAULT_FONT, FONTS, fontStack } from './fonts';
 
 registerSW({ immediate: true });
 
@@ -17,6 +16,8 @@ interface Settings {
   region: Region;
   lang: Lang;
   fontScale: number;
+  /** Hebrew font id from FONTS. */
+  font: string;
   theme: Theme;
   /** Show Shabbat & Yom Tov-only sections, for learning. */
   showLearning: boolean;
@@ -36,17 +37,20 @@ const settings: Settings = {
   region: 'diaspora',
   lang: 'he',
   fontScale: 1,
+  font: DEFAULT_FONT,
   theme: 'auto',
   showLearning: false,
   ...JSON.parse(localStorage.getItem(SETTINGS_KEY) ?? '{}'),
 };
 if (!BOOKS.some((b) => b.title === settings.nusach)) settings.nusach = BOOKS[0].title;
+if (!FONTS.some((f) => f.id === settings.font)) settings.font = DEFAULT_FONT;
 
 function applySettings() {
   const root = document.documentElement;
   root.dataset.lang = settings.lang;
   root.dataset.theme = settings.theme;
   root.style.setProperty('--font-scale', String(settings.fontScale));
+  root.style.setProperty('--he-font', fontStack(settings.font));
   localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings));
 }
 applySettings();
@@ -479,7 +483,21 @@ function initSettingsPanel() {
     );
   }
 
-  const bindRadios = (name: 'nusach' | 'region' | 'lang' | 'theme', onChange?: () => void) => {
+  // Font choices come from FONTS, each shown in its own face.
+  const fontSet = dialog.querySelector<HTMLElement>('[data-group=font]')!;
+  for (const f of FONTS) {
+    fontSet.append(
+      h(
+        'label',
+        { class: 'font-choice' },
+        h('input', { type: 'radio', name: 'font', value: f.id }),
+        h('span', { class: 'font-sample', lang: 'he', dir: 'rtl', style: `font-family: ${fontStack(f.id)}` }, 'בָּרוּךְ אַתָּה יְהֹוָה'),
+        h('span', { class: 'font-name' }, f.name, ' ', h('span', { class: 'hint' }, f.note)),
+      ),
+    );
+  }
+
+  const bindRadios = (name: 'nusach' | 'region' | 'lang' | 'theme' | 'font', onChange?: () => void) => {
     dialog.querySelectorAll<HTMLInputElement>(`input[name=${name}]`).forEach((r) => {
       r.checked = r.value === settings[name];
       r.onchange = () => {
@@ -504,6 +522,7 @@ function initSettingsPanel() {
   };
   bindRadios('lang');
   bindRadios('theme');
+  bindRadios('font');
 
   const size = dialog.querySelector<HTMLInputElement>('input[name=size]')!;
   size.value = String(settings.fontScale);
