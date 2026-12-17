@@ -366,6 +366,46 @@ h2.home-group .he {
   color: var(--muted);
 }
 
+/* Footnote markers and notes */
+.fn-mark {
+  display: inline-block;
+  vertical-align: super;
+  margin: 0 0.1em;
+  padding: 0 0.35em;
+  min-width: 1.4em;
+  border: 1px solid var(--muted);
+  border-radius: 999px;
+  background: none;
+  color: var(--muted);
+  font: 600 0.62rem/1.4 var(--ui-font);
+  cursor: pointer;
+}
+.fn-mark[aria-expanded='true'] {
+  background: var(--muted);
+  color: var(--bg);
+}
+.seg .notes {
+  margin: 0.4rem 0 0;
+  padding: 0.5rem 0.75rem 0.5rem 1.9rem;
+  border-left: 2px solid var(--muted);
+  font-family: var(--en-font);
+  font-size: calc(0.9rem * var(--font-scale));
+  line-height: 1.5;
+  color: var(--muted);
+  grid-column: 1 / -1;
+}
+.seg .notes li + li {
+  margin-top: 0.3rem;
+}
+:root:not([data-lang='he']) .fn-mark.he-mark,
+:root[data-notes='hide'] .fn-mark,
+:root[data-notes='hide'] .seg .notes {
+  display: none;
+}
+:root[data-instructions='hide'] .seg.instruction {
+  display: none;
+}
+
 :root[data-lang='he'] .seg .en,
 :root[data-lang='he'] .reader h2 .en,
 :root[data-lang='he'] .reader h3 .en {
