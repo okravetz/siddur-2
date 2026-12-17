@@ -21,6 +21,10 @@ interface Settings {
   theme: Theme;
   /** Show Shabbat & Yom Tov-only sections, for learning. */
   showLearning: boolean;
+  /** Show instruction (rubric) segments. */
+  showInstructions: boolean;
+  /** Show footnote markers. */
+  showNotes: boolean;
 }
 
 // ---------- siddurim on offer ----------
@@ -40,6 +44,8 @@ const settings: Settings = {
   font: DEFAULT_FONT,
   theme: 'auto',
   showLearning: false,
+  showInstructions: true,
+  showNotes: true,
   ...JSON.parse(localStorage.getItem(SETTINGS_KEY) ?? '{}'),
 };
 if (!BOOKS.some((b) => b.title === settings.nusach)) settings.nusach = BOOKS[0].title;
@@ -49,6 +55,8 @@ function applySettings() {
   const root = document.documentElement;
   root.dataset.lang = settings.lang;
   root.dataset.theme = settings.theme;
+  root.dataset.instructions = settings.showInstructions ? 'show' : 'hide';
+  root.dataset.notes = settings.showNotes ? 'show' : 'hide';
   root.style.setProperty('--font-scale', String(settings.fontScale));
   root.style.setProperty('--he-font', fontStack(settings.font));
   localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings));
@@ -74,16 +82,26 @@ function h<K extends keyof HTMLElementTagNameMap>(
 const hashFor = (mode: 'browse' | 'read', path: string[]) =>
   '#/' + mode + '/' + path.map(encodeURIComponent).join('/');
 
-/** Sefaria text is HTML. Keep the presentational tags, drop everything else. */
+/**
+ * Sefaria text is HTML. Keep the presentational tags, drop everything else.
+ * Footnotes (`<sup class="footnote-marker">` + `<i class="footnote">`) become
+ * tap-to-show markers; their text is pushed onto `notes` when given, else dropped.
+ */
 const ALLOWED = new Set(['B', 'STRONG', 'I', 'EM', 'SMALL', 'BIG', 'BR', 'SPAN', 'SUP', 'SUB', 'U']);
-function sanitize(html: string): DocumentFragment {
+function sanitize(html: string, notes?: DocumentFragment[]): DocumentFragment {
   const tpl = document.createElement('template');
   tpl.innerHTML = html;
   const walk = (node: Node) => {
     for (const child of [...node.childNodes]) {
       if (child.nodeType === Node.ELEMENT_NODE) {
         const el = child as Element;
-        if (el.classList.contains('footnote') || el.classList.contains('footnote-marker')) {
+        if (el.classList.contains('footnote-marker')) {
+          if (notes) el.replaceWith(noteMarker(String(notes.length + 1)));
+          else el.remove();
+          continue;
+        }
+        if (el.classList.contains('footnote')) {
+          if (notes) notes.push(sanitize(el.innerHTML));
           el.remove();
           continue;
         }
@@ -100,6 +118,27 @@ function sanitize(html: string): DocumentFragment {
   };
   walk(tpl.content);
   return tpl.content;
+}
+
+const noteMarker = (label: string, cls = '') =>
+  h('button', { type: 'button', class: `fn-mark ${cls}`.trim(), 'aria-expanded': 'false', 'aria-label': `Note ${label}` }, label);
+
+/**
+ * An instruction: a Hebrew segment that is all small print (e.g. "ואומר החזן חצי קדיש:").
+ * Some optional prayers (נחם, עננו, מודים דרבנן) are also printed small, but they are
+ * vocalized, so anything with niqqud stays. Lines ending in ":" introduce the text after
+ * them ("בקיץ:", "קהל וחזן:", "בראש חדש ובחול המועד אומרים זה:"): they say when or by whom
+ * it is said, so they stay too. What's left is mostly halachic notes and kavanot.
+ */
+function isInstruction(he: HTMLElement): boolean {
+  if (!he.querySelector('small')) return false;
+  const allSmall = [...he.childNodes].every(
+    (n) => (n as Element).tagName === 'SMALL' || (n as Element).tagName === 'BR' || !/[\p{L}\p{N}]/u.test(n.textContent ?? ''),
+  );
+  const text = he.textContent ?? '';
+  const vocalized = /[\u05B0-\u05BC\u05C1\u05C2\u05C7]/.test(text);
+  const introducesNext = /:\s*\)?\s*$/.test(text);
+  return allSmall && !vocalized && !introducesNext;
 }
 
 function setCrumbs(chain: SchemaNode[], path: string[]) {
@@ -432,6 +471,15 @@ function initTocPanel() {
 }
 initTocPanel();
 
+// Note markers open and close their segment's notes.
+app.addEventListener('click', (e) => {
+  const mark = (e.target as Element).closest<HTMLElement>('.fn-mark');
+  const list = mark?.closest('.seg')?.querySelector<HTMLElement>('.notes');
+  if (!mark || !list) return;
+  list.hidden = !list.hidden;
+  mark.closest('.seg')!.querySelectorAll('.fn-mark').forEach((m) => m.setAttribute('aria-expanded', String(!list.hidden)));
+});
+
 async function loadLeaf(section: HTMLElement) {
   const body = section.querySelector<HTMLElement>('.body')!;
   if (!body.classList.contains('pending')) return;
@@ -445,8 +493,17 @@ async function loadLeaf(section: HTMLElement) {
       const he = h('p', { class: 'he', lang: 'he', dir: 'rtl' });
       he.append(sanitize(t.he[i] ?? ''));
       const en = h('p', { class: 'en', lang: 'en', dir: 'ltr' });
-      en.append(sanitize(t.en[i] ?? ''));
+      const notes: DocumentFragment[] = [];
+      en.append(sanitize(t.en[i] ?? '', notes));
       row.append(he, en);
+      if (isInstruction(he)) row.classList.add('instruction');
+      if (notes.length) {
+        // Notes are in English only; in Hebrew-only mode one marker at the end opens them all.
+        if (he.hasChildNodes()) he.append(' ', noteMarker('*', 'he-mark'));
+        const list = h('ol', { class: 'notes', lang: 'en', dir: 'ltr', hidden: '' });
+        for (const n of notes) list.append(h('li', {}, n));
+        row.append(list);
+      }
       frag.append(row);
     }
     if (!rows) frag.append(h('p', { class: 'empty' }, 'No text available.'));
@@ -520,6 +577,14 @@ function initSettingsPanel() {
     applySettings();
     route(); // re-render so sections appear or disappear
   };
+  for (const name of ['showInstructions', 'showNotes'] as const) {
+    const box = dialog.querySelector<HTMLInputElement>(`input[name=${name}]`)!;
+    box.checked = settings[name];
+    box.onchange = () => {
+      settings[name] = box.checked;
+      applySettings();
+    };
+  }
   bindRadios('lang');
   bindRadios('theme');
   bindRadios('font');

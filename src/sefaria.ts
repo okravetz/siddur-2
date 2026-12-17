@@ -77,7 +77,7 @@ const textCache = new Map<string, Promise<LeafText>>();
 export function getText(ref: string): Promise<LeafText> {
   let p = textCache.get(ref);
   if (!p) {
-    const url = `${API}/v3/texts/${encodeURIComponent(ref)}?version=hebrew&version=english&return_format=strip_only_footnotes`;
+    const url = `${API}/v3/texts/${encodeURIComponent(ref)}?version=hebrew&version=english&return_format=default`;
     p = fetchJson(url).then((d) => {
       const out: LeafText = { he: [], en: [] };
       for (const v of d.versions ?? []) {
