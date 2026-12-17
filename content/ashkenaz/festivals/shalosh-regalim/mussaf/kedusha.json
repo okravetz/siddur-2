@@ -1,0 +1,31 @@
+{
+  "id": "festivals.shalosh-regalim.mussaf.kedusha",
+  "title": {"he":"קדושה","en":"Kedusha"},
+  "source": {"ref":"Siddur Ashkenaz, Festivals, Shalosh Regalim, Mussaf, Kedusha","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"}},
+  "segments": [
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.1","he":"ליו\"ט ולהושע\"ר:","en":"","src":0},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.2","he":"נַעֲרִיצְךָ וְנַקְדִישְׁךָ כְּסוד שיחַ שרְפֵי קדֶשׁ הַמַּקְדִּישִׁים שִׁמְךָ בַּקּדֶשׁ כַּכָּתוּב עַל יַד נְבִיאֶךָ. וְקָרָא זֶה אֶל זֶה וְאָמַר:","en":"","src":1},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.3","he":"קו\"ח - קָדושׁ קָדושׁ קָדושׁ ה' צְבָאות מְלא כָל הָאָרֶץ כְּבודו:","en":"","src":2},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.4","he":"חזן - כְּבודו מָלֵא עולָם. מְשָׁרְתָיו שׁואֲלִים זֶה לָזֶה אַיֵּה מְקום כְּבודו. לְעֻמָּתָם בָּרוּךְ יאמֵרוּ:","en":"","src":3},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.5","he":"קו\"ח - בָּרוּךְ כְּבוד ה' מִמְּקומו:","en":"","src":4},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.6","he":"חזן - מִמְּקומו הוּא יִפֶן בְּרַחֲמִים וְיָחון עַם הַמְיַחֲדִים שְׁמו עֶרֶב וָבוקֶר בְּכָל יום תָּמִיד. פַּעֲמַיִם בְּאַהֲבָה שְׁמַע אומְרִים:","en":"","src":5},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.7","he":"קו\"ח - שְׁמַע יִשרָאֵל ה' אֱלהֵינוּ ה' אֶחָד:","en":"","src":6},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.8","he":"חזן - הוּא אֱלהֵינוּ הוּא אָבִינוּ. הוּא מַלְכֵּנוּ הוּא מושִׁיעֵנוּ. וְהוּא יַשְׁמִיעֵנוּ בְּרַחֲמָיו שֵׁנִית לְעֵינֵי כָּל חָי. לִהְיות לָכֶם לֵאלהִים:","en":"","src":7},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.9","he":"קו\"ח - אֲנִי ה' אֱלהֵיכֶם:","en":"","src":8},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.10","he":"אֲנִי ה' אֱלהֵיכֶם:","en":"","src":9},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.11","he":"","en":"","src":10},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.12","he":"לחוה\"מ:","en":"","src":11},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.13","he":"נְקַדֵּשׁ אֶת שִׁמְךָ בָּעולָם. כְּשֵׁם שֶׁמַּקְדִּישִׁים אותו בִּשְׁמֵי מָרום. כַּכָּתוּב עַל יַד נְבִיאֶךָ וְקָרָא זֶה אֶל זֶה וְאָמַר:","en":"","src":12},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.14","he":"קו\"ח - קָדושׁ קָדושׁ קָדושׁ ה' צְבָאות מְלא כָל הָאָרֶץ כְּבודו:","en":"","src":13},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.15","he":"חזן - לְעֻמָּתָם בָּרוּךְ יאמֵרוּ:","en":"","src":14},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.16","he":"קו\"ח - בָּרוּךְ כְּבוד ה' מִמְּקומו:","en":"","src":15},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.17","he":"חזן - וּבְדִבְרֵי קָדְשְׁךָ כָּתוּב לֵאמר:","en":"","src":16},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.18","he":"קו\"ח - יִמְלךְ ה' לְעולָם אֱלהַיִךְ צִיּון לְדור וָדור הַלְלוּיָהּ:","en":"","src":17},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.19","he":"בשבת חול המועד מדלגים קטע זה:","en":"","src":18},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.20","he":"קו\"ח - אַדִּיר אַדִּירֵנוּ ה' אֲדנֵינוּ מָה אַדִּיר שִׁמְךָ בְּכָל הָאָרֶץ. וְהָיָה ה' לְמֶלֶךְ עַל כָּל הָאָרֶץ. בַּיּום הַהוּא יִהְיֶה ה' אֶחָד וּשְמו אֶחָד:","en":"","src":19},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.21","he":"חזן - וּבְדִבְרֵי קָדְשְׁךָ כָּתוּב לֵאמר:","en":"","src":20},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.22","he":"קו\"ח - יִמְלךְ ה' לְעולָם אֱלהַיִךְ צִיּון לְדר וָדר הַלְלוָּיהּ:","en":"","src":21},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.23","he":"חזן - לְדור וָדור נַגִּיד גָּדְלֶךָ. וּלְנֵצַח נְצָחִים קְדֻשָּׁתְךָ נַקְדִּישׁ. וְשִׁבְחֲךָ אֱלהֵינוּ מִפִּינוּ לא יָמוּשׁ לְעולָם וָעֶד. כִּי אֵל מֶלֶךְ גָּדול וְקָדושׁ אָתָּה:","en":"","src":22},
+    {"id":"festivals.shalosh-regalim.mussaf.kedusha.24","he":"בָּרוּךְ אַתָּה ה'. הָאֵל הַקָּדושׁ: [הש\"ץ ממשיך: אתה בחרתנו]","en":"","src":23}
+  ]
+}

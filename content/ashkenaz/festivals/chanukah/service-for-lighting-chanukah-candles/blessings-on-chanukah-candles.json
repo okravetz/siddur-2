@@ -1,0 +1,16 @@
+{
+  "id": "festivals.chanukah.service-for-lighting-chanukah-candles.blessings-on-chanukah-candles",
+  "title": {"he":"ברכות הדלקת נרות חנוכה","en":"Blessings on Chanukah Candles"},
+  "source": {"ref":"Siddur Ashkenaz, Festivals, Chanukah, Service for Lighting Chanukah Candles, Blessings on Chanukah Candles","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"},"en":{"versionTitle":"Sefaria Community Translation","license":"CC0"}},
+  "segments": [
+    {"id":"festivals.chanukah.service-for-lighting-chanukah-candles.blessings-on-chanukah-candles.1","he":"לפני ההדלקה מברכים:","en":"Before lighting, we bless:","src":0},
+    {"id":"festivals.chanukah.service-for-lighting-chanukah-candles.blessings-on-chanukah-candles.2","he":"בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם","en":"Blessed are You, Lord our God, King of the universe","src":1},
+    {"id":"festivals.chanukah.service-for-lighting-chanukah-candles.blessings-on-chanukah-candles.3","he":"אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ לְהַדְלִיק נֵר <small>שֶׁל</small> חֲנֻכָּה.","en":"who has sanctified us with His commandments and commanded us to light the Chanukah candles.","src":2},
+    {"id":"festivals.chanukah.service-for-lighting-chanukah-candles.blessings-on-chanukah-candles.4","he":"בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם","en":"Blessed are You, Lord our God, King of the universe","src":3},
+    {"id":"festivals.chanukah.service-for-lighting-chanukah-candles.blessings-on-chanukah-candles.5","he":"שֶׁעָשָׂה נִסִּים לַאֲבוֹתֵינוּ בַּיָּמִים הָהֵם בַּזְּמַן הַזֶּה.","en":"who made miracles for our ancestors in their days in this season.","src":4},
+    {"id":"festivals.chanukah.service-for-lighting-chanukah-candles.blessings-on-chanukah-candles.6","he":"","en":"","src":5},
+    {"id":"festivals.chanukah.service-for-lighting-chanukah-candles.blessings-on-chanukah-candles.7","he":"בלילה הראשון מוסיפים:","en":"On the first night:","src":6},
+    {"id":"festivals.chanukah.service-for-lighting-chanukah-candles.blessings-on-chanukah-candles.8","he":"בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם","en":"Blessed are You, Lord our God, King of the universe","src":7},
+    {"id":"festivals.chanukah.service-for-lighting-chanukah-candles.blessings-on-chanukah-candles.9","he":"שֶׁהֶחֱיָנוּ וְקִיְּמָנוּ וְהִגִּיעָנוּ לַזְּמַן הַזֶּה.","en":"who has kept us alive, sustained us, and brought us to this season.","src":8}
+  ]
+}

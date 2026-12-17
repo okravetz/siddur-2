@@ -1,0 +1,8 @@
+{
+  "id": "maariv.amidah.rebuilding-jerusalem",
+  "title": {"he":"בניין ירושלים","en":"Rebuilding Jerusalem"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Maariv, Amidah, Rebuilding Jerusalem","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"maariv.amidah.rebuilding-jerusalem.1","he":"<b>וְלִירוּשָׁלַֽיִם</b> עִירְךָ בְּרַחֲמִים תָּשׁוּב וְתִשְׁכּוֹן בְּתוֹכָהּ כַּאֲשֶׁר דִּבַּֽרְתָּ וּבְנֵה אוֹתָהּ בְּקָרוֹב בְּיָמֵֽינוּ בִּנְיַן עוֹלָם וְכִסֵּא דָוִד מְהֵרָה לְתוֹכָהּ תָּכִין: בָּרוּךְ אַתָּה יְהֹוָה בּוֹנֵה יְרוּשָׁלָֽיִם:","en":"And return in mercy to Jerusalem,<sup>1</sup> Your city, and dwell therein as You have spoken; and rebuild it soon, in our days, as an everlasting structure, and may You speedily establish the throne of David therein. Blessed are You, Adonoy, Builder of Jerusalem.","notes":["The “pride of the righteous will be exalted” in the restored city of Jerusalem. Hence in this blessing we plead for the reconstruction of Jerusalem, as it is stated, “Pray for the peace of Jerusalem; may they who love You have peace” (Psalms 122:6)<i>—Maseches Megillah</i> 17b"],"src":0}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "minchah.amida.holiness-of-god",
+  "title": {"he":"קדושת השם","en":"Holiness of God"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Minchah, Amida, Holiness of God","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"minchah.amida.holiness-of-god.1","he":"<b>אַתָּה קָדוֹשׁ</b> וְשִׁמְךָ קָדוֹשׁ וּקְדוֹשִׁים בְּכָל־יוֹם יְהַלְ֒לֽוּךָ סֶּֽלָה.","en":"You are holy and Your Name is holy and holy beings praise You every day, forever.","src":0},
+    {"id":"minchah.amida.holiness-of-god.2","he":"בָּרוּךְ אַתָּה יְהֹוָה הָאֵל הַקָּדוֹשׁ:","en":"Blessed are You, Adonoy, the Almighty, the Holy One.<sup>1</sup>","notes":["This blessing completes the section of <i>Shemoneh Esrei</i> called <i>Kedushah</i> (Holiness) which emphasizes that God is indeed awesome."],"src":1},
+    {"id":"minchah.amida.holiness-of-god.3","he":"<small>בעשי\"ת מסיים:</small> בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:","en":"<i>During the Ten Days of Penitence:</i> Blessed are You, Adonoy, the King, the Holy One.","src":2},
+    {"id":"minchah.amida.holiness-of-god.4","he":"<small>אם טעה וסיים האל הקדוש אם נזכר בתוך כדי דיבור ואמר המלך הקדוש יצא ואם לאו צריך לחזור לראש התפלה וה\"ה אם מסופק אם אמר צריך לחזור לראש. ובימות השנה אם אמר המלך הקדוש אינו חוזר.</small>","en":"<i>If you mistakenly said, “the Almighty” instead of “the King,” or if you are in doubt—if you realized your error after a lapse of time sufficient to utter a three word greeting (Shalom Aleichem Rebbe), or if you had already started the next blessing, you must say the Shmoneh Esrei from the beginning. If you became aware of your error before that, you should immediately say “the King the Holy One” and continue your prayers.</i>","src":3}
+  ]
+}

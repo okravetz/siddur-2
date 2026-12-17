@@ -1,0 +1,11 @@
+{
+  "id": "maariv.barchu",
+  "title": {"he":"ברכו","en":"Barchu"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Maariv, Barchu","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"maariv.barchu.1","he":"<small>ואומר שליח צבור:</small>","en":"<i>The </i>Chazzan<i> says:</i>","src":0},
+    {"id":"maariv.barchu.2","he":"<b>בָּרְ֒כוּ אֶת יְהֹוָה הַמְ֒בֹרָךְ:</b>","en":"Bless Adonoy Who is blessed.","src":1},
+    {"id":"maariv.barchu.3","he":"<small>ועונין הקהל:</small>","en":"<i>The congregation responds and the Chazzan repeats:</i>","src":2},
+    {"id":"maariv.barchu.4","he":"<b>בָּרוּךְ</b> יְהֹוָה הַמְ֒בֹרָךְ לְעוֹלָם וָעֶד:","en":"Blessed is Adonoy, Who is blessed forever and ever.","src":3}
+  ]
+}

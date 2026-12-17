@@ -1,0 +1,8 @@
+{
+  "id": "shacharit.preparatory-prayers.netilat-yadayim",
+  "title": {"he":"נטילת ידים","en":"Netilat Yadayim"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Netilat Yadayim","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"shacharit.preparatory-prayers.netilat-yadayim.1","he":"<b>בָּרוּךְ</b> אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר קִדְּ֒שָֽׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ עַל נְטִילַת יָדָֽיִם:","en":"Blessed<sup>1</sup> are You, Adonoy<sup>2</sup> our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the washing of hands.","notes":["The word “blessed” is similar in concept to the words: “merciful” or “gracious” when applied to God. Just as merciful means that He is merciful, the source of mercy; so too, blessed means that He is the source of blessing.—<i>Avudraham</i>","Generally speaking, the name Adonoy is understood as it is pronounced—Adonoy—my Master, and indicates His rule and providence of the universe. When reciting the Shema however, one should bear in mind the written character of the Name which indicates God’s everpresent existence. He was—is—and ever will be.—<i>Vilna Gaon</i>"],"src":0}
+  ]
+}

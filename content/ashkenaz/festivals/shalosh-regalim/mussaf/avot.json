@@ -1,0 +1,13 @@
+{
+  "id": "festivals.shalosh-regalim.mussaf.avot",
+  "title": {"he":"אבות","en":"Avot"},
+  "source": {"ref":"Siddur Ashkenaz, Festivals, Shalosh Regalim, Mussaf, Avot","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"}},
+  "segments": [
+    {"id":"festivals.shalosh-regalim.mussaf.avot.1","he":"כִּי שֵׁם ה' אֶקְרָא הָבוּ גדֶל לֵאלהֵינוּ:","en":"","src":0},
+    {"id":"festivals.shalosh-regalim.mussaf.avot.2","he":"אֲדנָי שפָתַי תִּפְתָּח וּפִי יַגִּיד תְּהִלָּתֶךָ:","en":"","src":1},
+    {"id":"festivals.shalosh-regalim.mussaf.avot.3","he":"","en":"","src":2},
+    {"id":"festivals.shalosh-regalim.mussaf.avot.4","he":"בָּרוּךְ אַתָּה ה' אֱלהֵינוּ וֵאלהֵי אֲבותֵינוּ. אֱלהֵי אַבְרָהָם. אֱלהֵי יִצְחָק. וֵאלהֵי יַעֲקב. הָאֵל הַגָּדול הַגִּבּור וְהַנּורָא אֵל עֶלְיון. גּומֵל חֲסָדִים טובִים. וְקונֵה הַכּל. וְזוכֵר חַסְדֵי אָבות. וּמֵבִיא גואֵל לִבְנֵי בְנֵיהֶם לְמַעַן שְׁמו בְּאַהֲבָה:","en":"","src":3},
+    {"id":"festivals.shalosh-regalim.mussaf.avot.5","he":"מֶלֶךְ עוזֵר וּמושִׁיעַ וּמָגֵן:","en":"","src":4},
+    {"id":"festivals.shalosh-regalim.mussaf.avot.6","he":"בָּרוּךְ אַתָּה ה'. מָגֵן אַבְרָהָם:","en":"","src":5}
+  ]
+}

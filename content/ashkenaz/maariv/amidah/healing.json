@@ -1,0 +1,8 @@
+{
+  "id": "maariv.amidah.healing",
+  "title": {"he":"רפואה","en":"Healing"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Maariv, Amidah, Healing","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"maariv.amidah.healing.1","he":"<b>רְפָאֵֽנוּ</b> יְהֹוָה וְנֵרָפֵא הוֹשִׁיעֵֽנוּ וְנִוָּשֵֽׁעָה כִּי תְהִלָּתֵֽנוּ אָֽתָּה וְהַעֲלֵה רְפוּאָה שְׁלֵמָה לְכָל מַכּוֹתֵֽינוּ כִּי אֵל מֶֽלֶךְ רוֹפֵא נֶאֱמָן וְרַחֲמָן אָֽתָּה: בָּרוּךְ אַתָּה יְהֹוָה רוֹפֵא חוֹלֵי עַמּוֹ יִשְׂרָאֵל:","en":"Heal us,<sup>1</sup> Adonoy, and we will be healed, deliver us and we will be delivered; for You are our praise. Grant a complete healing to all our affliction because You are the Almighty, King, Who is a faithful and merciful Healer. Blessed are You, Adonoy, Healer of the sick of His people Israel.","notes":["After the petitions for our spiritual needs, we pray for earthly blessings—for health of body and soul, and for food to maintain our strength.—<i>Kuzari</i>"],"src":0}
+  ]
+}

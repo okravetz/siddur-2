@@ -1,0 +1,16 @@
+{
+  "id": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.passages-ending-amidah",
+  "title": {"he":"אלוהי נצור","en":"Passages Ending Amidah"},
+  "source": {"ref":"Siddur Ashkenaz, Festivals, Rosh Chodesh, Musaf Amidah for Rosh Chodesh, Passages Ending Amidah","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"}},
+  "segments": [
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.passages-ending-amidah.1","he":"יִהְיוּ לְרָצון אִמְרֵי פִי וְהֶגְיון לִבִּי לְפָנֶיךָ. ה' צוּרִי וְגואֲלִי:","en":"","src":0},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.passages-ending-amidah.2","he":"אֱלהַי. נְצר לְשׁונִי מֵרָע וּשפָתַי מִדַּבֵּר מִרְמָה. וְלִמְקַלְלַי נַפְשִׁי תִדּם. וְנַפְשִׁי כֶּעָפָר לַכּל תִּהְיֶה. פְּתַח לִבִּי בְּתורָתֶךָ. וּבְמִצְותֶיךָ תִּרְדּף נַפְשִׁי. וְכָל הַחושְׁבִים עָלַי רָעָה. מְהֵרָה הָפֵר עֲצָתָם וְקַלְקֵל מַחֲשַׁבְתָּם:","en":"","src":1},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.passages-ending-amidah.3","he":"עֲשה לְמַעַן שְׁמֶךָ. עֲשה לְמַעַן יְמִינֶךָ. עֲשה לְמַעַן קְדֻשָּׁתֶךָ. עֲשה לְמַעַן תּורָתֶךָ. לְמַעַן יֵחָלְצוּן יְדִידֶיךָ הושִׁיעָה יְמִינְךָ וַעֲנֵנִי:","en":"","src":2},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.passages-ending-amidah.4","he":"יִהְיוּ לְרָצון אִמְרֵי פִי וְהֶגְיון לִבִּי לְפָנֶיךָ. ה' צוּרִי וְגואֲלִי:","en":"","src":3},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.passages-ending-amidah.5","he":"עשה שָׁלום בִּמְרומָיו. הוּא יַעֲשה שָׁלום עָלֵינוּ וְעַל כָּל יִשרָאֵל. וְאִמְרוּ אָמֵן:","en":"","src":4},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.passages-ending-amidah.6","he":"","en":"","src":5},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.passages-ending-amidah.7","he":"יְהִי רָצון מִלְּפָנֶיךָ ה' אֱלהֵינוּ וֵאלהֵי אֲבותֵינוּ. שֶׁיִּבָּנֶה בֵּית הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ. וְתֵן חֶלְקֵנוּ בְּתורָתֶךָ:","en":"","src":6},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.passages-ending-amidah.8","he":"וְשָׁם נַעֲבָדְךָ בְּיִרְאָה כִּימֵי עולָם וּכְשָׁנִים קַדְמונִיות:","en":"","src":7},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.passages-ending-amidah.9","he":"וְעָרְבָה לה' מִנְחַת יְהוּדָה וִירוּשָׁלָיִם. כִּימֵי עולָם וּכְשָׁנִים קַדְמונִיות:","en":"","src":8}
+  ]
+}

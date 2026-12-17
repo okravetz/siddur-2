@@ -1,0 +1,12 @@
+{
+  "id": "berachot.birkat-hanehenin.eating.brachot-achronot.borei-nefashot",
+  "title": {"he":"בורא נפשות","en":"Borei Nefashot"},
+  "source": {"ref":"Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Brachot Achronot, Borei Nefashot","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"}},
+  "segments": [
+    {"id":"berachot.birkat-hanehenin.eating.brachot-achronot.borei-nefashot.1","he":"על פירות האילן חוץ מז' מינים ופירות האדמה וירקות ועל כל המשקין ועל דבר שאין גידולו מן הארץ","en":"","src":0},
+    {"id":"berachot.birkat-hanehenin.eating.brachot-achronot.borei-nefashot.2","he":"","en":"","src":1},
+    {"id":"berachot.birkat-hanehenin.eating.brachot-achronot.borei-nefashot.3","he":"אחרי האכילה אומר:","en":"","src":2},
+    {"id":"berachot.birkat-hanehenin.eating.brachot-achronot.borei-nefashot.4","he":"","en":"","src":3},
+    {"id":"berachot.birkat-hanehenin.eating.brachot-achronot.borei-nefashot.5","he":"בָּרוּךְ אַתָּה יְ‑יָ אֱ‑לֹהֵינוּ מֶלֶךְ הָעוֹלָם בּוֹרֵא נְפָשׁוֹת רַבּוֹת וְחֶסְרוֹנָן עַל כָּל מַה שֶׁבָּרָאתָּ לְהַחֲיוֹת בָּהֶם נֶפֶשׁ כָּל חָי בָּרוּךְ חֵי <small>חַי</small> הָעוֹלָמִים:","en":"","src":4}
+  ]
+}

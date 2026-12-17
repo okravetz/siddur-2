@@ -1,0 +1,14 @@
+{
+  "id": "kaddish.mourners-kaddish",
+  "title": {"he":"קדיש יתום","en":"Mourner's Kaddish"},
+  "source": {"ref":"Siddur Ashkenaz, Kaddish, Mourner's Kaddish","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"}},
+  "segments": [
+    {"id":"kaddish.mourners-kaddish.1","he":"<small>אבל:</small> יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. [<small>קהל:</small> אמן]","en":"","src":0},
+    {"id":"kaddish.mourners-kaddish.2","he":"בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכון וּבְיומֵיכון וּבְחַיֵּי דְכָל בֵּית יִשרָאֵל בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן: [<small>קהל:</small> אמן]","en":"","src":1},
+    {"id":"kaddish.mourners-kaddish.3","he":"<small>קהל ואבל:</small> יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא:","en":"","src":2},
+    {"id":"kaddish.mourners-kaddish.4","he":"<small>אבל:</small> יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרומַם וְיִתְנַשּא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא. בְּרִיךְ הוּא. [<small>קהל:</small> בריך הוא:]","en":"","src":3},
+    {"id":"kaddish.mourners-kaddish.5","he":"לְעֵלָּא מִן כָּל בִּרְכָתָא <small>בעשי”ת: לְעֵלָּא לְעֵלָּא מִכָּל</small> וְשִׁירָתָא תֻּשְׁבְּחָתָא וְנֶחֱמָתָא דַּאֲמִירָן בְּעָלְמָא. וְאִמְרוּ אָמֵן: [<small>קהל:</small> אמן]","en":"","src":4},
+    {"id":"kaddish.mourners-kaddish.6","he":"יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵינוּ וְעַל כָּל יִשרָאֵל. וְאִמְרוּ אָמֵן: [<small>קהל:</small> אמן]","en":"","src":5},
+    {"id":"kaddish.mourners-kaddish.7","he":"עוֹשה שָׁלוֹם <small>בעשי”ת: הַשָּׁלום</small> בִּמְרומָיו הוּא יַעֲשה שָׁלום עָלֵינוּ וְעַל כָּל יִשרָאֵל וְאִמְרוּ אָמֵן: [<small>קהל:</small> אמן]","en":"","src":6}
+  ]
+}

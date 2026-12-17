@@ -1,0 +1,26 @@
+{
+  "id": "festivals.shalosh-regalim.mussaf.birkat-kohanim",
+  "title": {"he":"ברכת כוהנים","en":"Birkat Kohanim"},
+  "source": {"ref":"Siddur Ashkenaz, Festivals, Shalosh Regalim, Mussaf, Birkat Kohanim","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"}},
+  "segments": [
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.1","he":"","en":"","src":0},
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.2","he":"יְהִי רָצון מִלְּפָנֶיךָ ה' אֱלהֵינוּ וֵאלהֵי אֲבותֵינוּ. שֶׁתְּהֵא הַבְּרָכָה הַזּאת <small>לכהנים: שֶׁצִּוִּיתָנו <br> לקהל: שֶׁצִּוִּיתָ</small> לְבָרֵךָ אֶת עַמְּךָ יִשרָאֵל. בְּרָכָה שְׁלֵמָה. וְלא יִהְיֶה בָּהּ שׁוּם מִכְשׁול וְעָון. מֵעַתָּה וְעַד עולָם:","en":"","src":1},
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.3","he":"","en":"","src":2},
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.4","he":"וְתֵעָרֵב עָלֶיךָ <small>[נ\"א: לפניך]</small> עֲתִירָתֵנוּ כְּעוֹלָה וּכְקָרְבָּן. אָנָּא רַחוּם, בְּרַחֲמֶיךָ הָרַבִּים הָשֵׁב שְׁכִינָתְךָ לְצִיּוֹן (עִירֶךָ) וְסֵדֶר הַעֲבוֹדָה לִירוּשָׁלָיִם.","en":"","src":3},
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.5","he":"","en":"","src":4},
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.6","he":"<small>ברוב קהילות ארה״ב:</small> וְתֶחֱזֶינָה עֵינֵינוּ בְּשׁוּבְךָ לְצִיּוֹן בְּרַחֲמִים. וְשָׁם נַעֲבָדְךָ בְּיִרְאָה כִּימֵי עוֹלָם וּכְשָׁנִים קַדְמוֹנִיּוֹת. בָּרוּך אַתָּה ה׳ שֶׁאוֹתְךָ לְבַדְּךָ בְּיִרְאָה נַעֲבֹד.","en":"","src":5},
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.7","he":"<small>נוסח הגר״א ומנהג ארץ ישראל:</small> וְשָׁם נַעֲבָדְךָ בְּיִרְאָה כִּימֵי עוֹלָם וּכְשָׁנִים קַדְמוֹנִיּוֹת. וְתֶחֱזֶינָה עֵינֵינוּ בְּשׁוּבְךָ לְצִיּוֹן בְּרַחֲמִים. בָּרוּךְ אַתָּה ה׳ הַמַּחֲזִיר שְׁכִינָתוֹ לְצִיּוֹן.","en":"","src":6},
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.8","he":"מודים וכו׳ עד להודות. <small>ויש נוהגין שהכהנים אומרים בלחש: </small>יְהִי רָצוֹן מִלְּפָנֶיךָ ה׳ אֱלהֵינוּ וֵאלהֵי אֲבוֹתֵינוּ. שֶׁתְּהֵא הַבְּרָכָה הַזֹּאת שֶׁצִּוִּיתָנוּ (נ״א שֶׁצִּוִּיתָ) לְבָרֵךָ אֶת עַמְּךָ יִשְׂרָאֵל. בְּרָכָה שְׁלֵמָה. וְלא יִהְיֶה בָּהּ שׁוּם מִכְשׁוֹל וְעָוֹן. מֵעַתָּה וְעַד עוֹלָם:","en":"","src":7},
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.9","he":"<small>החזן בלחש:</small> אֱלֹהֵינוּ וֵאלֹהֵי אֲבותֵינוּ. בָּרְכֵנוּ בַבְּרָכָה הַמְּשֻׁלֶּשֶׁת בַּתּוֹרָה הַכְּתוּבָה עַל יְדֵי משֶׁה עַבְדֶּךָ. הָאֲמוּרָה מִפִּי אַהֲרֹן וּבָנָיו—","en":"","src":8},
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.10","he":"<small>החזן בקול רם:</small> כֹּהֲנִים—","en":"","src":9},
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.11","he":"<small>הקהל עונה:</small> עַם קְדושֶׁךָ, כָּאָמוּר:","en":"","src":10},
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.12","he":"<small>הכהנים:</small> בָּרוּךְ אַתָּה ה׳ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם. אֲשֶׁר קִדְּשָׁנוּ בִּקְדֻשָּׁתוֹ שֶׁל אַהֲרן. וְצִוָּנוּ לְבָרֵךָ אֶת עַמּוֹ יִשְׂרָאֵל בְּאַהֲבָה:","en":"","src":11},
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.13","he":"<small>החזן מקריא לכהנים מלה במלה. ומנהג נפוץ בכל ישראל שהכהנים מזמרים לפני שמסיימין כל פסוק והקהל אומר בלחש את תפילת הטבת חלום ואומ' ותשמרני ותחנני ותרצני כנגד וישמרך ויחנך שלום. ויש נוהגין לומר תפילה אחרת לפני שמסיימין בשלום ואין לומר תחינות ביום שבת.</small>","en":"","src":12},
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.14","he":"יְבָרֶכְךָ ה׳ וְיִשְׁמְרֶךָ: (<small>הקהל:</small> אָמֵן:)","en":"","src":13},
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.15","he":"יָאֵר ה׳ פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ: (<small>הקהל:</small> אָמֵן:)","en":"","src":14},
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.16","he":"יִשָּׂא ה׳ פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלוֹם: (<small>הקהל:</small> אָמֵן:)","en":"","src":15},
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.17","he":"<small>החזן ממשיך מיד:</small> שים שלום וכו׳","en":"","src":16},
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.18","he":"<small>יש נוהגין שהקהל אומר: </small>אַדִּיר בַּמָּרוֹם שׁוֹכֵן בִּגְבוּרָה אַתָּה שָׁלוֹם וְשִׁמְךָ שָׁלוֹם יְהִי רָצוֹן שֶׁתָּשִׂים עָלֵינוּ וְעַל כָּל עַמְּךָ בֵּית יִשְׂרָאֵל. חַיִּים וּבְרָכָה לְמִשְׁמֶרֶת שָׁלוֹם:","en":"","src":17},
+    {"id":"festivals.shalosh-regalim.mussaf.birkat-kohanim.19","he":"<small>ועוד שהכהנים אומרים: </small>רִבּוֹנוֹ שֶׁל עוֹלָם. עָשִׂינוּ מַה שֶׁגָּזַרְתָּ עָלֵינוּ. אַף אַתָּה עֲשֵׂה עִמָּנוּ כְּמוֹ שֶׁהִבְטַחְתָּנוּ. הַשְׁקִיפָה מִמְּעוֹן קָדְשְׁךָ מִן הַשָּׁמַיִם. וּבָרֵךָ אֶת עַמְּךָ אֶת יִשְׂרָאֵל. וְאֵת הָאֲדָמָה אֲשֶׁר נָתַתָּה לָנוּ. כַּאֲשֶׁר נִשְׁבַּעְתָּ לַאֲבֹתֵינוּ. אֶרֶץ זָבַת חָלָב וּדְבָשׁ.","en":"","src":18}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "minchah.amida.birkat-kohanim",
+  "title": {"he":"ברכת כוהנים","en":"Birkat Kohanim"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Minchah, Amida, Birkat Kohanim","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"minchah.amida.birkat-kohanim.1","he":"<small>בתענית ציבור אומר כאן הש\"ץ ברכת כהנים:</small>","en":"<i>Birkas Kohanim is said by the Chazzan on public fast-days:</i>","src":0},
+    {"id":"minchah.amida.birkat-kohanim.2","he":"<small>שליח ציבור:</small>","en":"<i>To be said by the Chazzan</i>","src":1},
+    {"id":"minchah.amida.birkat-kohanim.3","he":"<small>אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ בָּרְ֒כֵֽנוּ בַבְּ֒רָכָה הַמְּ֒שֻׁלֶּֽשֶׁת בַּתּוֹרָה הַכְּ֒תוּבָה עַל יְדֵי משֶׁה עַבְדֶּֽךָ, הָאֲמוּרָה מִפִּי אַהֲרֹן וּבָנָיו כֹּהֲנִים עַם קְדוֹשֶֽׁךָ כָּאָמוּר: יְבָרֶכְ֒ךָ יְהֹוָה וְיִשְׁמְ֒רֶֽךָ: יָאֵר יְהֹוָה פָּנָיו אֵלֶֽיךָ וִיחֻנֶּֽךָּ: יִשָּׂא יְהֹוָה פָּנָיו אֵלֶֽיךָ וְיָשֵׂם לְךָ שָׁלוֹם:</small>","en":"<small>Our God, and God of our fathers, bless us with the threefold blessing of the Torah, written by the hand of Moses, Your servant, pronounced from the mouth of Aaron and his sons, the <i>kohanim,</i> Your holy people; as it is said: Adonoy bless you and guard you. Adonoy shine His countenance upon you and be gracious unto you. Adonoy turn His countenance toward you and grant you peace.</small><sup>1</sup>","notes":["<i>Rashi</i> paraphrases this blessing with the words יכבש כעסו, “May He withhold His anger.”"],"src":2}
+  ]
+}

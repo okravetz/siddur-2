@@ -1,0 +1,8 @@
+{
+  "id": "shacharit.preparatory-prayers.ma-tovu",
+  "title": {"he":"מה טובו","en":"Ma Tovu"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Ma Tovu","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"shacharit.preparatory-prayers.ma-tovu.1","he":"<b>מַה־טֹּֽבוּ</b> אֹהָלֶֽיךָ יַעֲקֹב מִשְׁכְּ֒נֹתֶֽיךָ יִשְׂרָאֵל: וַאֲנִי בְּרֹב חַסְדְּ֒ךָ אָבוֹא בֵיתֶֽךָ אֶשְׁתַּחֲוֶה אֶל־הֵיכַל־קָדְשְׁ֒ךָ בְּיִרְאָתֶֽךָ: יְהֹוָה אָהַֽבְתִּי מְעוֹן בֵּיתֶֽךָ וּמְקוֹם מִשְׁכַּן כְּבוֹדֶֽךָ: וַאֲנִי אֶשְׁתַּחֲוֶה וְאֶכְרָֽעָה אֶבְרְ֒כָה לִפְנֵי יְהֹוָה עֹשִׂי: וַאֲנִי תְפִלָּתִי־לְךָ יְהֹוָה עֵת רָצוֹן אֱלֹהִים בְּרָב־חַסְדֶּֽךָ עֲנֵֽנִי בֶּאֱמֶת יִשְׁעֶֽךָ:","en":"How good are your tents, Jacob: your dwelling places, Israel.<sup>1</sup> As for me, through Your abundant kindness I will enter Your House; I will prostrate myself toward Your Holy Sanctuary in awe of You.<sup>2</sup> Adonoy, I love the Dwelling, Your House, and the place where Your glory resides.<sup>3</sup> I will prostrate myself, and bow, I will kneel<sup>4</sup> before Adonoy, my Maker. May my prayer to You Adonoy be at a favorable time; God, in the abundance of Your kindness answer me with the truth of Your deliverance.<sup>5</sup>","notes":["Numbers 24:5. The Talmud (Maseches Sanhedrin 105a) relates that this verse contains Billam’s prophetic allusion to Jewish houses of study and worship.","Psalms 5:8.","Psalms 26:8.","These are three distinct degrees of worship, representing various levels of subjugation before God.","Psalms 69:14."],"src":0}
+  ]
+}

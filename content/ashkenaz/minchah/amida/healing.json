@@ -1,0 +1,11 @@
+{
+  "id": "minchah.amida.healing",
+  "title": {"he":"רפואה","en":"Healing"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Minchah, Amida, Healing","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"minchah.amida.healing.1","he":"<b>רְפָאֵֽנוּ</b> יְהֹוָה וְנֵרָפֵא הוֹשִׁיעֵֽנוּ וְנִוָּשֵֽׁעָה כִּי תְהִלָּתֵֽנוּ אָֽתָּה וְהַעֲלֵה רְפוּאָה שְׁלֵמָה לְכָל מַכּוֹתֵֽינוּ","en":"Heal us,<sup>1</sup> Adonoy, and we will be healed, deliver us and we will be delivered; for You are our praise. Grant a complete healing to all our affliction","notes":["After the petitions for our spiritual needs, we pray for earthly blessings—for health of body and soul, and for food to maintain our strength.—<i>Kuzari</i>"],"src":0},
+    {"id":"minchah.amida.healing.2","he":"<small>מי שרוצה להתפלל על החולה יאמר כאן תחנה זו:</small>","en":"<i>If you wish to pray for the recovery of a sick person, you may do so here.</i>","src":1},
+    {"id":"minchah.amida.healing.3","he":"<small>יְהִי רָצוֹן מִלְּ֒פָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ שֶׁתִּשְׁלַח מְהֵרָה רְפוּאָה שְׁלֵמָה מִן הַשָּׁמַֽיִם, רְפוּאַת הַנֶּֽפֶשׁ וּרְפוּאַת הַגּוּף, לַחוֹלֶה (פלוני/פלונית) בֶּן/בַּת (פלונית) בְּתוֹךְ שְׁאָר חוֹלֵי יִשְׂרָאֵל:</small>","en":"<small>May it be Your will, Adonoy, our God, and the God of our fathers, that You send, quickly, a complete recovery from the heavens, healing for the soul, and healing for the body, for the ailing (<i>name</i>) son/daughter of (<i>mother’s name</i>) among the ailing of Israel.</small>","src":2},
+    {"id":"minchah.amida.healing.4","he":"כִּי אֵל מֶֽלֶךְ רוֹפֵא נֶאֱמָן וְרַחֲמָן אָֽתָּה: בָּרוּךְ אַתָּה יְהֹוָה רוֹפֵא חוֹלֵי עַמּוֹ יִשְׂרָאֵל:","en":"because You are the Almighty, King, Who is a faithful and merciful Healer. Blessed are You, Adonoy, Healer of the sick of His people Israel.","src":3}
+  ]
+}

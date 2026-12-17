@@ -1,0 +1,8 @@
+{
+  "id": "maariv.amidah.kingdom-of-david",
+  "title": {"he":"מלכות בית דוד","en":"Kingdom of David"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Maariv, Amidah, Kingdom of David","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"maariv.amidah.kingdom-of-david.1","he":"<b>אֶת־צֶֽמַח</b> דָּוִד עַבְדְּךָ מְהֵרָה תַצְמִֽיחַ וְקַרְנוֹ תָּרוּם בִּישׁוּעָתֶֽךָ כִּי לִישׁוּעָתְךָ קִוִּֽינוּ כָּל הַיּוֹם: בָּרוּךְ אַתָּה יְהֹוָה מַצְמִֽיחַ קֶֽרֶן יְשׁוּעָה:","en":"Speedily cause the sprout of David,<sup>1</sup> Your servant,  to flourish and exalt his power with Your deliverance. We hope all day for Your deliverance. Blessed are You, Adonoy, Who causes the power of salvation to sprout.","notes":["The prayer for the Messiah, descendant of David, follows the prayer for Jerusalem, following the sequence of Hosea’s prophecy (3:5), “Afterward, the Children of Israel will return to Jerusalem and seek Adonoy their God, and David their King “—<i>Masechcas Megillah</i> 18a"],"src":0}
+  ]
+}

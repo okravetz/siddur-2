@@ -1,0 +1,10 @@
+{
+  "id": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.avodah",
+  "title": {"he":"עבודה","en":"Avodah"},
+  "source": {"ref":"Siddur Ashkenaz, Festivals, Rosh Chodesh, Musaf Amidah for Rosh Chodesh, Avodah","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"}},
+  "segments": [
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.avodah.1","he":"רְצֵה ה' אֱלהֵינוּ בְּעַמְּךָ יִשרָאֵל וּבִתְפִלָּתָם. וְהָשֵׁב אֶת הָעֲבודָה לִדְבִיר בֵּיתֶךָ. וְאִשֵּׁי יִשרָאֵל וּתְפִלָּתָם. בְּאַהֲבָה תְקַבֵּל בְּרָצון. וּתְהִי לְרָצון תָּמִיד עֲבודַת יִשרָאֵל עַמֶּךָ:","en":"","src":0},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.avodah.2","he":"וְתֶחֱזֶינָה עֵינֵינוּ בְּשׁוּבְךָ לְצִיּון בְּרַחֲמִים:","en":"","src":1},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.avodah.3","he":"בָּרוּךְ אַתָּה ה'. הַמַּחֲזִיר שְׁכִינָתו לְצִיּון:","en":"","src":2}
+  ]
+}

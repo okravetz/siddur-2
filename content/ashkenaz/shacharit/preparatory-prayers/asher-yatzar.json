@@ -1,0 +1,8 @@
+{
+  "id": "shacharit.preparatory-prayers.asher-yatzar",
+  "title": {"he":"אשר יצר","en":"Asher Yatzar"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"shacharit.preparatory-prayers.asher-yatzar.1","he":"<b>בָּרוּךְ</b> אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר יָצַר אֶת־הָאָדָם בְּחָכְמָה וּבָֽרָא בוֹ נְקָבִים נְקָבִים חֲלוּלִים חֲלוּלִים גָּלוּי וְיָדֽוּעַ לִפְנֵי כִסֵּא כְבוֹדֶֽךָ שֶׁאִם יִפָּתֵֽחַ אֶחָד מֵהֶם אוֹ יִסָּתֵם אֶחָד מֵהֶם אִי אֶפְשַׁר לְהִתְקַיֵּם וְלַעֲמֹד לְפָנֶֽיךָ אֲפִילוּ שָׁעָה אֶחָת. בָּרוּךְ אַתָּה יְהֹוָה רוֹפֵא כָל־בָּשָׂר וּמַפְלִיא לַעֲשׂוֹת:","en":"Blessed are You, Adonoy our God, King of the Universe, Who formed man with wisdom<sup>1</sup> and created within him openings and hollows. It is obvious and known in the presence of Your glorious throne<sup>2</sup> that if one of them were ruptured, or if one of them were blocked, it would be impossible to exist and stand in Your Presence even for a short while. Blessed are You, Adonoy, Who heals all flesh and performs wonders.","notes":["This may mean either that man was formed by God’s wisdom, or that God formed man and endowed him with wisdom.","In refutation of those who claim that God is not concerned with earthly matters, we declare that even in the presence of His glorious throne, where He is surrounded by myriads of angels, He is aware of the mundane needs of each individual.—<i>Vilna Gaon</i>"],"src":0}
+  ]
+}

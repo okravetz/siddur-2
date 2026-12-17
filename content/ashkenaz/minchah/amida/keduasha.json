@@ -1,0 +1,21 @@
+{
+  "id": "minchah.amida.keduasha",
+  "title": {"he":"קדושה","en":"Keduasha"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Minchah, Amida, Keduasha","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"minchah.amida.keduasha.1","he":"<small>קהל וחזן:</small>","en":"<i>The Congregation says and the Chazzan repeats:</i>","src":0},
+    {"id":"minchah.amida.keduasha.2","he":"<b>נְקַדֵּשׁ</b> אֶת־שִׁמְךָ בָּעוֹלָם כְּשֵׁם שֶׁמַּקְדִּישִׁים אוֹתוֹ בִּשְׁמֵי מָרוֹם. כַּכָּתוּב עַל־יַד נְבִיאֶֽךָ וְקָרָא זֶה אֶל־זֶה וְאָמַר:","en":"We will hallow Your Name in the world, as they hallow it in the heavens above, as is written by the hand of Your prophet,<sup>1</sup> And they called one to another, and said:","notes":["Isaiah 6:3."],"src":1},
+    {"id":"minchah.amida.keduasha.3","he":"<small>קהל וחזן:</small>","en":"<i>Congregation says and Chazzan repeats:</i>","src":2},
+    {"id":"minchah.amida.keduasha.4","he":"<b>קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת מְלֹא כָל הָאָֽרֶץ כְּבוֹדוֹ:</b>","en":"‘Holy, holy, holy, is Adonoy of Hosts, the fullness of all the earth is His glory.’”","src":3},
+    {"id":"minchah.amida.keduasha.5","he":"<small>שליח ציבור:</small>","en":"<i>The Chazzan says:</i>","src":4},
+    {"id":"minchah.amida.keduasha.6","he":"לְעֻמָּתָם בָּרוּךְ יֹאמֵֽרוּ:","en":"Those facing them say “Boruch...”","src":5},
+    {"id":"minchah.amida.keduasha.7","he":"<small>קהל וחזן:</small>","en":"<i>Congregation says and Chazzan repeats:</i>","src":6},
+    {"id":"minchah.amida.keduasha.8","he":"<b>בָּרוּךְ כְּבוֹד־יְהֹוָה מִמְּ֒קוֹמוֹ:</b>","en":"Blessed is the glory of Adonoy from its place<sup>1</sup>","notes":["Ezekiel 3:12."],"src":7},
+    {"id":"minchah.amida.keduasha.9","he":"<small>שליח ציבור:</small>","en":"<i>The Chazzan says:</i>","src":8},
+    {"id":"minchah.amida.keduasha.10","he":"וּבְדִבְרֵי קָדְשְׁךָ כָּתוּב לֵאמֹר:","en":"And in Your Holy Words it is written:","src":9},
+    {"id":"minchah.amida.keduasha.11","he":"<small>קהל וחזן:</small>","en":"<i>Congregation says and Chazzan repeats:</i>","src":10},
+    {"id":"minchah.amida.keduasha.12","he":"<b>יִמְלֹךְ</b> יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְ֒לוּיָהּ:","en":"Adonoy will reign forever; Your God, Zion, throughout all generations! Praise God.<sup>1</sup>","notes":["Psalms 146:10."],"src":11},
+    {"id":"minchah.amida.keduasha.13","he":"<small>שליח ציבור:</small>","en":"<i>The Chazzan says:</i>","src":12},
+    {"id":"minchah.amida.keduasha.14","he":"<b>לְדוֹר</b> וָדוֹר נַגִּיד גָּדְלֶֽךָ וּלְנֵֽצַח נְצָחִים קְדֻשָּׁתְךָ נַקְדִּישׁ וְשִׁבְחֲךָ אֱלֹהֵֽינוּ מִפִּֽינוּ לֹא יָמוּשׁ לְעוֹלָם וָעֶד כִּי אֵל מֶֽלֶךְ גָּדוֹל וְקָדוֹשׁ אָֽתָּה: בָּרוּךְ אַתָּה יְהֹוָה הָאֵל הַקָּדוֹשׁ: <small>בעשי\"ת מסיים: בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:</small>","en":"From generation to generation we will declare Your greatness, and to all eternity, we will sanctify Your holiness, and Your praise, our God, will not depart from our mouth forever and ever; because You are the Almighty Who is King; Great, and Holy. Blessed are You, Adonoy, the Almighty, the Holy One.<sup>1</sup>","notes":["This blessing completes the section of <i>Shemoneh Esrei</i> called <i>Kedushah</i> (Holiness) which emphasizes that God is indeed awesome."],"src":13}
+  ]
+}

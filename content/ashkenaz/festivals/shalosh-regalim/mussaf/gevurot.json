@@ -1,0 +1,13 @@
+{
+  "id": "festivals.shalosh-regalim.mussaf.gevurot",
+  "title": {"he":"גבורות","en":"Gevurot"},
+  "source": {"ref":"Siddur Ashkenaz, Festivals, Shalosh Regalim, Mussaf, Gevurot","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"}},
+  "segments": [
+    {"id":"festivals.shalosh-regalim.mussaf.gevurot.1","he":"אַתָּה גִבּור לְעולָם אֲדנָי מְחַיֶּה מֵתִים אַתָּה רַב לְהושִׁיעַ:","en":"","src":0},
+    {"id":"festivals.shalosh-regalim.mussaf.gevurot.2","he":"בחורף: מַשִׁיב הָרוּחַ וּמורִיד הַגֶּשֶׁם:","en":"","src":1},
+    {"id":"festivals.shalosh-regalim.mussaf.gevurot.3","he":"בקיץ: מורִיד הַטָּל:","en":"","src":2},
+    {"id":"festivals.shalosh-regalim.mussaf.gevurot.4","he":"מְכַלְכֵּל חַיִּים בְּחֶסֶד. מְחַיֶּה מֵתִים בְּרַחֲמִים רַבִּים. סומֵךְ נופְלִים וְרופֵא חולִים וּמַתִּיר אֲסוּרִים. וּמְקַיֵּם אֱמוּנָתו לִישֵׁנֵי עָפָר. מִי כָמוךָ בַּעַל גְּבוּרות וּמִי דומֶה לָךְ. מֶלֶךְ מֵמִית וּמְחַיֶּה וּמַצְמִיחַ יְשׁוּעָה:","en":"","src":3},
+    {"id":"festivals.shalosh-regalim.mussaf.gevurot.5","he":"וְנֶאֱמָן אַתָּה לְהַחֲיות מֵתִים:","en":"","src":4},
+    {"id":"festivals.shalosh-regalim.mussaf.gevurot.6","he":"בָּרוּךְ אַתָּה ה' מְחַיֶּה הַמֵּתִים:","en":"","src":5}
+  ]
+}

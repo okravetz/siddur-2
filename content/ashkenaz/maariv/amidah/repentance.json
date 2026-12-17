@@ -1,0 +1,8 @@
+{
+  "id": "maariv.amidah.repentance",
+  "title": {"he":"תשובה","en":"Repentance"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Maariv, Amidah, Repentance","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"maariv.amidah.repentance.1","he":"<b>הֲשִׁיבֵֽנוּ</b> אָבִֽינוּ לְתוֹרָתֶֽךָ וְקָרְ֒בֵֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ וְהַחֲזִירֵֽנוּ בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶֽיךָ: בָּרוּךְ אַתָּה יְהֹוָה הָרוֹצֶה בִּתְשׁוּבָה:","en":"Cause us to return, our Father, to Your Torah and bring us near, our King, to Your service; and bring us back in whole-hearted repentance before You Blessed are You, Adonoy, Who desires penitence.","src":0}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "shacharit.torah-reading.removing-the-torah-from-ark.vetigaleh-veteraeh",
+  "title": {"he":"ותגלה ותראה","en":"Vetigaleh Veteraeh"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Vetigaleh Veteraeh","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"shacharit.torah-reading.removing-the-torah-from-ark.vetigaleh-veteraeh.1","he":"<small>חזן:</small>","en":"<i>When the Torah is unrolled, the Reader says:</i>","src":0},
+    {"id":"shacharit.torah-reading.removing-the-torah-from-ark.vetigaleh-veteraeh.2","he":"<b>וְתִגָּלֶה</b> וְתֵרָאֶה מַלְכוּתוֹ עָלֵֽינוּ בִּזְ֒מַן קָרוֹב וְיָחוֹן פְּלֵטָתֵֽנוּ וּפְלֵטַת עַמּוֹ בֵּית יִשְׂרָאֵל לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים וּלְרָצוֹן וְנֹאמַר אָמֵן, הַכֹּל הָבוּ גֹֽדֶל לֵאלֺהֵֽינוּ וּתְנוּ כָבוֹד לַתּוֹרָה, כֹּהֵן קְרָב, יַעֲמֹד (פב\"פ) הַכֹּהֵן, בָּרוּךְ שֶׁנָּתַן תּוֹרָה לְעַמּוֹ יִשְׂרָאֵל בִּקְ֒דֻשָּׁתוֹ:","en":"May His sovereignty be revealed and visible to us, soon; and may He be gracious to our remnant and the remnant of His people, the House of Israel [granting them] favor, kindness, compassion and goodwill. And let us say Amein. Let all ascribe greatness to our God, and give honor to the Torah. Let the Kohein come forward. Arise, ______ son of _____, the Kohein, Blessed is He Who gave the Torah to His people, Israel, in His holiness.","src":1},
+    {"id":"shacharit.torah-reading.removing-the-torah-from-ark.vetigaleh-veteraeh.3","he":"<small>והקהל עונים:</small>","en":"<i>The Congregation responds:</i>","src":2},
+    {"id":"shacharit.torah-reading.removing-the-torah-from-ark.vetigaleh-veteraeh.4","he":"<b>וְאַתֶּם הַדְּ֒בֵקִים</b> בַּיהוָֹה אֱלֺהֵיכֶם חַיִּים כֻּלְּ֒כֶם הַיּוֹם:","en":"And you who cling to Adonoy, Your God, are all alive today.","src":3}
+  ]
+}
