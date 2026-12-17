@@ -1,7 +1,9 @@
 # Content format
 
 How the app stores its own copy of the siddur text (phase 2, #8). It covers
-Siddur Ashkenaz, weekday only. Everything else keeps reading live from Sefaria.
+the weekday parts of Siddur Ashkenaz: Weekday, plus the Festivals, Berachot and
+Kaddish sections, minus the Shabbat/Yom Tov-only parts in `LEARNING_ONLY`
+(`src/weekday.ts`). Everything else keeps reading live from Sefaria.
 
 Status: **agreed** (December 2026). The decisions are recorded at the end.
 
@@ -75,7 +77,11 @@ content/
 {
   "id": "shacharit.amidah.patriarchs",
   "title": { "he": "אבות", "en": "Patriarchs" },
-  "source": { "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Patriarchs" },
+  "source": {
+    "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Patriarchs",
+    "he": { "versionTitle": "The Metsudah siddur, 1981", "license": "CC-BY" },
+    "en": { "versionTitle": "Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981", "license": "CC-BY" }
+  },
   "segments": [
     {
       "id": "shacharit.amidah.patriarchs.1",
@@ -214,6 +220,25 @@ converted at import. Some of Sefaria's footnote markup is broken (e.g. a note
 that runs into the text). The import flags those segments instead of guessing.
 
 ## Import and re-import
+
+```
+npm run import            # writes content/ashkenaz/ (scripts/import-sefaria.ts)
+npm run check:content     # unique IDs, manifest matches files (scripts/check-content.ts)
+```
+
+- **Versions:** the import takes each leaf's text from the first version on its
+  allowlist that has text and a license of CC-BY, CC0 or Public Domain:
+  - **Hebrew:** Metsudah (CC-BY); then Metsudah under its longer title (CC-BY); then
+    Daat Siddur Ashkenaz (Public Domain). Daat covers most of Festivals,
+    Berachot and Kaddish.
+  - **English:** Metsudah (CC-BY), then Sefaria Community Translation (CC0).
+
+  Each leaf records the versions it used. The manifest lists all of them.
+- **Mismatched translations:** if the English has a different number of
+  segments from the Hebrew (different editions), the English is dropped for
+  that leaf and reported, instead of being paired with the wrong lines.
+- **Skipped leaves:** a leaf with no allowed Hebrew is skipped and listed under
+  `skipped` in the manifest. It keeps reading live from Sefaria.
 
 - **The import (#9)** writes the files with only `id`, `he`, `en`, `notes` and
   `src` filled in. Its first commit is untouched Sefaria text.

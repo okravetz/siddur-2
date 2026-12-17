@@ -35,6 +35,10 @@ and PRs get preview URLs. Vercel detects Vite automatically (`npm run build`, ou
 All liturgical text and translations come from Sefaria's public API and remain under their original licenses
 (e.g. the Metsudah Siddur text and translation in Siddur Ashkenaz).
 
+`content/ashkenaz/` is a copy of the weekday Siddur Ashkenaz text taken from Sefaria with `npm run import`
+(see [docs/content-format.md](docs/content-format.md)). Each file records its versions and licenses: Metsudah (CC-BY),
+Daat Siddur Ashkenaz (Public Domain), and Sefaria Community Translation (CC0).
+
 ## Fonts
 
 The Hebrew fonts come from the [Open Siddur Project's font list](https://opensiddur.org/help/fonts/). Sources, licences
