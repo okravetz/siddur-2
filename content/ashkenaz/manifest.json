@@ -77,6 +77,7 @@
                     "en": "Modeh Ani"
                   },
                   "leaf": "shacharit.preparatory-prayers.modeh-ani",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani",
                   "file": "shacharit/preparatory-prayers/modeh-ani.json"
                 },
                 {
@@ -85,6 +86,7 @@
                     "en": "Netilat Yadayim"
                   },
                   "leaf": "shacharit.preparatory-prayers.netilat-yadayim",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Netilat Yadayim",
                   "file": "shacharit/preparatory-prayers/netilat-yadayim.json"
                 },
                 {
@@ -93,6 +95,7 @@
                     "en": "Asher Yatzar"
                   },
                   "leaf": "shacharit.preparatory-prayers.asher-yatzar",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar",
                   "file": "shacharit/preparatory-prayers/asher-yatzar.json"
                 },
                 {
@@ -101,6 +104,7 @@
                     "en": "Elokai Neshama"
                   },
                   "leaf": "shacharit.preparatory-prayers.elokai-neshama",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama",
                   "file": "shacharit/preparatory-prayers/elokai-neshama.json"
                 },
                 {
@@ -109,6 +113,7 @@
                     "en": "Tzitzit"
                   },
                   "leaf": "shacharit.preparatory-prayers.tzitzit",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit",
                   "file": "shacharit/preparatory-prayers/tzitzit.json"
                 },
                 {
@@ -117,6 +122,7 @@
                     "en": "Torah Blessings"
                   },
                   "leaf": "shacharit.preparatory-prayers.torah-blessings",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings",
                   "file": "shacharit/preparatory-prayers/torah-blessings.json"
                 },
                 {
@@ -125,6 +131,7 @@
                     "en": "Torah Study"
                   },
                   "leaf": "shacharit.preparatory-prayers.torah-study",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study",
                   "file": "shacharit/preparatory-prayers/torah-study.json"
                 },
                 {
@@ -133,6 +140,7 @@
                     "en": "Tallit"
                   },
                   "leaf": "shacharit.preparatory-prayers.tallit",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit",
                   "file": "shacharit/preparatory-prayers/tallit.json"
                 },
                 {
@@ -141,6 +149,7 @@
                     "en": "Tefillin"
                   },
                   "leaf": "shacharit.preparatory-prayers.tefillin",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tefillin",
                   "file": "shacharit/preparatory-prayers/tefillin.json"
                 },
                 {
@@ -149,6 +158,7 @@
                     "en": "Ma Tovu"
                   },
                   "leaf": "shacharit.preparatory-prayers.ma-tovu",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Ma Tovu",
                   "file": "shacharit/preparatory-prayers/ma-tovu.json"
                 },
                 {
@@ -157,6 +167,7 @@
                     "en": "Adon Olam"
                   },
                   "leaf": "shacharit.preparatory-prayers.adon-olam",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam",
                   "file": "shacharit/preparatory-prayers/adon-olam.json"
                 },
                 {
@@ -165,6 +176,7 @@
                     "en": "Yigdal"
                   },
                   "leaf": "shacharit.preparatory-prayers.yigdal",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Yigdal",
                   "file": "shacharit/preparatory-prayers/yigdal.json"
                 },
                 {
@@ -173,6 +185,7 @@
                     "en": "Morning Blessings"
                   },
                   "leaf": "shacharit.preparatory-prayers.morning-blessings",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings",
                   "file": "shacharit/preparatory-prayers/morning-blessings.json"
                 },
                 {
@@ -181,6 +194,7 @@
                     "en": "Akedah"
                   },
                   "leaf": "shacharit.preparatory-prayers.akedah",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Akedah",
                   "file": "shacharit/preparatory-prayers/akedah.json"
                 },
                 {
@@ -189,6 +203,7 @@
                     "en": "Sovereignty of Heaven"
                   },
                   "leaf": "shacharit.preparatory-prayers.sovereignty-of-heaven",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven",
                   "file": "shacharit/preparatory-prayers/sovereignty-of-heaven.json"
                 },
                 {
@@ -203,6 +218,7 @@
                         "en": "Kiyor"
                       },
                       "leaf": "shacharit.preparatory-prayers.korbanot.kiyor",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Korbanot, Kiyor",
                       "file": "shacharit/preparatory-prayers/korbanot/kiyor.json"
                     },
                     {
@@ -211,6 +227,7 @@
                         "en": "Terumat HaDeshen"
                       },
                       "leaf": "shacharit.preparatory-prayers.korbanot.terumat-hadeshen",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Korbanot, Terumat HaDeshen",
                       "file": "shacharit/preparatory-prayers/korbanot/terumat-hadeshen.json"
                     },
                     {
@@ -219,6 +236,7 @@
                         "en": "Korban HaTamid"
                       },
                       "leaf": "shacharit.preparatory-prayers.korbanot.korban-hatamid",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Korbanot, Korban HaTamid",
                       "file": "shacharit/preparatory-prayers/korbanot/korban-hatamid.json"
                     },
                     {
@@ -227,6 +245,7 @@
                         "en": "Ketoret"
                       },
                       "leaf": "shacharit.preparatory-prayers.korbanot.ketoret",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Korbanot, Ketoret",
                       "file": "shacharit/preparatory-prayers/korbanot/ketoret.json"
                     },
                     {
@@ -235,6 +254,7 @@
                         "en": "Order of the Temple Service"
                       },
                       "leaf": "shacharit.preparatory-prayers.korbanot.order-of-the-temple-service",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Korbanot, Order of the Temple Service",
                       "file": "shacharit/preparatory-prayers/korbanot/order-of-the-temple-service.json"
                     },
                     {
@@ -243,6 +263,7 @@
                         "en": "Laws of Sacrifices"
                       },
                       "leaf": "shacharit.preparatory-prayers.korbanot.laws-of-sacrifices",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Korbanot, Laws of Sacrifices",
                       "file": "shacharit/preparatory-prayers/korbanot/laws-of-sacrifices.json"
                     },
                     {
@@ -251,6 +272,7 @@
                         "en": "Baraita of Rabbi Yishmael"
                       },
                       "leaf": "shacharit.preparatory-prayers.korbanot.baraita-of-rabbi-yishmael",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Korbanot, Baraita of Rabbi Yishmael",
                       "file": "shacharit/preparatory-prayers/korbanot/baraita-of-rabbi-yishmael.json"
                     },
                     {
@@ -259,6 +281,7 @@
                         "en": "Kaddish DeRabbanan"
                       },
                       "leaf": "shacharit.preparatory-prayers.korbanot.kaddish-derabbanan",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Korbanot, Kaddish DeRabbanan",
                       "file": "shacharit/preparatory-prayers/korbanot/kaddish-derabbanan.json"
                     }
                   ]
@@ -277,6 +300,7 @@
                     "en": "Introductory Psalm"
                   },
                   "leaf": "shacharit.pesukei-dezimra.introductory-psalm",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Introductory Psalm",
                   "file": "shacharit/pesukei-dezimra/introductory-psalm.json"
                 },
                 {
@@ -285,6 +309,7 @@
                     "en": "Mourner's Kaddish"
                   },
                   "leaf": "shacharit.pesukei-dezimra.mourners-kaddish",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Mourner's Kaddish",
                   "file": "shacharit/pesukei-dezimra/mourners-kaddish.json"
                 },
                 {
@@ -293,6 +318,7 @@
                     "en": "Barukh She'amar"
                   },
                   "leaf": "shacharit.pesukei-dezimra.barukh-sheamar",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Barukh She'amar",
                   "file": "shacharit/pesukei-dezimra/barukh-sheamar.json"
                 },
                 {
@@ -301,6 +327,7 @@
                     "en": "Hodu"
                   },
                   "leaf": "shacharit.pesukei-dezimra.hodu",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Hodu",
                   "file": "shacharit/pesukei-dezimra/hodu.json"
                 },
                 {
@@ -309,6 +336,7 @@
                     "en": "Mizmor Letoda"
                   },
                   "leaf": "shacharit.pesukei-dezimra.mizmor-letoda",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Mizmor Letoda",
                   "file": "shacharit/pesukei-dezimra/mizmor-letoda.json"
                 },
                 {
@@ -317,6 +345,7 @@
                     "en": "Yehi Chevod"
                   },
                   "leaf": "shacharit.pesukei-dezimra.yehi-chevod",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Yehi Chevod",
                   "file": "shacharit/pesukei-dezimra/yehi-chevod.json"
                 },
                 {
@@ -325,6 +354,7 @@
                     "en": "Ashrei"
                   },
                   "leaf": "shacharit.pesukei-dezimra.ashrei",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Ashrei",
                   "file": "shacharit/pesukei-dezimra/ashrei.json"
                 },
                 {
@@ -333,6 +363,7 @@
                     "en": "Psalm 146"
                   },
                   "leaf": "shacharit.pesukei-dezimra.psalm-146",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Psalm 146",
                   "file": "shacharit/pesukei-dezimra/psalm-146.json"
                 },
                 {
@@ -341,6 +372,7 @@
                     "en": "Psalm 147"
                   },
                   "leaf": "shacharit.pesukei-dezimra.psalm-147",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Psalm 147",
                   "file": "shacharit/pesukei-dezimra/psalm-147.json"
                 },
                 {
@@ -349,6 +381,7 @@
                     "en": "Psalm 148"
                   },
                   "leaf": "shacharit.pesukei-dezimra.psalm-148",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Psalm 148",
                   "file": "shacharit/pesukei-dezimra/psalm-148.json"
                 },
                 {
@@ -357,6 +390,7 @@
                     "en": "Psalm 149"
                   },
                   "leaf": "shacharit.pesukei-dezimra.psalm-149",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Psalm 149",
                   "file": "shacharit/pesukei-dezimra/psalm-149.json"
                 },
                 {
@@ -365,6 +399,7 @@
                     "en": "Psalm 150"
                   },
                   "leaf": "shacharit.pesukei-dezimra.psalm-150",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Psalm 150",
                   "file": "shacharit/pesukei-dezimra/psalm-150.json"
                 },
                 {
@@ -373,6 +408,7 @@
                     "en": "Closing Verses"
                   },
                   "leaf": "shacharit.pesukei-dezimra.closing-verses",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Closing Verses",
                   "file": "shacharit/pesukei-dezimra/closing-verses.json"
                 },
                 {
@@ -381,6 +417,7 @@
                     "en": "Vayevarech David"
                   },
                   "leaf": "shacharit.pesukei-dezimra.vayevarech-david",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Vayevarech David",
                   "file": "shacharit/pesukei-dezimra/vayevarech-david.json"
                 },
                 {
@@ -389,6 +426,7 @@
                     "en": "Ata Hu"
                   },
                   "leaf": "shacharit.pesukei-dezimra.ata-hu",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Ata Hu",
                   "file": "shacharit/pesukei-dezimra/ata-hu.json"
                 },
                 {
@@ -397,6 +435,7 @@
                     "en": "Az Yashir"
                   },
                   "leaf": "shacharit.pesukei-dezimra.az-yashir",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Az Yashir",
                   "file": "shacharit/pesukei-dezimra/az-yashir.json"
                 },
                 {
@@ -405,6 +444,7 @@
                     "en": "Yishtabach"
                   },
                   "leaf": "shacharit.pesukei-dezimra.yishtabach",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Yishtabach",
                   "file": "shacharit/pesukei-dezimra/yishtabach.json"
                 },
                 {
@@ -413,6 +453,7 @@
                     "en": "Psalm 130"
                   },
                   "leaf": "shacharit.pesukei-dezimra.psalm-130",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Psalm 130",
                   "file": "shacharit/pesukei-dezimra/psalm-130.json"
                 },
                 {
@@ -421,6 +462,7 @@
                     "en": "Half Kaddish"
                   },
                   "leaf": "shacharit.pesukei-dezimra.half-kaddish",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Half Kaddish",
                   "file": "shacharit/pesukei-dezimra/half-kaddish.json"
                 }
               ]
@@ -437,6 +479,7 @@
                     "en": "Barchu"
                   },
                   "leaf": "shacharit.blessings-of-the-shema.barchu",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Blessings of the Shema, Barchu",
                   "file": "shacharit/blessings-of-the-shema/barchu.json"
                 },
                 {
@@ -445,6 +488,7 @@
                     "en": "First Blessing before Shema"
                   },
                   "leaf": "shacharit.blessings-of-the-shema.first-blessing-before-shema",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Blessings of the Shema, First Blessing before Shema",
                   "file": "shacharit/blessings-of-the-shema/first-blessing-before-shema.json"
                 },
                 {
@@ -453,6 +497,7 @@
                     "en": "Second Blessing before Shema"
                   },
                   "leaf": "shacharit.blessings-of-the-shema.second-blessing-before-shema",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Blessings of the Shema, Second Blessing before Shema",
                   "file": "shacharit/blessings-of-the-shema/second-blessing-before-shema.json"
                 },
                 {
@@ -461,6 +506,7 @@
                     "en": "Shema"
                   },
                   "leaf": "shacharit.blessings-of-the-shema.shema",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Blessings of the Shema, Shema",
                   "file": "shacharit/blessings-of-the-shema/shema.json"
                 },
                 {
@@ -469,6 +515,7 @@
                     "en": "Blessing after Shema"
                   },
                   "leaf": "shacharit.blessings-of-the-shema.blessing-after-shema",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Blessings of the Shema, Blessing after Shema",
                   "file": "shacharit/blessings-of-the-shema/blessing-after-shema.json"
                 }
               ]
@@ -485,6 +532,7 @@
                     "en": "Patriarchs"
                   },
                   "leaf": "shacharit.amidah.patriarchs",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Patriarchs",
                   "file": "shacharit/amidah/patriarchs.json"
                 },
                 {
@@ -493,6 +541,7 @@
                     "en": "Divine Might"
                   },
                   "leaf": "shacharit.amidah.divine-might",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Divine Might",
                   "file": "shacharit/amidah/divine-might.json"
                 },
                 {
@@ -501,6 +550,7 @@
                     "en": "Holiness of God"
                   },
                   "leaf": "shacharit.amidah.holiness-of-god",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Holiness of God",
                   "file": "shacharit/amidah/holiness-of-god.json"
                 },
                 {
@@ -509,6 +559,7 @@
                     "en": "Kedushah"
                   },
                   "leaf": "shacharit.amidah.kedushah",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Kedushah",
                   "file": "shacharit/amidah/kedushah.json"
                 },
                 {
@@ -517,6 +568,7 @@
                     "en": "Knowledge"
                   },
                   "leaf": "shacharit.amidah.knowledge",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Knowledge",
                   "file": "shacharit/amidah/knowledge.json"
                 },
                 {
@@ -525,6 +577,7 @@
                     "en": "Repentance"
                   },
                   "leaf": "shacharit.amidah.repentance",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Repentance",
                   "file": "shacharit/amidah/repentance.json"
                 },
                 {
@@ -533,6 +586,7 @@
                     "en": "Forgiveness"
                   },
                   "leaf": "shacharit.amidah.forgiveness",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Forgiveness",
                   "file": "shacharit/amidah/forgiveness.json"
                 },
                 {
@@ -541,6 +595,7 @@
                     "en": "Redemption"
                   },
                   "leaf": "shacharit.amidah.redemption",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Redemption",
                   "file": "shacharit/amidah/redemption.json"
                 },
                 {
@@ -549,6 +604,7 @@
                     "en": "Healing"
                   },
                   "leaf": "shacharit.amidah.healing",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Healing",
                   "file": "shacharit/amidah/healing.json"
                 },
                 {
@@ -557,6 +613,7 @@
                     "en": "Prosperity"
                   },
                   "leaf": "shacharit.amidah.prosperity",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Prosperity",
                   "file": "shacharit/amidah/prosperity.json"
                 },
                 {
@@ -565,6 +622,7 @@
                     "en": "Gathering the Exiles"
                   },
                   "leaf": "shacharit.amidah.gathering-the-exiles",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Gathering the Exiles",
                   "file": "shacharit/amidah/gathering-the-exiles.json"
                 },
                 {
@@ -573,6 +631,7 @@
                     "en": "Justice"
                   },
                   "leaf": "shacharit.amidah.justice",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Justice",
                   "file": "shacharit/amidah/justice.json"
                 },
                 {
@@ -581,6 +640,7 @@
                     "en": "Against Enemies"
                   },
                   "leaf": "shacharit.amidah.against-enemies",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Against Enemies",
                   "file": "shacharit/amidah/against-enemies.json"
                 },
                 {
@@ -589,6 +649,7 @@
                     "en": "The Righteous"
                   },
                   "leaf": "shacharit.amidah.the-righteous",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, The Righteous",
                   "file": "shacharit/amidah/the-righteous.json"
                 },
                 {
@@ -597,6 +658,7 @@
                     "en": "Rebuilding Jerusalem"
                   },
                   "leaf": "shacharit.amidah.rebuilding-jerusalem",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Rebuilding Jerusalem",
                   "file": "shacharit/amidah/rebuilding-jerusalem.json"
                 },
                 {
@@ -605,6 +667,7 @@
                     "en": "Kingdom of David"
                   },
                   "leaf": "shacharit.amidah.kingdom-of-david",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Kingdom of David",
                   "file": "shacharit/amidah/kingdom-of-david.json"
                 },
                 {
@@ -613,6 +676,7 @@
                     "en": "Response to Prayer"
                   },
                   "leaf": "shacharit.amidah.response-to-prayer",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Response to Prayer",
                   "file": "shacharit/amidah/response-to-prayer.json"
                 },
                 {
@@ -621,6 +685,7 @@
                     "en": "Temple Service"
                   },
                   "leaf": "shacharit.amidah.temple-service",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Temple Service",
                   "file": "shacharit/amidah/temple-service.json"
                 },
                 {
@@ -629,6 +694,7 @@
                     "en": "Thanksgiving"
                   },
                   "leaf": "shacharit.amidah.thanksgiving",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Thanksgiving",
                   "file": "shacharit/amidah/thanksgiving.json"
                 },
                 {
@@ -637,6 +703,7 @@
                     "en": "Birkat Kohanim"
                   },
                   "leaf": "shacharit.amidah.birkat-kohanim",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Birkat Kohanim",
                   "file": "shacharit/amidah/birkat-kohanim.json"
                 },
                 {
@@ -645,6 +712,7 @@
                     "en": "Peace"
                   },
                   "leaf": "shacharit.amidah.peace",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Peace",
                   "file": "shacharit/amidah/peace.json"
                 },
                 {
@@ -653,6 +721,7 @@
                     "en": "Concluding Passage"
                   },
                   "leaf": "shacharit.amidah.concluding-passage",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Amidah, Concluding Passage",
                   "file": "shacharit/amidah/concluding-passage.json"
                 }
               ]
@@ -669,6 +738,7 @@
                     "en": "Vidui and 13 Middot"
                   },
                   "leaf": "shacharit.post-amidah.vidui-and-13-middot",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Amidah, Vidui and 13 Middot",
                   "file": "shacharit/post-amidah/vidui-and-13-middot.json"
                 },
                 {
@@ -677,6 +747,7 @@
                     "en": "Avinu Malkenu"
                   },
                   "leaf": "shacharit.post-amidah.avinu-malkenu",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Amidah, Avinu Malkenu",
                   "file": "shacharit/post-amidah/avinu-malkenu.json"
                 },
                 {
@@ -691,6 +762,7 @@
                         "en": "For Monday and Thursday"
                       },
                       "leaf": "shacharit.post-amidah.tachanun.for-monday-and-thursday",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Amidah, Tachanun, For Monday and Thursday",
                       "file": "shacharit/post-amidah/tachanun/for-monday-and-thursday.json"
                     },
                     {
@@ -699,6 +771,7 @@
                         "en": "Nefilat Apayim"
                       },
                       "leaf": "shacharit.post-amidah.tachanun.nefilat-apayim",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Amidah, Tachanun, Nefilat Apayim",
                       "file": "shacharit/post-amidah/tachanun/nefilat-apayim.json"
                     },
                     {
@@ -707,6 +780,7 @@
                         "en": "God of Israel"
                       },
                       "leaf": "shacharit.post-amidah.tachanun.god-of-israel",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Amidah, Tachanun, God of Israel",
                       "file": "shacharit/post-amidah/tachanun/god-of-israel.json"
                     },
                     {
@@ -715,6 +789,7 @@
                         "en": "Shomer Yisrael"
                       },
                       "leaf": "shacharit.post-amidah.tachanun.shomer-yisrael",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Amidah, Tachanun, Shomer Yisrael",
                       "file": "shacharit/post-amidah/tachanun/shomer-yisrael.json"
                     },
                     {
@@ -723,6 +798,7 @@
                         "en": "Half Kaddish"
                       },
                       "leaf": "shacharit.post-amidah.tachanun.half-kaddish",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Amidah, Tachanun, Half Kaddish",
                       "file": "shacharit/post-amidah/tachanun/half-kaddish.json"
                     }
                   ]
@@ -747,6 +823,7 @@
                         "en": "El Erech Appayim"
                       },
                       "leaf": "shacharit.torah-reading.removing-the-torah-from-ark.el-erech-appayim",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, El Erech Appayim",
                       "file": "shacharit/torah-reading/removing-the-torah-from-ark/el-erech-appayim.json"
                     },
                     {
@@ -755,6 +832,7 @@
                         "en": "Vayehi Binsoa"
                       },
                       "leaf": "shacharit.torah-reading.removing-the-torah-from-ark.vayehi-binsoa",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Vayehi Binsoa",
                       "file": "shacharit/torah-reading/removing-the-torah-from-ark/vayehi-binsoa.json"
                     },
                     {
@@ -763,6 +841,7 @@
                         "en": "Berich Shmei"
                       },
                       "leaf": "shacharit.torah-reading.removing-the-torah-from-ark.berich-shmei",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Berich Shmei",
                       "file": "shacharit/torah-reading/removing-the-torah-from-ark/berich-shmei.json"
                     },
                     {
@@ -771,6 +850,7 @@
                         "en": "Lekha Hashem"
                       },
                       "leaf": "shacharit.torah-reading.removing-the-torah-from-ark.lekha-hashem",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Lekha Hashem",
                       "file": "shacharit/torah-reading/removing-the-torah-from-ark/lekha-hashem.json"
                     },
                     {
@@ -779,6 +859,7 @@
                         "en": "Av Harachamim"
                       },
                       "leaf": "shacharit.torah-reading.removing-the-torah-from-ark.av-harachamim",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Av Harachamim",
                       "file": "shacharit/torah-reading/removing-the-torah-from-ark/av-harachamim.json"
                     },
                     {
@@ -787,6 +868,7 @@
                         "en": "Vetigaleh Veteraeh"
                       },
                       "leaf": "shacharit.torah-reading.removing-the-torah-from-ark.vetigaleh-veteraeh",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Vetigaleh Veteraeh",
                       "file": "shacharit/torah-reading/removing-the-torah-from-ark/vetigaleh-veteraeh.json"
                     }
                   ]
@@ -803,6 +885,7 @@
                         "en": "Birkat HaTorah"
                       },
                       "leaf": "shacharit.torah-reading.reading-from-sefer.birkat-hatorah",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat HaTorah",
                       "file": "shacharit/torah-reading/reading-from-sefer/birkat-hatorah.json"
                     },
                     {
@@ -811,6 +894,7 @@
                         "en": "Birkat Hagomel"
                       },
                       "leaf": "shacharit.torah-reading.reading-from-sefer.birkat-hagomel",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat Hagomel",
                       "file": "shacharit/torah-reading/reading-from-sefer/birkat-hagomel.json"
                     },
                     {
@@ -819,6 +903,7 @@
                         "en": "Half Kaddish"
                       },
                       "leaf": "shacharit.torah-reading.reading-from-sefer.half-kaddish",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Half Kaddish",
                       "file": "shacharit/torah-reading/reading-from-sefer/half-kaddish.json"
                     },
                     {
@@ -827,6 +912,7 @@
                         "en": "Raising the Torah"
                       },
                       "leaf": "shacharit.torah-reading.reading-from-sefer.raising-the-torah",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Raising the Torah",
                       "file": "shacharit/torah-reading/reading-from-sefer/raising-the-torah.json"
                     }
                   ]
@@ -843,6 +929,7 @@
                         "en": "Yehalelu"
                       },
                       "leaf": "shacharit.torah-reading.returning-sefer-to-aron.yehalelu",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Returning Sefer to Aron, Yehalelu",
                       "file": "shacharit/torah-reading/returning-sefer-to-aron/yehalelu.json"
                     },
                     {
@@ -851,6 +938,7 @@
                         "en": "LeDavid Mizmor"
                       },
                       "leaf": "shacharit.torah-reading.returning-sefer-to-aron.ledavid-mizmor",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Returning Sefer to Aron, LeDavid Mizmor",
                       "file": "shacharit/torah-reading/returning-sefer-to-aron/ledavid-mizmor.json"
                     },
                     {
@@ -859,6 +947,7 @@
                         "en": "Uvenucho Yomar"
                       },
                       "leaf": "shacharit.torah-reading.returning-sefer-to-aron.uvenucho-yomar",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Returning Sefer to Aron, Uvenucho Yomar",
                       "file": "shacharit/torah-reading/returning-sefer-to-aron/uvenucho-yomar.json"
                     }
                   ]
@@ -877,6 +966,7 @@
                     "en": "Ashrei"
                   },
                   "leaf": "shacharit.concluding-prayers.ashrei",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Ashrei",
                   "file": "shacharit/concluding-prayers/ashrei.json"
                 },
                 {
@@ -885,6 +975,7 @@
                     "en": "Lamenatze'ach"
                   },
                   "leaf": "shacharit.concluding-prayers.lamenatzeach",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Lamenatze'ach",
                   "file": "shacharit/concluding-prayers/lamenatzeach.json"
                 },
                 {
@@ -893,6 +984,7 @@
                     "en": "Uva Letzion"
                   },
                   "leaf": "shacharit.concluding-prayers.uva-letzion",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Uva Letzion",
                   "file": "shacharit/concluding-prayers/uva-letzion.json"
                 },
                 {
@@ -901,6 +993,7 @@
                     "en": "Kaddish Shalem"
                   },
                   "leaf": "shacharit.concluding-prayers.kaddish-shalem",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Kaddish Shalem",
                   "file": "shacharit/concluding-prayers/kaddish-shalem.json"
                 },
                 {
@@ -909,6 +1002,7 @@
                     "en": "Alenu"
                   },
                   "leaf": "shacharit.concluding-prayers.alenu",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Alenu",
                   "file": "shacharit/concluding-prayers/alenu.json"
                 },
                 {
@@ -917,6 +1011,7 @@
                     "en": "Mourner's Kaddish"
                   },
                   "leaf": "shacharit.concluding-prayers.mourners-kaddish",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Mourner's Kaddish",
                   "file": "shacharit/concluding-prayers/mourners-kaddish.json"
                 },
                 {
@@ -925,6 +1020,7 @@
                     "en": "Song of the Day"
                   },
                   "leaf": "shacharit.concluding-prayers.song-of-the-day",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Song of the Day",
                   "file": "shacharit/concluding-prayers/song-of-the-day.json"
                 },
                 {
@@ -933,6 +1029,7 @@
                     "en": "Barchi Nafshi"
                   },
                   "leaf": "shacharit.concluding-prayers.barchi-nafshi",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Barchi Nafshi",
                   "file": "shacharit/concluding-prayers/barchi-nafshi.json"
                 },
                 {
@@ -941,6 +1038,7 @@
                     "en": "LeDavid"
                   },
                   "leaf": "shacharit.concluding-prayers.ledavid",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, LeDavid",
                   "file": "shacharit/concluding-prayers/ledavid.json"
                 },
                 {
@@ -955,6 +1053,7 @@
                         "en": "Ein Kelohenu"
                       },
                       "leaf": "shacharit.concluding-prayers.korbanot-israel.ein-kelohenu",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Korbanot (Israel), Ein Kelohenu",
                       "file": "shacharit/concluding-prayers/korbanot-israel/ein-kelohenu.json"
                     },
                     {
@@ -963,6 +1062,7 @@
                         "en": "Pitum HaKetoret"
                       },
                       "leaf": "shacharit.concluding-prayers.korbanot-israel.pitum-haketoret",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Korbanot (Israel), Pitum HaKetoret",
                       "file": "shacharit/concluding-prayers/korbanot-israel/pitum-haketoret.json"
                     },
                     {
@@ -971,6 +1071,7 @@
                         "en": "Mourner's Kaddish"
                       },
                       "leaf": "shacharit.concluding-prayers.korbanot-israel.mourners-kaddish",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Korbanot (Israel), Mourner's Kaddish",
                       "file": "shacharit/concluding-prayers/korbanot-israel/mourners-kaddish.json"
                     },
                     {
@@ -979,6 +1080,7 @@
                         "en": "Barchu"
                       },
                       "leaf": "shacharit.concluding-prayers.korbanot-israel.barchu",
+                      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Korbanot (Israel), Barchu",
                       "file": "shacharit/concluding-prayers/korbanot-israel/barchu.json"
                     }
                   ]
@@ -997,6 +1099,7 @@
                     "en": "Six Remembrances"
                   },
                   "leaf": "shacharit.post-service.six-remembrances",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Six Remembrances",
                   "file": "shacharit/post-service/six-remembrances.json"
                 },
                 {
@@ -1005,6 +1108,7 @@
                     "en": "Thirteen Principles"
                   },
                   "leaf": "shacharit.post-service.thirteen-principles",
+                  "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Thirteen Principles",
                   "file": "shacharit/post-service/thirteen-principles.json"
                 }
               ]
@@ -1023,6 +1127,7 @@
                 "en": "Ashrei"
               },
               "leaf": "minchah.ashrei",
+              "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei",
               "file": "minchah/ashrei.json"
             },
             {
@@ -1037,6 +1142,7 @@
                     "en": "Patriarchs"
                   },
                   "leaf": "minchah.amida.patriarchs",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Patriarchs",
                   "file": "minchah/amida/patriarchs.json"
                 },
                 {
@@ -1045,6 +1151,7 @@
                     "en": "Divine Might"
                   },
                   "leaf": "minchah.amida.divine-might",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Divine Might",
                   "file": "minchah/amida/divine-might.json"
                 },
                 {
@@ -1053,6 +1160,7 @@
                     "en": "Holiness of God"
                   },
                   "leaf": "minchah.amida.holiness-of-god",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Holiness of God",
                   "file": "minchah/amida/holiness-of-god.json"
                 },
                 {
@@ -1061,6 +1169,7 @@
                     "en": "Keduasha"
                   },
                   "leaf": "minchah.amida.keduasha",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Keduasha",
                   "file": "minchah/amida/keduasha.json"
                 },
                 {
@@ -1069,6 +1178,7 @@
                     "en": "Knowledge"
                   },
                   "leaf": "minchah.amida.knowledge",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Knowledge",
                   "file": "minchah/amida/knowledge.json"
                 },
                 {
@@ -1077,6 +1187,7 @@
                     "en": "Repentance"
                   },
                   "leaf": "minchah.amida.repentance",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Repentance",
                   "file": "minchah/amida/repentance.json"
                 },
                 {
@@ -1085,6 +1196,7 @@
                     "en": "Forgiveness"
                   },
                   "leaf": "minchah.amida.forgiveness",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Forgiveness",
                   "file": "minchah/amida/forgiveness.json"
                 },
                 {
@@ -1093,6 +1205,7 @@
                     "en": "Redemption"
                   },
                   "leaf": "minchah.amida.redemption",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Redemption",
                   "file": "minchah/amida/redemption.json"
                 },
                 {
@@ -1101,6 +1214,7 @@
                     "en": "Healing"
                   },
                   "leaf": "minchah.amida.healing",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Healing",
                   "file": "minchah/amida/healing.json"
                 },
                 {
@@ -1109,6 +1223,7 @@
                     "en": "Prosperity"
                   },
                   "leaf": "minchah.amida.prosperity",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Prosperity",
                   "file": "minchah/amida/prosperity.json"
                 },
                 {
@@ -1117,6 +1232,7 @@
                     "en": "Gathering the Exiles"
                   },
                   "leaf": "minchah.amida.gathering-the-exiles",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Gathering the Exiles",
                   "file": "minchah/amida/gathering-the-exiles.json"
                 },
                 {
@@ -1125,6 +1241,7 @@
                     "en": "Justice"
                   },
                   "leaf": "minchah.amida.justice",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Justice",
                   "file": "minchah/amida/justice.json"
                 },
                 {
@@ -1133,6 +1250,7 @@
                     "en": "Against Enemies"
                   },
                   "leaf": "minchah.amida.against-enemies",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Against Enemies",
                   "file": "minchah/amida/against-enemies.json"
                 },
                 {
@@ -1141,6 +1259,7 @@
                     "en": "The Righteous"
                   },
                   "leaf": "minchah.amida.the-righteous",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, The Righteous",
                   "file": "minchah/amida/the-righteous.json"
                 },
                 {
@@ -1149,6 +1268,7 @@
                     "en": "Rebuilding Jerusalem"
                   },
                   "leaf": "minchah.amida.rebuilding-jerusalem",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Rebuilding Jerusalem",
                   "file": "minchah/amida/rebuilding-jerusalem.json"
                 },
                 {
@@ -1157,6 +1277,7 @@
                     "en": "Kingdom of David"
                   },
                   "leaf": "minchah.amida.kingdom-of-david",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Kingdom of David",
                   "file": "minchah/amida/kingdom-of-david.json"
                 },
                 {
@@ -1165,6 +1286,7 @@
                     "en": "Response to Prayer"
                   },
                   "leaf": "minchah.amida.response-to-prayer",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Response to Prayer",
                   "file": "minchah/amida/response-to-prayer.json"
                 },
                 {
@@ -1173,6 +1295,7 @@
                     "en": "Temple Service"
                   },
                   "leaf": "minchah.amida.temple-service",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Temple Service",
                   "file": "minchah/amida/temple-service.json"
                 },
                 {
@@ -1181,6 +1304,7 @@
                     "en": "Thanksgiving"
                   },
                   "leaf": "minchah.amida.thanksgiving",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Thanksgiving",
                   "file": "minchah/amida/thanksgiving.json"
                 },
                 {
@@ -1189,6 +1313,7 @@
                     "en": "Birkat Kohanim"
                   },
                   "leaf": "minchah.amida.birkat-kohanim",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Birkat Kohanim",
                   "file": "minchah/amida/birkat-kohanim.json"
                 },
                 {
@@ -1197,6 +1322,7 @@
                     "en": "Peace"
                   },
                   "leaf": "minchah.amida.peace",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Peace",
                   "file": "minchah/amida/peace.json"
                 },
                 {
@@ -1205,6 +1331,7 @@
                     "en": "Concluding Passage"
                   },
                   "leaf": "minchah.amida.concluding-passage",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Amida, Concluding Passage",
                   "file": "minchah/amida/concluding-passage.json"
                 }
               ]
@@ -1221,6 +1348,7 @@
                     "en": "Avinu Malkenu"
                   },
                   "leaf": "minchah.post-amidah.avinu-malkenu",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu",
                   "file": "minchah/post-amidah/avinu-malkenu.json"
                 },
                 {
@@ -1235,6 +1363,7 @@
                         "en": "Nefilat Appayim"
                       },
                       "leaf": "minchah.post-amidah.tachanun.nefilat-appayim",
+                      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim",
                       "file": "minchah/post-amidah/tachanun/nefilat-appayim.json"
                     },
                     {
@@ -1243,6 +1372,7 @@
                         "en": "Shomer Yisrael"
                       },
                       "leaf": "minchah.post-amidah.tachanun.shomer-yisrael",
+                      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael",
                       "file": "minchah/post-amidah/tachanun/shomer-yisrael.json"
                     }
                   ]
@@ -1253,6 +1383,7 @@
                     "en": "Kaddish Shalem"
                   },
                   "leaf": "minchah.post-amidah.kaddish-shalem",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem",
                   "file": "minchah/post-amidah/kaddish-shalem.json"
                 }
               ]
@@ -1269,6 +1400,7 @@
                     "en": "Alenu"
                   },
                   "leaf": "minchah.concluding-prayers.alenu",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu",
                   "file": "minchah/concluding-prayers/alenu.json"
                 },
                 {
@@ -1277,6 +1409,7 @@
                     "en": "Mourner's Kaddish"
                   },
                   "leaf": "minchah.concluding-prayers.mourners-kaddish",
+                  "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish",
                   "file": "minchah/concluding-prayers/mourners-kaddish.json"
                 }
               ]
@@ -1295,6 +1428,7 @@
                 "en": "Vehu Rachum"
               },
               "leaf": "maariv.vehu-rachum",
+              "ref": "Siddur Ashkenaz, Weekday, Maariv, Vehu Rachum",
               "file": "maariv/vehu-rachum.json"
             },
             {
@@ -1303,6 +1437,7 @@
                 "en": "Barchu"
               },
               "leaf": "maariv.barchu",
+              "ref": "Siddur Ashkenaz, Weekday, Maariv, Barchu",
               "file": "maariv/barchu.json"
             },
             {
@@ -1317,6 +1452,7 @@
                     "en": "First Blessing before Shema"
                   },
                   "leaf": "maariv.blessings-of-the-shema.first-blessing-before-shema",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing before Shema",
                   "file": "maariv/blessings-of-the-shema/first-blessing-before-shema.json"
                 },
                 {
@@ -1325,6 +1461,7 @@
                     "en": "Second Blessing before Shema"
                   },
                   "leaf": "maariv.blessings-of-the-shema.second-blessing-before-shema",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Second Blessing before Shema",
                   "file": "maariv/blessings-of-the-shema/second-blessing-before-shema.json"
                 },
                 {
@@ -1333,6 +1470,7 @@
                     "en": "Shema"
                   },
                   "leaf": "maariv.blessings-of-the-shema.shema",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema",
                   "file": "maariv/blessings-of-the-shema/shema.json"
                 },
                 {
@@ -1341,6 +1479,7 @@
                     "en": "First Blessing after Shema"
                   },
                   "leaf": "maariv.blessings-of-the-shema.first-blessing-after-shema",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing after Shema",
                   "file": "maariv/blessings-of-the-shema/first-blessing-after-shema.json"
                 },
                 {
@@ -1349,6 +1488,7 @@
                     "en": "Second Blessing after Shema"
                   },
                   "leaf": "maariv.blessings-of-the-shema.second-blessing-after-shema",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Second Blessing after Shema",
                   "file": "maariv/blessings-of-the-shema/second-blessing-after-shema.json"
                 },
                 {
@@ -1357,6 +1497,7 @@
                     "en": "Third Blessing after Shema"
                   },
                   "leaf": "maariv.blessings-of-the-shema.third-blessing-after-shema",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema",
                   "file": "maariv/blessings-of-the-shema/third-blessing-after-shema.json"
                 },
                 {
@@ -1365,6 +1506,7 @@
                     "en": "Half Kaddish"
                   },
                   "leaf": "maariv.blessings-of-the-shema.half-kaddish",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Half Kaddish",
                   "file": "maariv/blessings-of-the-shema/half-kaddish.json"
                 }
               ]
@@ -1381,6 +1523,7 @@
                     "en": "Patriarchs"
                   },
                   "leaf": "maariv.amidah.patriarchs",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Patriarchs",
                   "file": "maariv/amidah/patriarchs.json"
                 },
                 {
@@ -1389,6 +1532,7 @@
                     "en": "Divine Might"
                   },
                   "leaf": "maariv.amidah.divine-might",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Divine Might",
                   "file": "maariv/amidah/divine-might.json"
                 },
                 {
@@ -1397,6 +1541,7 @@
                     "en": "Holiness of God"
                   },
                   "leaf": "maariv.amidah.holiness-of-god",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Holiness of God",
                   "file": "maariv/amidah/holiness-of-god.json"
                 },
                 {
@@ -1405,6 +1550,7 @@
                     "en": "Knowledge"
                   },
                   "leaf": "maariv.amidah.knowledge",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Knowledge",
                   "file": "maariv/amidah/knowledge.json"
                 },
                 {
@@ -1413,6 +1559,7 @@
                     "en": "Repentance"
                   },
                   "leaf": "maariv.amidah.repentance",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Repentance",
                   "file": "maariv/amidah/repentance.json"
                 },
                 {
@@ -1421,6 +1568,7 @@
                     "en": "Forgiveness"
                   },
                   "leaf": "maariv.amidah.forgiveness",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Forgiveness",
                   "file": "maariv/amidah/forgiveness.json"
                 },
                 {
@@ -1429,6 +1577,7 @@
                     "en": "Redemption"
                   },
                   "leaf": "maariv.amidah.redemption",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Redemption",
                   "file": "maariv/amidah/redemption.json"
                 },
                 {
@@ -1437,6 +1586,7 @@
                     "en": "Healing"
                   },
                   "leaf": "maariv.amidah.healing",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Healing",
                   "file": "maariv/amidah/healing.json"
                 },
                 {
@@ -1445,6 +1595,7 @@
                     "en": "Prosperity"
                   },
                   "leaf": "maariv.amidah.prosperity",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Prosperity",
                   "file": "maariv/amidah/prosperity.json"
                 },
                 {
@@ -1453,6 +1604,7 @@
                     "en": "Gathering the Exiles"
                   },
                   "leaf": "maariv.amidah.gathering-the-exiles",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Gathering the Exiles",
                   "file": "maariv/amidah/gathering-the-exiles.json"
                 },
                 {
@@ -1461,6 +1613,7 @@
                     "en": "Justice"
                   },
                   "leaf": "maariv.amidah.justice",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Justice",
                   "file": "maariv/amidah/justice.json"
                 },
                 {
@@ -1469,6 +1622,7 @@
                     "en": "Against Enemies"
                   },
                   "leaf": "maariv.amidah.against-enemies",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Against Enemies",
                   "file": "maariv/amidah/against-enemies.json"
                 },
                 {
@@ -1477,6 +1631,7 @@
                     "en": "The Righteous"
                   },
                   "leaf": "maariv.amidah.the-righteous",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, The Righteous",
                   "file": "maariv/amidah/the-righteous.json"
                 },
                 {
@@ -1485,6 +1640,7 @@
                     "en": "Rebuilding Jerusalem"
                   },
                   "leaf": "maariv.amidah.rebuilding-jerusalem",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Rebuilding Jerusalem",
                   "file": "maariv/amidah/rebuilding-jerusalem.json"
                 },
                 {
@@ -1493,6 +1649,7 @@
                     "en": "Kingdom of David"
                   },
                   "leaf": "maariv.amidah.kingdom-of-david",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Kingdom of David",
                   "file": "maariv/amidah/kingdom-of-david.json"
                 },
                 {
@@ -1501,6 +1658,7 @@
                     "en": "Response to Prayer"
                   },
                   "leaf": "maariv.amidah.response-to-prayer",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Response to Prayer",
                   "file": "maariv/amidah/response-to-prayer.json"
                 },
                 {
@@ -1509,6 +1667,7 @@
                     "en": "Temple Service"
                   },
                   "leaf": "maariv.amidah.temple-service",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Temple Service",
                   "file": "maariv/amidah/temple-service.json"
                 },
                 {
@@ -1517,6 +1676,7 @@
                     "en": "Thanksgiving"
                   },
                   "leaf": "maariv.amidah.thanksgiving",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Thanksgiving",
                   "file": "maariv/amidah/thanksgiving.json"
                 },
                 {
@@ -1525,6 +1685,7 @@
                     "en": "Peace"
                   },
                   "leaf": "maariv.amidah.peace",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Peace",
                   "file": "maariv/amidah/peace.json"
                 },
                 {
@@ -1533,6 +1694,7 @@
                     "en": "Concluding Passage"
                   },
                   "leaf": "maariv.amidah.concluding-passage",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Concluding Passage",
                   "file": "maariv/amidah/concluding-passage.json"
                 }
               ]
@@ -1543,6 +1705,7 @@
                 "en": "Kaddish Shalem"
               },
               "leaf": "maariv.kaddish-shalem",
+              "ref": "Siddur Ashkenaz, Weekday, Maariv, Kaddish Shalem",
               "file": "maariv/kaddish-shalem.json"
             },
             {
@@ -1557,6 +1720,7 @@
                     "en": "Viyehi Noam"
                   },
                   "leaf": "maariv.additions-for-motzaei-shabbat.viyehi-noam",
+                  "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam",
                   "file": "maariv/additions-for-motzaei-shabbat/viyehi-noam.json"
                 }
               ]
@@ -1567,6 +1731,7 @@
                 "en": "Sefirat HaOmer"
               },
               "leaf": "maariv.sefirat-haomer",
+              "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer",
               "file": "maariv/sefirat-haomer.json"
             },
             {
@@ -1575,6 +1740,7 @@
                 "en": "Alenu"
               },
               "leaf": "maariv.alenu",
+              "ref": "Siddur Ashkenaz, Weekday, Maariv, Alenu",
               "file": "maariv/alenu.json"
             },
             {
@@ -1583,6 +1749,7 @@
                 "en": "Mourner's Kaddish"
               },
               "leaf": "maariv.mourners-kaddish",
+              "ref": "Siddur Ashkenaz, Weekday, Maariv, Mourner's Kaddish",
               "file": "maariv/mourners-kaddish.json"
             },
             {
@@ -1591,6 +1758,7 @@
                 "en": "LeDavid"
               },
               "leaf": "maariv.ledavid",
+              "ref": "Siddur Ashkenaz, Weekday, Maariv, LeDavid",
               "file": "maariv/ledavid.json"
             },
             {
@@ -1599,6 +1767,7 @@
                 "en": "Birkat HaLevana"
               },
               "leaf": "maariv.birkat-halevana",
+              "ref": "Siddur Ashkenaz, Weekday, Maariv, Birkat HaLevana",
               "file": "maariv/birkat-halevana.json"
             },
             {
@@ -1607,6 +1776,7 @@
                 "en": "Keri'at Shema al Hamita"
               },
               "leaf": "maariv.keriat-shema-al-hamita",
+              "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita",
               "file": "maariv/keriat-shema-al-hamita.json"
             }
           ]
@@ -1637,6 +1807,7 @@
                     "en": "Berakhah before the Hallel"
                   },
                   "leaf": "festivals.rosh-chodesh.hallel.berakhah-before-the-hallel",
+                  "ref": "Siddur Ashkenaz, Festivals, Rosh Chodesh, Hallel, Berakhah before the Hallel",
                   "file": "festivals/rosh-chodesh/hallel/berakhah-before-the-hallel.json"
                 },
                 {
@@ -1645,6 +1816,7 @@
                     "en": "Psalm 113"
                   },
                   "leaf": "festivals.rosh-chodesh.hallel.psalm-113",
+                  "ref": "Siddur Ashkenaz, Festivals, Rosh Chodesh, Hallel, Psalm 113",
                   "file": "festivals/rosh-chodesh/hallel/psalm-113.json"
                 },
                 {
@@ -1653,6 +1825,7 @@
                     "en": "Psalm 114"
                   },
                   "leaf": "festivals.rosh-chodesh.hallel.psalm-114",
+                  "ref": "Siddur Ashkenaz, Festivals, Rosh Chodesh, Hallel, Psalm 114",
                   "file": "festivals/rosh-chodesh/hallel/psalm-114.json"
                 },
                 {
@@ -1661,6 +1834,7 @@
                     "en": "Psalm 115"
                   },
                   "leaf": "festivals.rosh-chodesh.hallel.psalm-115",
+                  "ref": "Siddur Ashkenaz, Festivals, Rosh Chodesh, Hallel, Psalm 115",
                   "file": "festivals/rosh-chodesh/hallel/psalm-115.json"
                 },
                 {
@@ -1669,6 +1843,7 @@
                     "en": "Psalm 116"
                   },
                   "leaf": "festivals.rosh-chodesh.hallel.psalm-116",
+                  "ref": "Siddur Ashkenaz, Festivals, Rosh Chodesh, Hallel, Psalm 116",
                   "file": "festivals/rosh-chodesh/hallel/psalm-116.json"
                 },
                 {
@@ -1677,6 +1852,7 @@
                     "en": "Psalm 117"
                   },
                   "leaf": "festivals.rosh-chodesh.hallel.psalm-117",
+                  "ref": "Siddur Ashkenaz, Festivals, Rosh Chodesh, Hallel, Psalm 117",
                   "file": "festivals/rosh-chodesh/hallel/psalm-117.json"
                 },
                 {
@@ -1685,6 +1861,7 @@
                     "en": "Psalm 118"
                   },
                   "leaf": "festivals.rosh-chodesh.hallel.psalm-118",
+                  "ref": "Siddur Ashkenaz, Festivals, Rosh Chodesh, Hallel, Psalm 118",
                   "file": "festivals/rosh-chodesh/hallel/psalm-118.json"
                 },
                 {
@@ -1693,6 +1870,7 @@
                     "en": "Berakhah after the Hallel"
                   },
                   "leaf": "festivals.rosh-chodesh.hallel.berakhah-after-the-hallel",
+                  "ref": "Siddur Ashkenaz, Festivals, Rosh Chodesh, Hallel, Berakhah after the Hallel",
                   "file": "festivals/rosh-chodesh/hallel/berakhah-after-the-hallel.json"
                 }
               ]
@@ -1709,6 +1887,7 @@
                     "en": "Avot"
                   },
                   "leaf": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.avot",
+                  "ref": "Siddur Ashkenaz, Festivals, Rosh Chodesh, Musaf Amidah for Rosh Chodesh, Avot",
                   "file": "festivals/rosh-chodesh/musaf-amidah-for-rosh-chodesh/avot.json"
                 },
                 {
@@ -1717,6 +1896,7 @@
                     "en": "Gevurot"
                   },
                   "leaf": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.gevurot",
+                  "ref": "Siddur Ashkenaz, Festivals, Rosh Chodesh, Musaf Amidah for Rosh Chodesh, Gevurot",
                   "file": "festivals/rosh-chodesh/musaf-amidah-for-rosh-chodesh/gevurot.json"
                 },
                 {
@@ -1731,6 +1911,7 @@
                         "en": "Kedushat HaShem"
                       },
                       "leaf": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.kedushah.kedushat-hashem",
+                      "ref": "Siddur Ashkenaz, Festivals, Rosh Chodesh, Musaf Amidah for Rosh Chodesh, Kedushah, Kedushat HaShem",
                       "file": "festivals/rosh-chodesh/musaf-amidah-for-rosh-chodesh/kedushah/kedushat-hashem.json"
                     }
                   ]
@@ -1741,6 +1922,7 @@
                     "en": "Sanctity of the Day"
                   },
                   "leaf": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.sanctity-of-the-day",
+                  "ref": "Siddur Ashkenaz, Festivals, Rosh Chodesh, Musaf Amidah for Rosh Chodesh, Sanctity of the Day",
                   "file": "festivals/rosh-chodesh/musaf-amidah-for-rosh-chodesh/sanctity-of-the-day.json"
                 },
                 {
@@ -1749,6 +1931,7 @@
                     "en": "Avodah"
                   },
                   "leaf": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.avodah",
+                  "ref": "Siddur Ashkenaz, Festivals, Rosh Chodesh, Musaf Amidah for Rosh Chodesh, Avodah",
                   "file": "festivals/rosh-chodesh/musaf-amidah-for-rosh-chodesh/avodah.json"
                 },
                 {
@@ -1757,6 +1940,7 @@
                     "en": "Hodayah"
                   },
                   "leaf": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah",
+                  "ref": "Siddur Ashkenaz, Festivals, Rosh Chodesh, Musaf Amidah for Rosh Chodesh, Hodayah",
                   "file": "festivals/rosh-chodesh/musaf-amidah-for-rosh-chodesh/hodayah.json"
                 },
                 {
@@ -1765,6 +1949,7 @@
                     "en": "Birkat Kohanim"
                   },
                   "leaf": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.birkat-kohanim",
+                  "ref": "Siddur Ashkenaz, Festivals, Rosh Chodesh, Musaf Amidah for Rosh Chodesh, Birkat Kohanim",
                   "file": "festivals/rosh-chodesh/musaf-amidah-for-rosh-chodesh/birkat-kohanim.json"
                 },
                 {
@@ -1773,6 +1958,7 @@
                     "en": "Peace"
                   },
                   "leaf": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.peace",
+                  "ref": "Siddur Ashkenaz, Festivals, Rosh Chodesh, Musaf Amidah for Rosh Chodesh, Peace",
                   "file": "festivals/rosh-chodesh/musaf-amidah-for-rosh-chodesh/peace.json"
                 },
                 {
@@ -1781,6 +1967,7 @@
                     "en": "Passages Ending Amidah"
                   },
                   "leaf": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.passages-ending-amidah",
+                  "ref": "Siddur Ashkenaz, Festivals, Rosh Chodesh, Musaf Amidah for Rosh Chodesh, Passages Ending Amidah",
                   "file": "festivals/rosh-chodesh/musaf-amidah-for-rosh-chodesh/passages-ending-amidah.json"
                 }
               ]
@@ -1805,6 +1992,7 @@
                     "en": "Avot"
                   },
                   "leaf": "festivals.shalosh-regalim.mussaf.avot",
+                  "ref": "Siddur Ashkenaz, Festivals, Shalosh Regalim, Mussaf, Avot",
                   "file": "festivals/shalosh-regalim/mussaf/avot.json"
                 },
                 {
@@ -1813,6 +2001,7 @@
                     "en": "Gevurot"
                   },
                   "leaf": "festivals.shalosh-regalim.mussaf.gevurot",
+                  "ref": "Siddur Ashkenaz, Festivals, Shalosh Regalim, Mussaf, Gevurot",
                   "file": "festivals/shalosh-regalim/mussaf/gevurot.json"
                 },
                 {
@@ -1821,6 +2010,7 @@
                     "en": "Kedusha"
                   },
                   "leaf": "festivals.shalosh-regalim.mussaf.kedusha",
+                  "ref": "Siddur Ashkenaz, Festivals, Shalosh Regalim, Mussaf, Kedusha",
                   "file": "festivals/shalosh-regalim/mussaf/kedusha.json"
                 },
                 {
@@ -1829,6 +2019,7 @@
                     "en": "Sanctity of the Name"
                   },
                   "leaf": "festivals.shalosh-regalim.mussaf.sanctity-of-the-name",
+                  "ref": "Siddur Ashkenaz, Festivals, Shalosh Regalim, Mussaf, Sanctity of the Name",
                   "file": "festivals/shalosh-regalim/mussaf/sanctity-of-the-name.json"
                 },
                 {
@@ -1837,6 +2028,7 @@
                     "en": "Sanctity of the Day"
                   },
                   "leaf": "festivals.shalosh-regalim.mussaf.sanctity-of-the-day",
+                  "ref": "Siddur Ashkenaz, Festivals, Shalosh Regalim, Mussaf, Sanctity of the Day",
                   "file": "festivals/shalosh-regalim/mussaf/sanctity-of-the-day.json"
                 },
                 {
@@ -1845,6 +2037,7 @@
                     "en": "Avodah"
                   },
                   "leaf": "festivals.shalosh-regalim.mussaf.avodah",
+                  "ref": "Siddur Ashkenaz, Festivals, Shalosh Regalim, Mussaf, Avodah",
                   "file": "festivals/shalosh-regalim/mussaf/avodah.json"
                 },
                 {
@@ -1853,6 +2046,7 @@
                     "en": "Modim"
                   },
                   "leaf": "festivals.shalosh-regalim.mussaf.modim",
+                  "ref": "Siddur Ashkenaz, Festivals, Shalosh Regalim, Mussaf, Modim",
                   "file": "festivals/shalosh-regalim/mussaf/modim.json"
                 },
                 {
@@ -1861,6 +2055,7 @@
                     "en": "Birkat Kohanim"
                   },
                   "leaf": "festivals.shalosh-regalim.mussaf.birkat-kohanim",
+                  "ref": "Siddur Ashkenaz, Festivals, Shalosh Regalim, Mussaf, Birkat Kohanim",
                   "file": "festivals/shalosh-regalim/mussaf/birkat-kohanim.json"
                 },
                 {
@@ -1869,6 +2064,7 @@
                     "en": "Peace"
                   },
                   "leaf": "festivals.shalosh-regalim.mussaf.peace",
+                  "ref": "Siddur Ashkenaz, Festivals, Shalosh Regalim, Mussaf, Peace",
                   "file": "festivals/shalosh-regalim/mussaf/peace.json"
                 },
                 {
@@ -1877,6 +2073,7 @@
                     "en": "Concluding Prayer"
                   },
                   "leaf": "festivals.shalosh-regalim.mussaf.concluding-prayer",
+                  "ref": "Siddur Ashkenaz, Festivals, Shalosh Regalim, Mussaf, Concluding Prayer",
                   "file": "festivals/shalosh-regalim/mussaf/concluding-prayer.json"
                 }
               ]
@@ -1901,6 +2098,7 @@
                     "en": "Entering the Sukkah"
                   },
                   "leaf": "festivals.sukkot.prayers-in-the-sukkah.entering-the-sukkah",
+                  "ref": "Siddur Ashkenaz, Festivals, Sukkot, Prayers in the Sukkah, Entering the Sukkah",
                   "file": "festivals/sukkot/prayers-in-the-sukkah/entering-the-sukkah.json"
                 },
                 {
@@ -1909,6 +2107,7 @@
                     "en": "Ushpizin"
                   },
                   "leaf": "festivals.sukkot.prayers-in-the-sukkah.ushpizin",
+                  "ref": "Siddur Ashkenaz, Festivals, Sukkot, Prayers in the Sukkah, Ushpizin",
                   "file": "festivals/sukkot/prayers-in-the-sukkah/ushpizin.json"
                 },
                 {
@@ -1917,6 +2116,7 @@
                     "en": "Leaving the Sukkah"
                   },
                   "leaf": "festivals.sukkot.prayers-in-the-sukkah.leaving-the-sukkah",
+                  "ref": "Siddur Ashkenaz, Festivals, Sukkot, Prayers in the Sukkah, Leaving the Sukkah",
                   "file": "festivals/sukkot/prayers-in-the-sukkah/leaving-the-sukkah.json"
                 }
               ]
@@ -1927,6 +2127,7 @@
                 "en": "Blessing on Lulav"
               },
               "leaf": "festivals.sukkot.blessing-on-lulav",
+              "ref": "Siddur Ashkenaz, Festivals, Sukkot, Blessing on Lulav",
               "file": "festivals/sukkot/blessing-on-lulav.json"
             },
             {
@@ -1941,6 +2142,7 @@
                     "en": "First Day of Sukkot"
                   },
                   "leaf": "festivals.sukkot.hoshaanot.first-day-of-sukkot",
+                  "ref": "Siddur Ashkenaz, Festivals, Sukkot, Hosha'anot, First Day of Sukkot",
                   "file": "festivals/sukkot/hoshaanot/first-day-of-sukkot.json"
                 },
                 {
@@ -1949,6 +2151,7 @@
                     "en": "Second Day of Sukkot"
                   },
                   "leaf": "festivals.sukkot.hoshaanot.second-day-of-sukkot",
+                  "ref": "Siddur Ashkenaz, Festivals, Sukkot, Hosha'anot, Second Day of Sukkot",
                   "file": "festivals/sukkot/hoshaanot/second-day-of-sukkot.json"
                 },
                 {
@@ -1957,6 +2160,7 @@
                     "en": "Third Day of Sukkot"
                   },
                   "leaf": "festivals.sukkot.hoshaanot.third-day-of-sukkot",
+                  "ref": "Siddur Ashkenaz, Festivals, Sukkot, Hosha'anot, Third Day of Sukkot",
                   "file": "festivals/sukkot/hoshaanot/third-day-of-sukkot.json"
                 },
                 {
@@ -1965,6 +2169,7 @@
                     "en": "Fourth Day of Sukkot"
                   },
                   "leaf": "festivals.sukkot.hoshaanot.fourth-day-of-sukkot",
+                  "ref": "Siddur Ashkenaz, Festivals, Sukkot, Hosha'anot, Fourth Day of Sukkot",
                   "file": "festivals/sukkot/hoshaanot/fourth-day-of-sukkot.json"
                 },
                 {
@@ -1973,6 +2178,7 @@
                     "en": "Fifth Day of Sukkot"
                   },
                   "leaf": "festivals.sukkot.hoshaanot.fifth-day-of-sukkot",
+                  "ref": "Siddur Ashkenaz, Festivals, Sukkot, Hosha'anot, Fifth Day of Sukkot",
                   "file": "festivals/sukkot/hoshaanot/fifth-day-of-sukkot.json"
                 },
                 {
@@ -1981,6 +2187,7 @@
                     "en": "Sixth Day of Sukkot"
                   },
                   "leaf": "festivals.sukkot.hoshaanot.sixth-day-of-sukkot",
+                  "ref": "Siddur Ashkenaz, Festivals, Sukkot, Hosha'anot, Sixth Day of Sukkot",
                   "file": "festivals/sukkot/hoshaanot/sixth-day-of-sukkot.json"
                 },
                 {
@@ -1989,6 +2196,7 @@
                     "en": "Hosha'ana Rabba"
                   },
                   "leaf": "festivals.sukkot.hoshaanot.hoshaana-rabba",
+                  "ref": "Siddur Ashkenaz, Festivals, Sukkot, Hosha'anot, Hosha'ana Rabba",
                   "file": "festivals/sukkot/hoshaanot/hoshaana-rabba.json"
                 }
               ]
@@ -2013,6 +2221,7 @@
                     "en": "Blessings on Chanukah Candles"
                   },
                   "leaf": "festivals.chanukah.service-for-lighting-chanukah-candles.blessings-on-chanukah-candles",
+                  "ref": "Siddur Ashkenaz, Festivals, Chanukah, Service for Lighting Chanukah Candles, Blessings on Chanukah Candles",
                   "file": "festivals/chanukah/service-for-lighting-chanukah-candles/blessings-on-chanukah-candles.json"
                 },
                 {
@@ -2021,6 +2230,7 @@
                     "en": "Hanerot Hallalu"
                   },
                   "leaf": "festivals.chanukah.service-for-lighting-chanukah-candles.hanerot-hallalu",
+                  "ref": "Siddur Ashkenaz, Festivals, Chanukah, Service for Lighting Chanukah Candles, Hanerot Hallalu",
                   "file": "festivals/chanukah/service-for-lighting-chanukah-candles/hanerot-hallalu.json"
                 },
                 {
@@ -2029,6 +2239,7 @@
                     "en": "Maoz Tzur"
                   },
                   "leaf": "festivals.chanukah.service-for-lighting-chanukah-candles.maoz-tzur",
+                  "ref": "Siddur Ashkenaz, Festivals, Chanukah, Service for Lighting Chanukah Candles, Maoz Tzur",
                   "file": "festivals/chanukah/service-for-lighting-chanukah-candles/maoz-tzur.json"
                 }
               ]
@@ -2047,6 +2258,7 @@
                 "en": "Fast of Gedalia"
               },
               "leaf": "festivals.selichot.fast-of-gedalia",
+              "ref": "Siddur Ashkenaz, Festivals, Selichot, Fast of Gedalia",
               "file": "festivals/selichot/fast-of-gedalia.json"
             },
             {
@@ -2055,6 +2267,7 @@
                 "en": "Ten of Tevet"
               },
               "leaf": "festivals.selichot.ten-of-tevet",
+              "ref": "Siddur Ashkenaz, Festivals, Selichot, Ten of Tevet",
               "file": "festivals/selichot/ten-of-tevet.json"
             },
             {
@@ -2063,6 +2276,7 @@
                 "en": "Fast of Esther"
               },
               "leaf": "festivals.selichot.fast-of-esther",
+              "ref": "Siddur Ashkenaz, Festivals, Selichot, Fast of Esther",
               "file": "festivals/selichot/fast-of-esther.json"
             },
             {
@@ -2071,6 +2285,7 @@
                 "en": "Seventeen of Tamuz"
               },
               "leaf": "festivals.selichot.seventeen-of-tamuz",
+              "ref": "Siddur Ashkenaz, Festivals, Selichot, Seventeen of Tamuz",
               "file": "festivals/selichot/seventeen-of-tamuz.json"
             },
             {
@@ -2079,6 +2294,7 @@
                 "en": "Yom Kippur Katan"
               },
               "leaf": "festivals.selichot.yom-kippur-katan",
+              "ref": "Siddur Ashkenaz, Festivals, Selichot, Yom Kippur Katan",
               "file": "festivals/selichot/yom-kippur-katan.json"
             },
             {
@@ -2087,6 +2303,7 @@
                 "en": "BaHaB"
               },
               "leaf": "festivals.selichot.bahab",
+              "ref": "Siddur Ashkenaz, Festivals, Selichot, BaHaB",
               "file": "festivals/selichot/bahab.json"
             }
           ]
@@ -2105,6 +2322,7 @@
             "en": "Birkat HaMazon"
           },
           "leaf": "berachot.birkat-hamazon",
+          "ref": "Siddur Ashkenaz, Berachot, Birkat HaMazon",
           "file": "berachot/birkat-hamazon.json"
         },
         {
@@ -2125,6 +2343,7 @@
                     "en": "Barachot Rishonot"
                   },
                   "leaf": "berachot.birkat-hanehenin.eating.barachot-rishonot",
+                  "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Barachot Rishonot",
                   "file": "berachot/birkat-hanehenin/eating/barachot-rishonot.json"
                 },
                 {
@@ -2139,6 +2358,7 @@
                         "en": "Al Hamichyah"
                       },
                       "leaf": "berachot.birkat-hanehenin.eating.brachot-achronot.al-hamichyah",
+                      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Brachot Achronot, Al Hamichyah",
                       "file": "berachot/birkat-hanehenin/eating/brachot-achronot/al-hamichyah.json"
                     },
                     {
@@ -2147,6 +2367,7 @@
                         "en": "Borei Nefashot"
                       },
                       "leaf": "berachot.birkat-hanehenin.eating.brachot-achronot.borei-nefashot",
+                      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Brachot Achronot, Borei Nefashot",
                       "file": "berachot/birkat-hanehenin/eating/brachot-achronot/borei-nefashot.json"
                     }
                   ]
@@ -2159,6 +2380,7 @@
                 "en": "Blessings on Sights Sounds and Smells"
               },
               "leaf": "berachot.birkat-hanehenin.blessings-on-sights-sounds-and-smells",
+              "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Blessings on Sights Sounds and Smells",
               "file": "berachot/birkat-hanehenin/blessings-on-sights-sounds-and-smells.json"
             }
           ]
@@ -2169,6 +2391,7 @@
             "en": "Birkhot Hamitzvot"
           },
           "leaf": "berachot.birkhot-hamitzvot",
+          "ref": "Siddur Ashkenaz, Berachot, Birkhot Hamitzvot",
           "file": "berachot/birkhot-hamitzvot.json"
         },
         {
@@ -2177,6 +2400,7 @@
             "en": "Asher Yatzar Etchem Badin"
           },
           "leaf": "berachot.asher-yatzar-etchem-badin",
+          "ref": "Siddur Ashkenaz, Berachot, Asher Yatzar Etchem Badin",
           "file": "berachot/asher-yatzar-etchem-badin.json"
         },
         {
@@ -2185,6 +2409,7 @@
             "en": "Tefillat HaDerech"
           },
           "leaf": "berachot.tefillat-haderech",
+          "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech",
           "file": "berachot/tefillat-haderech.json"
         },
         {
@@ -2193,6 +2418,7 @@
             "en": "Havinenu"
           },
           "leaf": "berachot.havinenu",
+          "ref": "Siddur Ashkenaz, Berachot, Havinenu",
           "file": "berachot/havinenu.json"
         }
       ]
@@ -2209,6 +2435,7 @@
             "en": "Half Kaddish"
           },
           "leaf": "kaddish.half-kaddish",
+          "ref": "Siddur Ashkenaz, Kaddish, Half Kaddish",
           "file": "kaddish/half-kaddish.json"
         },
         {
@@ -2217,6 +2444,7 @@
             "en": "Mourner's Kaddish"
           },
           "leaf": "kaddish.mourners-kaddish",
+          "ref": "Siddur Ashkenaz, Kaddish, Mourner's Kaddish",
           "file": "kaddish/mourners-kaddish.json"
         },
         {
@@ -2225,6 +2453,7 @@
             "en": "Kaddish Shalem"
           },
           "leaf": "kaddish.kaddish-shalem",
+          "ref": "Siddur Ashkenaz, Kaddish, Kaddish Shalem",
           "file": "kaddish/kaddish-shalem.json"
         },
         {
@@ -2233,6 +2462,7 @@
             "en": "Kaddish d'Rabbanan"
           },
           "leaf": "kaddish.kaddish-drabbanan",
+          "ref": "Siddur Ashkenaz, Kaddish, Kaddish d'Rabbanan",
           "file": "kaddish/kaddish-drabbanan.json"
         },
         {
@@ -2241,6 +2471,7 @@
             "en": "Kaddish achar HaKevura"
           },
           "leaf": "kaddish.kaddish-achar-hakevura",
+          "ref": "Siddur Ashkenaz, Kaddish, Kaddish achar HaKevura",
           "file": "kaddish/kaddish-achar-hakevura.json"
         },
         {
@@ -2249,6 +2480,7 @@
             "en": "Kaddish achar Hashlamat Meschet"
           },
           "leaf": "kaddish.kaddish-achar-hashlamat-meschet",
+          "ref": "Siddur Ashkenaz, Kaddish, Kaddish achar Hashlamat Meschet",
           "file": "kaddish/kaddish-achar-hashlamat-meschet.json"
         }
       ]

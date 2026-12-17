@@ -8,7 +8,8 @@ A siddur reader as an installable web app (PWA), using texts from [Sefaria](http
 - Read a whole service (e.g. weekday Shacharit) as one continuous scroll; sections load as you approach them.
 - Hebrew, English, or both (side by side on wide screens); adjustable text size; light/dark/auto theme.
 - Choice of seven Hebrew fonts with full niqqud and t'amim (Ezra SIL by default).
-- Works offline for anything you've already opened (Sefaria responses are cached by the service worker).
+- Weekday Siddur Ashkenaz is built in (`content/ashkenaz/`), so it works offline from the first launch. Other nuschaot and the Shabbat/Yom Tov learning texts load live from Sefaria and work offline once opened.
+- Each reading ends with its sources and their licenses.
 - "Continue" link on the home screen returns to the last section you read.
 
 ## Develop

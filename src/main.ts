@@ -1,6 +1,6 @@
 import './style.css';
 import { registerSW } from 'virtual:pwa-register';
-import { getIndex, getText, refFor, resolvePath, type SchemaNode } from './sefaria';
+import { getIndex, getText, refFor, resolvePath, type SchemaNode, type Source } from './sefaria';
 import { HOME, isLearningOnly, type HomeGroup } from './weekday';
 import { DEFAULT_FONT, FONTS, fontStack } from './fonts';
 
@@ -370,6 +370,7 @@ async function readView(path: string[], at?: string[]) {
     article.append(section);
   }
 
+  article.append(sourcesBox());
   app.replaceChildren(article);
   reader = { path, toc };
   tocBtn.hidden = toc.length < 2;
@@ -483,6 +484,37 @@ app.addEventListener('click', (e) => {
   mark.closest('.seg')!.querySelectorAll('.fn-mark').forEach((m) => m.setAttribute('aria-expanded', String(!list.hidden)));
 });
 
+// ---------- sources (license credits) ----------
+
+let sourcesList: HTMLUListElement | null = null;
+const shownSources = new Set<string>();
+
+/** The credits box at the end of a reading: filled in as sections load. */
+function sourcesBox(): HTMLElement {
+  shownSources.clear();
+  sourcesList = h('ul', {});
+  return h(
+    'aside',
+    { class: 'sources', hidden: '' },
+    h('h2', {}, 'Sources'),
+    sourcesList,
+    h('p', { class: 'hint' }, 'Texts from ', h('a', { href: 'https://www.sefaria.org', target: '_blank', rel: 'noopener' }, 'Sefaria'), '.'),
+  );
+}
+
+function addSources(sources: Source[], bundled: boolean) {
+  if (!sourcesList) return;
+  for (const src of sources) {
+    const key = `${src.versionTitle}|${bundled}`;
+    if (!src.versionTitle || shownSources.has(key)) continue;
+    shownSources.add(key);
+    sourcesList.append(
+      h('li', {}, src.versionTitle, ' ', h('span', { class: 'hint' }, `${src.license}${bundled ? '' : ' · loaded live'}`)),
+    );
+    sourcesList.closest('aside')!.hidden = false;
+  }
+}
+
 async function loadLeaf(section: HTMLElement) {
   const body = section.querySelector<HTMLElement>('.body')!;
   if (!body.classList.contains('pending')) return;
@@ -497,7 +529,17 @@ async function loadLeaf(section: HTMLElement) {
       he.append(sanitize(t.he[i] ?? ''));
       const en = h('p', { class: 'en', lang: 'en', dir: 'ltr' });
       const notes: DocumentFragment[] = [];
-      en.append(sanitize(t.en[i] ?? '', notes));
+      const bundledNotes = t.notes?.[i];
+      if (bundledNotes) {
+        // Bundled text marks notes with <sup>n</sup> and keeps them separately.
+        en.append(sanitize(t.en[i] ?? ''));
+        en.querySelectorAll('sup').forEach((sup) => {
+          if (/^\d+$/.test(sup.textContent ?? '')) sup.replaceWith(noteMarker(sup.textContent!));
+        });
+        notes.push(...bundledNotes.map((n) => sanitize(n)));
+      } else {
+        en.append(sanitize(t.en[i] ?? '', notes));
+      }
       row.append(he, en);
       if (isInstruction(he)) row.classList.add('instruction');
       if (notes.length) {
@@ -510,6 +552,7 @@ async function loadLeaf(section: HTMLElement) {
       frag.append(row);
     }
     if (!rows) frag.append(h('p', { class: 'empty' }, 'No text available.'));
+    addSources(t.sources, t.bundled);
     // If this section is above the screen, growing it would push what you're reading down.
     // Compensate, so the view stays put (browsers' own scroll anchoring isn't reliable on iOS).
     const above = section.getBoundingClientRect().top < 0;

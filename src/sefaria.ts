@@ -1,6 +1,8 @@
 // Thin client for the parts of the Sefaria API the siddur needs.
 // Docs: https://developers.sefaria.org/
 
+import { SNAPSHOT_BOOK, snapshotEmpty, snapshotIndex, snapshotLeaf, type Source } from './snapshot';
+
 const API = 'https://www.sefaria.org/api';
 
 export interface SchemaNode {
@@ -47,7 +49,8 @@ const indexCache = new Map<string, Promise<SchemaNode>>();
 export function getIndex(book: string): Promise<SchemaNode> {
   let p = indexCache.get(book);
   if (!p) {
-    p = fetchJson(`${API}/v2/index/${encodeURIComponent(book.replace(/ /g, '_'))}`).then((d) => {
+    const raw = book === SNAPSHOT_BOOK ? Promise.resolve(snapshotIndex) : fetchJson(`${API}/v2/index/${encodeURIComponent(book.replace(/ /g, '_'))}`);
+    p = raw.then((d: any) => {
       const root = normalize(d.schema);
       root.title = d.title;
       root.heTitle = d.heTitle;
@@ -59,9 +62,17 @@ export function getIndex(book: string): Promise<SchemaNode> {
   return p;
 }
 
+export type { Source };
+
 export interface LeafText {
   he: string[];
+  /** English. Live text has Sefaria's footnote markup; bundled text has <sup>n</sup> plus `notes`. */
   en: string[];
+  /** Footnotes per segment (bundled text only). */
+  notes?: (string[] | undefined)[];
+  sources: Source[];
+  /** True if this came from the bundled snapshot. */
+  bundled: boolean;
 }
 
 function flatten(t: unknown): string[] {
@@ -73,23 +84,41 @@ function flatten(t: unknown): string[] {
 
 const textCache = new Map<string, Promise<LeafText>>();
 
-/** Hebrew + default English text for a leaf ref, flattened into segments. */
+/** Hebrew + English text for a leaf ref, flattened into segments: from the snapshot if it has the ref, else live. */
 export function getText(ref: string): Promise<LeafText> {
   let p = textCache.get(ref);
   if (!p) {
-    const url = `${API}/v3/texts/${encodeURIComponent(ref)}?version=hebrew&version=english&return_format=default`;
-    p = fetchJson(url).then((d) => {
-      const out: LeafText = { he: [], en: [] };
-      for (const v of d.versions ?? []) {
-        if (v.language === 'he' && !out.he.length) out.he = flatten(v.text);
-        if (v.language === 'en' && !out.en.length) out.en = flatten(v.text);
-      }
-      return out;
-    });
+    const bundled = snapshotLeaf(ref);
+    p = bundled ? bundled.then(fromSnapshot) : fetchLive(ref);
     p.catch(() => textCache.delete(ref));
     textCache.set(ref, p);
   }
   return p;
+}
+
+function fromSnapshot(leaf: Awaited<NonNullable<ReturnType<typeof snapshotLeaf>>>): LeafText {
+  return {
+    he: leaf.segments.map((s) => s.he),
+    en: leaf.segments.map((s) => s.en),
+    notes: leaf.segments.map((s) => s.notes),
+    sources: [leaf.source.he, ...(leaf.source.en ? [leaf.source.en] : [])],
+    bundled: true,
+  };
+}
+
+async function fetchLive(ref: string): Promise<LeafText> {
+  const out: LeafText = { he: [], en: [], sources: [], bundled: false };
+  // Some sections exist in the index but have no text on Sefaria (the import lists them).
+  if (snapshotEmpty(ref)) return out;
+  const d = await fetchJson(`${API}/v3/texts/${encodeURIComponent(ref)}?version=hebrew&version=english&return_format=default`);
+  for (const v of d.versions ?? []) {
+    const lang = v.language as 'he' | 'en';
+    if ((lang === 'he' || lang === 'en') && !out[lang].length) {
+      out[lang] = flatten(v.text);
+      out.sources.push({ versionTitle: String(v.versionTitle ?? '').trim(), license: v.license ?? 'unknown' });
+    }
+  }
+  return out;
 }
 
 async function fetchJson(url: string): Promise<any> {
