@@ -1,3 +1,84 @@
+/* Hebrew fonts (see src/fonts.ts and public/fonts/README.md). The service
+   worker precaches all of them so any choice works offline. */
+@font-face {
+  font-family: 'Ezra SIL SR';
+  src: url('/fonts/ezra-sil/EzraSILSR.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Shlomo';
+  src: url('/fonts/shlomo/Shlomo.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Shlomo';
+  src: url('/fonts/shlomo/ShlomoBold.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Taamey Frank CLM';
+  src: url('/fonts/taamey-frank/regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Taamey Frank CLM';
+  src: url('/fonts/taamey-frank/bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Taamey Ashkenaz';
+  src: url('/fonts/taamey-ashkenaz/regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Taamey Ashkenaz';
+  src: url('/fonts/taamey-ashkenaz/bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Keter YG';
+  src: url('/fonts/keter-yg/regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Keter YG';
+  src: url('/fonts/keter-yg/bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Hadassah Sofer';
+  src: url('/fonts/hadassah/regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Hadassah Sofer';
+  src: url('/fonts/hadassah/bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Taamey David CLM';
+  src: url('/fonts/taamey-david/regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Taamey David CLM';
+  src: url('/fonts/taamey-david/bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
 :root {
   --bg: #fbf8f2;
   --fg: #1d1b18;
@@ -6,7 +87,8 @@
   --accent: #1f3a5f;
   --card: #ffffff;
   --font-scale: 1;
-  --he-font: 'Frank Ruhl Libre', 'Taamey Frank CLM', 'SBL Hebrew', 'Times New Roman', serif;
+  /* Set from the font setting in main.ts; this is the fallback. */
+  --he-font: 'Ezra SIL SR', 'SBL Hebrew', 'Times New Roman', serif;
   --en-font: Georgia, 'Iowan Old Style', serif;
   --ui-font: system-ui, -apple-system, 'Segoe UI', sans-serif;
   color-scheme: light;
@@ -424,8 +506,30 @@ dialog legend {
   font-size: 0.9rem;
   font-weight: 600;
 }
-dialog fieldset[data-group='nusach'] {
+dialog fieldset[data-group='nusach'],
+dialog fieldset[data-group='font'] {
   flex-direction: column;
+}
+dialog fieldset[data-group='font'] {
+  gap: 0.3rem;
+}
+dialog label.font-choice {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 0.6rem;
+  align-items: center;
+  padding: 0.35rem 0;
+}
+dialog label.font-choice input {
+  grid-row: span 2;
+}
+dialog label.font-choice .font-sample {
+  font-size: 1.45rem;
+  line-height: 1.5;
+  text-align: right;
+}
+dialog label.font-choice .font-name {
+  font-size: 0.85rem;
 }
 dialog label {
   display: inline-flex;
