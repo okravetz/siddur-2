@@ -39,6 +39,8 @@
 
 body {
   margin: 0;
+  /* The reader compensates for text loading above the screen itself (see loadLeaf). */
+  overflow-anchor: none;
   background: var(--bg);
   color: var(--fg);
   font-family: var(--ui-font);
@@ -77,6 +79,9 @@ a {
   font: 600 1.15rem var(--ui-font);
   text-decoration: none;
   cursor: pointer;
+}
+.topbar button[hidden] {
+  display: none;
 }
 #crumbs {
   flex: 1;
@@ -340,7 +345,7 @@ button {
 
 /* ---------- settings ---------- */
 
-dialog#settings {
+dialog.sheet {
   width: min(28rem, 100vw);
   max-height: min(90dvh, 44rem);
   margin: auto auto 0;
@@ -351,7 +356,7 @@ dialog#settings {
   color: var(--fg);
 }
 @media (min-width: 40rem) {
-  dialog#settings {
+  dialog.sheet {
     margin: auto;
     border-radius: 1rem;
   }
@@ -360,7 +365,7 @@ dialog#settings {
 html:has(dialog[open]) {
   overflow: hidden;
 }
-dialog#settings {
+dialog.sheet {
   overscroll-behavior: contain;
 }
 dialog::backdrop {
@@ -442,6 +447,58 @@ dialog p.hint {
 }
 dialog input[type='range'] {
   width: 100%;
+}
+
+.toc-list {
+  list-style: none;
+  margin: 0 -1.25rem;
+  padding: 0.25rem 0 0;
+}
+.toc-item {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.6rem 1.25rem;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  text-align: left;
+}
+.toc-item .en {
+  order: 1;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.toc-item .he {
+  order: 2;
+  margin-left: auto;
+  font-family: var(--he-font);
+  font-size: 1.15rem;
+  direction: rtl;
+}
+.toc-item.level-0 {
+  font-weight: 600;
+}
+.toc-item.level-0 .he {
+  color: var(--accent);
+}
+/* Indent each language from its own side, so nesting shows in Hebrew too. */
+.toc-item.level-1 .en { margin-left: 0.9rem; }
+.toc-item.level-1 .he { margin-right: 0.9rem; }
+.toc-item.level-2 .en { margin-left: 1.8rem; }
+.toc-item.level-2 .he { margin-right: 1.8rem; }
+.toc-item.level-3 .en { margin-left: 2.7rem; }
+.toc-item.level-3 .he { margin-right: 2.7rem; }
+.toc-list li.current .toc-item {
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+:root[data-lang='he'] .toc-item .en {
+  display: none;
+}
+:root[data-lang='en'] .toc-item .he {
+  display: none;
 }
 
 .credit {
