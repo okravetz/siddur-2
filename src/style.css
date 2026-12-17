@@ -80,6 +80,10 @@
 }
 
 :root {
+  /* Stop Android browsers from enlarging text they think is too small (font boosting):
+     it kicks in unpredictably on reflow, e.g. when instructions are hidden and shown. */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
   --bg: #fbf8f2;
   --fg: #1d1b18;
   --muted: #6b655c;
@@ -126,7 +130,6 @@ body {
   background: var(--bg);
   color: var(--fg);
   font-family: var(--ui-font);
-  -webkit-text-size-adjust: 100%;
 }
 
 a {
