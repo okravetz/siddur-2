@@ -1,0 +1,8 @@
+{
+  "id": "minchah.amida.knowledge",
+  "title": {"he":"דעת","en":"Knowledge"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Minchah, Amida, Knowledge","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"minchah.amida.knowledge.1","he":"<b>אַתָּה חוֹנֵן</b> לְאָדָם דַּֽעַת וּמְלַמֵּד לֶאֱנוֹשׁ בִּינָה: חָנֵּֽנוּ מֵאִתְּ֒ךָ דֵּעָה בִּינָה וְהַשְׂכֵּל: בָּרוּךְ אַתָּה יְהֹוָה חוֹנֵן הַדָּֽעַת:","en":"You favor man with perception<sup>1</sup> and teach mankind understanding. Grant us knowledge, understanding and intellect from You. Blessed are You, Adonoy, Grantor of perception.","notes":["The blessing “You favor man with perception” begins the group of thirteen petitions which make up the “intermediate” section of <i>Shemoneh Esrei.</i> The first six petitions (blessings 4-9) are for our individual needs and well-being: understanding, repentance, forgiveness of sins, deliverance from trouble, from illness, and from want. Though these six petitions are of a personal nature, they voice the needs of all mankind. Note that the worshipper prays for his spiritual needs—knowledge, repentance, and forgiveness before he prays for his physical wants."],"src":0}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "festivals.shalosh-regalim.mussaf.avodah",
+  "title": {"he":"עבודה","en":"Avodah"},
+  "source": {"ref":"Siddur Ashkenaz, Festivals, Shalosh Regalim, Mussaf, Avodah","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"}},
+  "segments": [
+    {"id":"festivals.shalosh-regalim.mussaf.avodah.1","he":"רְצֵה ה' אֱלהֵינוּ בְּעַמְּךָ יִשרָאֵל וְבִתְפִלָּתָם שְׁעֵה. וְהָשֵׁב אֶת הָעֲבודָה לִדְבִיר בֵּיתֶךָ. וְאִשֵּׁי יִשרָאֵל וּתְפִלָּתָם. בְּאַהֲבָה תְקַבֵּל בְּרָצון. וּתְהִי לְרָצון תָּמִיד עֲבודַת יִשרָאֵל עַמֶּךָ:","en":"","src":0},
+    {"id":"festivals.shalosh-regalim.mussaf.avodah.2","he":"בחזרת הש\"ץ אומרים כאן ותערב:","en":"","src":1},
+    {"id":"festivals.shalosh-regalim.mussaf.avodah.3","he":"וְתֶחֱזֶינָה עֵינֵינוּ בְּשׁוּבְךָ לְצִיּון בְּרַחֲמִים:","en":"","src":2},
+    {"id":"festivals.shalosh-regalim.mussaf.avodah.4","he":"בָּרוּךְ אַתָּה ה'. הַמַּחֲזִיר שְׁכִינָתו לְצִיּון:","en":"","src":3}
+  ]
+}

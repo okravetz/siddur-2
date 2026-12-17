@@ -1,0 +1,9 @@
+{
+  "id": "shacharit.pesukei-dezimra.psalm-130",
+  "title": {"he":"תהילים קל","en":"Psalm 130"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Psalm 130","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"shacharit.pesukei-dezimra.psalm-130.1","he":"<small>בעשרת ימי תשובה מוסיפין:</small>","en":"<i>During the Ten Days of Penitence add:</i>","src":0},
+    {"id":"shacharit.pesukei-dezimra.psalm-130.2","he":"<b>שִׁיר הַמַּעֲלוֹת</b> מִמַּעֲמַקִּים קְרָאתִֽיךָ יְהֹוָה: אֲדֹנָי שִׁמְעָה בְקוֹלִי תִּהְיֶֽינָה אָזְנֶֽיךָ קַשֻּׁבוֹת לְקוֹל תַּחֲנוּנָי: אִם־עֲוֹנוֹת תִּשְׁמָר־יָהּ אֲדֹנָי מִי יַעֲמֹד: כִּי־עִמְּ֒ךָ הַסְּ֒לִיחָה לְמַֽעַן תִּוָּרֵא: קִוִּיתִי יְהֹוָה קִוְּתָה נַפְשִׁי וְלִדְבָרוֹ הוֹחָֽלְתִּי: נַפְשִׁי לַאדֹנָי מִשֹּׁמְ֒רִים לַבֹּֽקֶר שֹׁמְ֒רִים לַבֹּֽקֶר: יַחֵל יִשְׂרָאֵל אֶל־יְהֹוָה כִּי־עִם־יְהֹוָה הַחֶֽסֶד וְהַרְבֵּה עִמּוֹ פְדוּת: וְהוּא יִפְדֶּה אֶת־יִשְׂרָאֵל מִכֹּל עֲוֹנוֹתָיו:","en":"A Song of Ascents. Out of the depths I have called to You, Adonoy. My Master, hear my voice; let Your ears be attentive to the voice of my supplications. If You God should take account of iniquities, my Master, who could survive? For with You is forgiveness, in order that You be feared. I hope for Adonoy, my soul hopes; and for His word, I wait. My soul [waits] for my Master more than the watchman [waits] for the morning, [more than] the watchman [waits] for the morning. Wait, Israel, upon Adonoy, for with Adonoy there is loving-kindness, and with Him there is much redemption. And He will redeem Israel from all its iniquities.","src":1}
+  ]
+}

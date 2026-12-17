@@ -1,0 +1,13 @@
+{
+  "id": "shacharit.amidah.birkat-kohanim",
+  "title": {"he":"ברכת כוהנים","en":"Birkat Kohanim"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Shacharit, Amidah, Birkat Kohanim","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"shacharit.amidah.birkat-kohanim.1","he":"<small>הטעם שתקנו לברך את ישראל בסוף כל תפלה לפי שהתפלות כנגד תמידין תקנום וכמו שבכל פעם בהשלים העבודה היו הכהנים מברכין את ישראל כמו שנאמר וישא אהרן את ידיו אל העם ויברכם וגומ' וכתיב כה תברכו את בני ישראל וגו'. (אבודרהם)</small>","en":"<i>In Leviticus 9:22, we find that after he completed the Divine offering, Aaron lifted up his hands and blessed the people. In a like manner, his descendants, the </i>Kohanim,<i> uttered the priestly blessing after performing the Temple Service. In our days, on the occasions when the </i>kohanim<i> recite the priestly blessings, they do so immediately after the “We are thankful” prayer which terminates the </i>Avodah<i> (Service) section of the </i>Shemoneh Esrei.<i> When </i>Kohanim<i> do not recite the blessings, the blessings are mentioned by the </i>Chazzan<i> in his repetition of the </i>Shemoneh Esrei<i>.—<i>Avudraham</i></i>","src":0},
+    {"id":"shacharit.amidah.birkat-kohanim.2","he":"<small>שליח ציבור:</small>","en":"<i>To be said by the Chazzan</i>","src":1},
+    {"id":"shacharit.amidah.birkat-kohanim.3","he":"אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ בָּרְ֒כֵֽנוּ בַבְּ֒רָכָה הַמְּ֒שֻׁלֶּֽשֶׁת בַּתּוֹרָה הַכְּ֒תוּבָה עַל יְדֵי משֶׁה עַבְדֶּֽךָ, הָאֲמוּרָה מִפִּי אַהֲרֹן וּבָנָיו כֹּהֲנִים עַם קְדוֹשֶֽׁךָ כָּאָמוּר:","en":"Our God, and God of our fathers, bless us with the threefold blessing of the Torah, written by the hand of Moses, Your servant, pronounced from the mouth of Aaron and his sons, the <i>kohanim,</i> Your holy people; as it is said:","src":2},
+    {"id":"shacharit.amidah.birkat-kohanim.4","he":"יְבָרֶכְ֒ךָ יְהֹוָה וְיִשְׁמְ֒רֶֽךָ:","en":"Adonoy bless you and guard you.","src":3},
+    {"id":"shacharit.amidah.birkat-kohanim.5","he":"יָאֵר יְהֹוָה פָּנָיו אֵלֶֽיךָ וִיחֻנֶּֽךָּ:","en":"Adonoy shine His countenance upon you and be gracious unto you.","src":4},
+    {"id":"shacharit.amidah.birkat-kohanim.6","he":"יִשָּׂא יְהֹוָה פָּנָיו אֵלֶֽיךָ וְיָשֵׂם לְךָ שָׁלוֹם:","en":"Adonoy turn His countenance toward you and grant you peace.<sup>1</sup>","notes":["<i>Rashi</i> paraphrases this blessing with the words יכבש כעסו, “May He withhold His anger.”"],"src":5}
+  ]
+}

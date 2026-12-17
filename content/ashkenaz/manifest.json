@@ -1,0 +1,2257 @@
+{
+  "book": "Siddur Ashkenaz",
+  "retrieved": "2026-12-17",
+  "via": "Sefaria (https://www.sefaria.org), API v3",
+  "sources": [
+    {
+      "lang": "he",
+      "versionTitle": "The Metsudah siddur, 1981",
+      "license": "CC-BY",
+      "source": "https://www.nli.org.il/he/books/NNL_ALEPH002211687"
+    },
+    {
+      "lang": "en",
+      "versionTitle": "Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981",
+      "license": "CC-BY",
+      "source": "https://www.nli.org.il/he/books/NNL_ALEPH002211687"
+    },
+    {
+      "lang": "he",
+      "versionTitle": "Daat Siddur Ashkenaz",
+      "license": "Public Domain",
+      "source": "http://www.daat.ac.il/daat/sidurim/tohen3.htm"
+    },
+    {
+      "lang": "he",
+      "versionTitle": "The Metsudah siddur: a new linear siddur with English translation by Avrohom Davis, 1981",
+      "license": "CC-BY",
+      "source": "https://www.nli.org.il/he/books/NNL_ALEPH002211687"
+    },
+    {
+      "lang": "en",
+      "versionTitle": "Sefaria Community Translation",
+      "license": "CC0",
+      "source": "https://www.sefaria.org"
+    }
+  ],
+  "skipped": [
+    {
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Prayers for Welfare of the People",
+      "reason": "no text on Sefaria"
+    },
+    {
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Ten Commandments",
+      "reason": "Hebrew only in versions not on our list: Tanach with Nikkud (unknown)"
+    },
+    {
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Vidui and 13 Middot",
+      "reason": "no text on Sefaria"
+    },
+    {
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha",
+      "reason": "Hebrew only in versions not on our list: Siddur Veshinantam (unknown)"
+    }
+  ],
+  "toc": [
+    {
+      "title": {
+        "he": "ימי חול",
+        "en": "Weekday"
+      },
+      "children": [
+        {
+          "title": {
+            "he": "תפילת שחרית",
+            "en": "Shacharit"
+          },
+          "children": [
+            {
+              "title": {
+                "he": "הכנה לתפילה",
+                "en": "Preparatory Prayers"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "מודה אני",
+                    "en": "Modeh Ani"
+                  },
+                  "leaf": "shacharit.preparatory-prayers.modeh-ani",
+                  "file": "shacharit/preparatory-prayers/modeh-ani.json"
+                },
+                {
+                  "title": {
+                    "he": "נטילת ידים",
+                    "en": "Netilat Yadayim"
+                  },
+                  "leaf": "shacharit.preparatory-prayers.netilat-yadayim",
+                  "file": "shacharit/preparatory-prayers/netilat-yadayim.json"
+                },
+                {
+                  "title": {
+                    "he": "אשר יצר",
+                    "en": "Asher Yatzar"
+                  },
+                  "leaf": "shacharit.preparatory-prayers.asher-yatzar",
+                  "file": "shacharit/preparatory-prayers/asher-yatzar.json"
+                },
+                {
+                  "title": {
+                    "he": "אלהי נשמה",
+                    "en": "Elokai Neshama"
+                  },
+                  "leaf": "shacharit.preparatory-prayers.elokai-neshama",
+                  "file": "shacharit/preparatory-prayers/elokai-neshama.json"
+                },
+                {
+                  "title": {
+                    "he": "ציצית",
+                    "en": "Tzitzit"
+                  },
+                  "leaf": "shacharit.preparatory-prayers.tzitzit",
+                  "file": "shacharit/preparatory-prayers/tzitzit.json"
+                },
+                {
+                  "title": {
+                    "he": "ברכות התורה",
+                    "en": "Torah Blessings"
+                  },
+                  "leaf": "shacharit.preparatory-prayers.torah-blessings",
+                  "file": "shacharit/preparatory-prayers/torah-blessings.json"
+                },
+                {
+                  "title": {
+                    "he": "לימוד תורה",
+                    "en": "Torah Study"
+                  },
+                  "leaf": "shacharit.preparatory-prayers.torah-study",
+                  "file": "shacharit/preparatory-prayers/torah-study.json"
+                },
+                {
+                  "title": {
+                    "he": "טלית",
+                    "en": "Tallit"
+                  },
+                  "leaf": "shacharit.preparatory-prayers.tallit",
+                  "file": "shacharit/preparatory-prayers/tallit.json"
+                },
+                {
+                  "title": {
+                    "he": "תפילין",
+                    "en": "Tefillin"
+                  },
+                  "leaf": "shacharit.preparatory-prayers.tefillin",
+                  "file": "shacharit/preparatory-prayers/tefillin.json"
+                },
+                {
+                  "title": {
+                    "he": "מה טובו",
+                    "en": "Ma Tovu"
+                  },
+                  "leaf": "shacharit.preparatory-prayers.ma-tovu",
+                  "file": "shacharit/preparatory-prayers/ma-tovu.json"
+                },
+                {
+                  "title": {
+                    "he": "אדון עולם",
+                    "en": "Adon Olam"
+                  },
+                  "leaf": "shacharit.preparatory-prayers.adon-olam",
+                  "file": "shacharit/preparatory-prayers/adon-olam.json"
+                },
+                {
+                  "title": {
+                    "he": "יגדל",
+                    "en": "Yigdal"
+                  },
+                  "leaf": "shacharit.preparatory-prayers.yigdal",
+                  "file": "shacharit/preparatory-prayers/yigdal.json"
+                },
+                {
+                  "title": {
+                    "he": "ברכות השחר",
+                    "en": "Morning Blessings"
+                  },
+                  "leaf": "shacharit.preparatory-prayers.morning-blessings",
+                  "file": "shacharit/preparatory-prayers/morning-blessings.json"
+                },
+                {
+                  "title": {
+                    "he": "עקדה",
+                    "en": "Akedah"
+                  },
+                  "leaf": "shacharit.preparatory-prayers.akedah",
+                  "file": "shacharit/preparatory-prayers/akedah.json"
+                },
+                {
+                  "title": {
+                    "he": "עול מלכות שמים",
+                    "en": "Sovereignty of Heaven"
+                  },
+                  "leaf": "shacharit.preparatory-prayers.sovereignty-of-heaven",
+                  "file": "shacharit/preparatory-prayers/sovereignty-of-heaven.json"
+                },
+                {
+                  "title": {
+                    "he": "קרבנות",
+                    "en": "Korbanot"
+                  },
+                  "children": [
+                    {
+                      "title": {
+                        "he": "פרשת הכיור",
+                        "en": "Kiyor"
+                      },
+                      "leaf": "shacharit.preparatory-prayers.korbanot.kiyor",
+                      "file": "shacharit/preparatory-prayers/korbanot/kiyor.json"
+                    },
+                    {
+                      "title": {
+                        "he": "פרשת תרומת הדשן",
+                        "en": "Terumat HaDeshen"
+                      },
+                      "leaf": "shacharit.preparatory-prayers.korbanot.terumat-hadeshen",
+                      "file": "shacharit/preparatory-prayers/korbanot/terumat-hadeshen.json"
+                    },
+                    {
+                      "title": {
+                        "he": "פרשת קרבן תמיד",
+                        "en": "Korban HaTamid"
+                      },
+                      "leaf": "shacharit.preparatory-prayers.korbanot.korban-hatamid",
+                      "file": "shacharit/preparatory-prayers/korbanot/korban-hatamid.json"
+                    },
+                    {
+                      "title": {
+                        "he": "פרשת הקטורת",
+                        "en": "Ketoret"
+                      },
+                      "leaf": "shacharit.preparatory-prayers.korbanot.ketoret",
+                      "file": "shacharit/preparatory-prayers/korbanot/ketoret.json"
+                    },
+                    {
+                      "title": {
+                        "he": "סדר המערכה",
+                        "en": "Order of the Temple Service"
+                      },
+                      "leaf": "shacharit.preparatory-prayers.korbanot.order-of-the-temple-service",
+                      "file": "shacharit/preparatory-prayers/korbanot/order-of-the-temple-service.json"
+                    },
+                    {
+                      "title": {
+                        "he": "דיני זבחים",
+                        "en": "Laws of Sacrifices"
+                      },
+                      "leaf": "shacharit.preparatory-prayers.korbanot.laws-of-sacrifices",
+                      "file": "shacharit/preparatory-prayers/korbanot/laws-of-sacrifices.json"
+                    },
+                    {
+                      "title": {
+                        "he": "ברייתא דרבי ישמעאל",
+                        "en": "Baraita of Rabbi Yishmael"
+                      },
+                      "leaf": "shacharit.preparatory-prayers.korbanot.baraita-of-rabbi-yishmael",
+                      "file": "shacharit/preparatory-prayers/korbanot/baraita-of-rabbi-yishmael.json"
+                    },
+                    {
+                      "title": {
+                        "he": "קדיש דרבנן",
+                        "en": "Kaddish DeRabbanan"
+                      },
+                      "leaf": "shacharit.preparatory-prayers.korbanot.kaddish-derabbanan",
+                      "file": "shacharit/preparatory-prayers/korbanot/kaddish-derabbanan.json"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "he": "פסוקי דזמרה",
+                "en": "Pesukei Dezimra"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "מזמור שיר",
+                    "en": "Introductory Psalm"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.introductory-psalm",
+                  "file": "shacharit/pesukei-dezimra/introductory-psalm.json"
+                },
+                {
+                  "title": {
+                    "he": "קדיש יתום",
+                    "en": "Mourner's Kaddish"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.mourners-kaddish",
+                  "file": "shacharit/pesukei-dezimra/mourners-kaddish.json"
+                },
+                {
+                  "title": {
+                    "he": "ברוך שאמר",
+                    "en": "Barukh She'amar"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.barukh-sheamar",
+                  "file": "shacharit/pesukei-dezimra/barukh-sheamar.json"
+                },
+                {
+                  "title": {
+                    "he": "הודו",
+                    "en": "Hodu"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.hodu",
+                  "file": "shacharit/pesukei-dezimra/hodu.json"
+                },
+                {
+                  "title": {
+                    "he": "מזמור לתודה",
+                    "en": "Mizmor Letoda"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.mizmor-letoda",
+                  "file": "shacharit/pesukei-dezimra/mizmor-letoda.json"
+                },
+                {
+                  "title": {
+                    "he": "יהי כבוד",
+                    "en": "Yehi Chevod"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.yehi-chevod",
+                  "file": "shacharit/pesukei-dezimra/yehi-chevod.json"
+                },
+                {
+                  "title": {
+                    "he": "אשרי",
+                    "en": "Ashrei"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.ashrei",
+                  "file": "shacharit/pesukei-dezimra/ashrei.json"
+                },
+                {
+                  "title": {
+                    "he": "תהילים קמו",
+                    "en": "Psalm 146"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.psalm-146",
+                  "file": "shacharit/pesukei-dezimra/psalm-146.json"
+                },
+                {
+                  "title": {
+                    "he": "תהילים קמז",
+                    "en": "Psalm 147"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.psalm-147",
+                  "file": "shacharit/pesukei-dezimra/psalm-147.json"
+                },
+                {
+                  "title": {
+                    "he": "תהילים קמח",
+                    "en": "Psalm 148"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.psalm-148",
+                  "file": "shacharit/pesukei-dezimra/psalm-148.json"
+                },
+                {
+                  "title": {
+                    "he": "תהילים קמט",
+                    "en": "Psalm 149"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.psalm-149",
+                  "file": "shacharit/pesukei-dezimra/psalm-149.json"
+                },
+                {
+                  "title": {
+                    "he": "תהילים קנ",
+                    "en": "Psalm 150"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.psalm-150",
+                  "file": "shacharit/pesukei-dezimra/psalm-150.json"
+                },
+                {
+                  "title": {
+                    "he": "ברוך ה׳",
+                    "en": "Closing Verses"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.closing-verses",
+                  "file": "shacharit/pesukei-dezimra/closing-verses.json"
+                },
+                {
+                  "title": {
+                    "he": "ויברך דוד",
+                    "en": "Vayevarech David"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.vayevarech-david",
+                  "file": "shacharit/pesukei-dezimra/vayevarech-david.json"
+                },
+                {
+                  "title": {
+                    "he": "אתה הוא",
+                    "en": "Ata Hu"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.ata-hu",
+                  "file": "shacharit/pesukei-dezimra/ata-hu.json"
+                },
+                {
+                  "title": {
+                    "he": "אז ישיר",
+                    "en": "Az Yashir"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.az-yashir",
+                  "file": "shacharit/pesukei-dezimra/az-yashir.json"
+                },
+                {
+                  "title": {
+                    "he": "ישתבח",
+                    "en": "Yishtabach"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.yishtabach",
+                  "file": "shacharit/pesukei-dezimra/yishtabach.json"
+                },
+                {
+                  "title": {
+                    "he": "תהילים קל",
+                    "en": "Psalm 130"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.psalm-130",
+                  "file": "shacharit/pesukei-dezimra/psalm-130.json"
+                },
+                {
+                  "title": {
+                    "he": "חצי קדיש",
+                    "en": "Half Kaddish"
+                  },
+                  "leaf": "shacharit.pesukei-dezimra.half-kaddish",
+                  "file": "shacharit/pesukei-dezimra/half-kaddish.json"
+                }
+              ]
+            },
+            {
+              "title": {
+                "he": "ברכות קריאת שמע",
+                "en": "Blessings of the Shema"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "ברכו",
+                    "en": "Barchu"
+                  },
+                  "leaf": "shacharit.blessings-of-the-shema.barchu",
+                  "file": "shacharit/blessings-of-the-shema/barchu.json"
+                },
+                {
+                  "title": {
+                    "he": "יוצר אור",
+                    "en": "First Blessing before Shema"
+                  },
+                  "leaf": "shacharit.blessings-of-the-shema.first-blessing-before-shema",
+                  "file": "shacharit/blessings-of-the-shema/first-blessing-before-shema.json"
+                },
+                {
+                  "title": {
+                    "he": "אהבת ישראל",
+                    "en": "Second Blessing before Shema"
+                  },
+                  "leaf": "shacharit.blessings-of-the-shema.second-blessing-before-shema",
+                  "file": "shacharit/blessings-of-the-shema/second-blessing-before-shema.json"
+                },
+                {
+                  "title": {
+                    "he": "שמע",
+                    "en": "Shema"
+                  },
+                  "leaf": "shacharit.blessings-of-the-shema.shema",
+                  "file": "shacharit/blessings-of-the-shema/shema.json"
+                },
+                {
+                  "title": {
+                    "he": "גאל ישראל",
+                    "en": "Blessing after Shema"
+                  },
+                  "leaf": "shacharit.blessings-of-the-shema.blessing-after-shema",
+                  "file": "shacharit/blessings-of-the-shema/blessing-after-shema.json"
+                }
+              ]
+            },
+            {
+              "title": {
+                "he": "עמידה",
+                "en": "Amidah"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "אבות",
+                    "en": "Patriarchs"
+                  },
+                  "leaf": "shacharit.amidah.patriarchs",
+                  "file": "shacharit/amidah/patriarchs.json"
+                },
+                {
+                  "title": {
+                    "he": "גבורות",
+                    "en": "Divine Might"
+                  },
+                  "leaf": "shacharit.amidah.divine-might",
+                  "file": "shacharit/amidah/divine-might.json"
+                },
+                {
+                  "title": {
+                    "he": "קדושת השם",
+                    "en": "Holiness of God"
+                  },
+                  "leaf": "shacharit.amidah.holiness-of-god",
+                  "file": "shacharit/amidah/holiness-of-god.json"
+                },
+                {
+                  "title": {
+                    "he": "קדושה",
+                    "en": "Kedushah"
+                  },
+                  "leaf": "shacharit.amidah.kedushah",
+                  "file": "shacharit/amidah/kedushah.json"
+                },
+                {
+                  "title": {
+                    "he": "דעת",
+                    "en": "Knowledge"
+                  },
+                  "leaf": "shacharit.amidah.knowledge",
+                  "file": "shacharit/amidah/knowledge.json"
+                },
+                {
+                  "title": {
+                    "he": "תשובה",
+                    "en": "Repentance"
+                  },
+                  "leaf": "shacharit.amidah.repentance",
+                  "file": "shacharit/amidah/repentance.json"
+                },
+                {
+                  "title": {
+                    "he": "סליחה",
+                    "en": "Forgiveness"
+                  },
+                  "leaf": "shacharit.amidah.forgiveness",
+                  "file": "shacharit/amidah/forgiveness.json"
+                },
+                {
+                  "title": {
+                    "he": "גאולה",
+                    "en": "Redemption"
+                  },
+                  "leaf": "shacharit.amidah.redemption",
+                  "file": "shacharit/amidah/redemption.json"
+                },
+                {
+                  "title": {
+                    "he": "רפואה",
+                    "en": "Healing"
+                  },
+                  "leaf": "shacharit.amidah.healing",
+                  "file": "shacharit/amidah/healing.json"
+                },
+                {
+                  "title": {
+                    "he": "ברכת השנים",
+                    "en": "Prosperity"
+                  },
+                  "leaf": "shacharit.amidah.prosperity",
+                  "file": "shacharit/amidah/prosperity.json"
+                },
+                {
+                  "title": {
+                    "he": "קבוץ גליות",
+                    "en": "Gathering the Exiles"
+                  },
+                  "leaf": "shacharit.amidah.gathering-the-exiles",
+                  "file": "shacharit/amidah/gathering-the-exiles.json"
+                },
+                {
+                  "title": {
+                    "he": "משפט",
+                    "en": "Justice"
+                  },
+                  "leaf": "shacharit.amidah.justice",
+                  "file": "shacharit/amidah/justice.json"
+                },
+                {
+                  "title": {
+                    "he": "ברכת המינים",
+                    "en": "Against Enemies"
+                  },
+                  "leaf": "shacharit.amidah.against-enemies",
+                  "file": "shacharit/amidah/against-enemies.json"
+                },
+                {
+                  "title": {
+                    "he": "על הצדיקים",
+                    "en": "The Righteous"
+                  },
+                  "leaf": "shacharit.amidah.the-righteous",
+                  "file": "shacharit/amidah/the-righteous.json"
+                },
+                {
+                  "title": {
+                    "he": "בנין ירושלים",
+                    "en": "Rebuilding Jerusalem"
+                  },
+                  "leaf": "shacharit.amidah.rebuilding-jerusalem",
+                  "file": "shacharit/amidah/rebuilding-jerusalem.json"
+                },
+                {
+                  "title": {
+                    "he": "מלכות בית דוד",
+                    "en": "Kingdom of David"
+                  },
+                  "leaf": "shacharit.amidah.kingdom-of-david",
+                  "file": "shacharit/amidah/kingdom-of-david.json"
+                },
+                {
+                  "title": {
+                    "he": "שומע תפילה",
+                    "en": "Response to Prayer"
+                  },
+                  "leaf": "shacharit.amidah.response-to-prayer",
+                  "file": "shacharit/amidah/response-to-prayer.json"
+                },
+                {
+                  "title": {
+                    "he": "עבודה",
+                    "en": "Temple Service"
+                  },
+                  "leaf": "shacharit.amidah.temple-service",
+                  "file": "shacharit/amidah/temple-service.json"
+                },
+                {
+                  "title": {
+                    "he": "מודים",
+                    "en": "Thanksgiving"
+                  },
+                  "leaf": "shacharit.amidah.thanksgiving",
+                  "file": "shacharit/amidah/thanksgiving.json"
+                },
+                {
+                  "title": {
+                    "he": "ברכת כוהנים",
+                    "en": "Birkat Kohanim"
+                  },
+                  "leaf": "shacharit.amidah.birkat-kohanim",
+                  "file": "shacharit/amidah/birkat-kohanim.json"
+                },
+                {
+                  "title": {
+                    "he": "שים שלום",
+                    "en": "Peace"
+                  },
+                  "leaf": "shacharit.amidah.peace",
+                  "file": "shacharit/amidah/peace.json"
+                },
+                {
+                  "title": {
+                    "he": "אלוהי נצור",
+                    "en": "Concluding Passage"
+                  },
+                  "leaf": "shacharit.amidah.concluding-passage",
+                  "file": "shacharit/amidah/concluding-passage.json"
+                }
+              ]
+            },
+            {
+              "title": {
+                "he": "אחר העמידה",
+                "en": "Post Amidah"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "וידוי וי\"ג מידות",
+                    "en": "Vidui and 13 Middot"
+                  },
+                  "leaf": "shacharit.post-amidah.vidui-and-13-middot",
+                  "file": "shacharit/post-amidah/vidui-and-13-middot.json"
+                },
+                {
+                  "title": {
+                    "he": "אבינו מלכנו",
+                    "en": "Avinu Malkenu"
+                  },
+                  "leaf": "shacharit.post-amidah.avinu-malkenu",
+                  "file": "shacharit/post-amidah/avinu-malkenu.json"
+                },
+                {
+                  "title": {
+                    "he": "תחנון",
+                    "en": "Tachanun"
+                  },
+                  "children": [
+                    {
+                      "title": {
+                        "he": "והוא רחום",
+                        "en": "For Monday and Thursday"
+                      },
+                      "leaf": "shacharit.post-amidah.tachanun.for-monday-and-thursday",
+                      "file": "shacharit/post-amidah/tachanun/for-monday-and-thursday.json"
+                    },
+                    {
+                      "title": {
+                        "he": "נפילת אפיים",
+                        "en": "Nefilat Apayim"
+                      },
+                      "leaf": "shacharit.post-amidah.tachanun.nefilat-apayim",
+                      "file": "shacharit/post-amidah/tachanun/nefilat-apayim.json"
+                    },
+                    {
+                      "title": {
+                        "he": "ה אל׳ ישראל",
+                        "en": "God of Israel"
+                      },
+                      "leaf": "shacharit.post-amidah.tachanun.god-of-israel",
+                      "file": "shacharit/post-amidah/tachanun/god-of-israel.json"
+                    },
+                    {
+                      "title": {
+                        "he": "שומר ישראל",
+                        "en": "Shomer Yisrael"
+                      },
+                      "leaf": "shacharit.post-amidah.tachanun.shomer-yisrael",
+                      "file": "shacharit/post-amidah/tachanun/shomer-yisrael.json"
+                    },
+                    {
+                      "title": {
+                        "he": "חצי קדיש",
+                        "en": "Half Kaddish"
+                      },
+                      "leaf": "shacharit.post-amidah.tachanun.half-kaddish",
+                      "file": "shacharit/post-amidah/tachanun/half-kaddish.json"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "he": "קריאת התורה",
+                "en": "Torah Reading"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "הוצאת ספר תורה",
+                    "en": "Removing the Torah from Ark"
+                  },
+                  "children": [
+                    {
+                      "title": {
+                        "he": "אל ארך אפים",
+                        "en": "El Erech Appayim"
+                      },
+                      "leaf": "shacharit.torah-reading.removing-the-torah-from-ark.el-erech-appayim",
+                      "file": "shacharit/torah-reading/removing-the-torah-from-ark/el-erech-appayim.json"
+                    },
+                    {
+                      "title": {
+                        "he": "ויהי בנסוע",
+                        "en": "Vayehi Binsoa"
+                      },
+                      "leaf": "shacharit.torah-reading.removing-the-torah-from-ark.vayehi-binsoa",
+                      "file": "shacharit/torah-reading/removing-the-torah-from-ark/vayehi-binsoa.json"
+                    },
+                    {
+                      "title": {
+                        "he": "בריך שמה",
+                        "en": "Berich Shmei"
+                      },
+                      "leaf": "shacharit.torah-reading.removing-the-torah-from-ark.berich-shmei",
+                      "file": "shacharit/torah-reading/removing-the-torah-from-ark/berich-shmei.json"
+                    },
+                    {
+                      "title": {
+                        "he": "לך השם",
+                        "en": "Lekha Hashem"
+                      },
+                      "leaf": "shacharit.torah-reading.removing-the-torah-from-ark.lekha-hashem",
+                      "file": "shacharit/torah-reading/removing-the-torah-from-ark/lekha-hashem.json"
+                    },
+                    {
+                      "title": {
+                        "he": "אב הרחמים",
+                        "en": "Av Harachamim"
+                      },
+                      "leaf": "shacharit.torah-reading.removing-the-torah-from-ark.av-harachamim",
+                      "file": "shacharit/torah-reading/removing-the-torah-from-ark/av-harachamim.json"
+                    },
+                    {
+                      "title": {
+                        "he": "ותגלה ותראה",
+                        "en": "Vetigaleh Veteraeh"
+                      },
+                      "leaf": "shacharit.torah-reading.removing-the-torah-from-ark.vetigaleh-veteraeh",
+                      "file": "shacharit/torah-reading/removing-the-torah-from-ark/vetigaleh-veteraeh.json"
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "he": "קריאת התורה",
+                    "en": "Reading from Sefer"
+                  },
+                  "children": [
+                    {
+                      "title": {
+                        "he": "ברכת התורה",
+                        "en": "Birkat HaTorah"
+                      },
+                      "leaf": "shacharit.torah-reading.reading-from-sefer.birkat-hatorah",
+                      "file": "shacharit/torah-reading/reading-from-sefer/birkat-hatorah.json"
+                    },
+                    {
+                      "title": {
+                        "he": "ברכת הגומל",
+                        "en": "Birkat Hagomel"
+                      },
+                      "leaf": "shacharit.torah-reading.reading-from-sefer.birkat-hagomel",
+                      "file": "shacharit/torah-reading/reading-from-sefer/birkat-hagomel.json"
+                    },
+                    {
+                      "title": {
+                        "he": "חצי קדיש",
+                        "en": "Half Kaddish"
+                      },
+                      "leaf": "shacharit.torah-reading.reading-from-sefer.half-kaddish",
+                      "file": "shacharit/torah-reading/reading-from-sefer/half-kaddish.json"
+                    },
+                    {
+                      "title": {
+                        "he": "הגבהה",
+                        "en": "Raising the Torah"
+                      },
+                      "leaf": "shacharit.torah-reading.reading-from-sefer.raising-the-torah",
+                      "file": "shacharit/torah-reading/reading-from-sefer/raising-the-torah.json"
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "he": "הכנסת ספר תורה",
+                    "en": "Returning Sefer to Aron"
+                  },
+                  "children": [
+                    {
+                      "title": {
+                        "he": "יהללו",
+                        "en": "Yehalelu"
+                      },
+                      "leaf": "shacharit.torah-reading.returning-sefer-to-aron.yehalelu",
+                      "file": "shacharit/torah-reading/returning-sefer-to-aron/yehalelu.json"
+                    },
+                    {
+                      "title": {
+                        "he": "לדוד מזמור",
+                        "en": "LeDavid Mizmor"
+                      },
+                      "leaf": "shacharit.torah-reading.returning-sefer-to-aron.ledavid-mizmor",
+                      "file": "shacharit/torah-reading/returning-sefer-to-aron/ledavid-mizmor.json"
+                    },
+                    {
+                      "title": {
+                        "he": "ובנוחה יאמר",
+                        "en": "Uvenucho Yomar"
+                      },
+                      "leaf": "shacharit.torah-reading.returning-sefer-to-aron.uvenucho-yomar",
+                      "file": "shacharit/torah-reading/returning-sefer-to-aron/uvenucho-yomar.json"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "he": "סיום תפילה",
+                "en": "Concluding Prayers"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "אשרי",
+                    "en": "Ashrei"
+                  },
+                  "leaf": "shacharit.concluding-prayers.ashrei",
+                  "file": "shacharit/concluding-prayers/ashrei.json"
+                },
+                {
+                  "title": {
+                    "he": "למנצח",
+                    "en": "Lamenatze'ach"
+                  },
+                  "leaf": "shacharit.concluding-prayers.lamenatzeach",
+                  "file": "shacharit/concluding-prayers/lamenatzeach.json"
+                },
+                {
+                  "title": {
+                    "he": "ובא לציון",
+                    "en": "Uva Letzion"
+                  },
+                  "leaf": "shacharit.concluding-prayers.uva-letzion",
+                  "file": "shacharit/concluding-prayers/uva-letzion.json"
+                },
+                {
+                  "title": {
+                    "he": "קדיש שלם",
+                    "en": "Kaddish Shalem"
+                  },
+                  "leaf": "shacharit.concluding-prayers.kaddish-shalem",
+                  "file": "shacharit/concluding-prayers/kaddish-shalem.json"
+                },
+                {
+                  "title": {
+                    "he": "עלינו",
+                    "en": "Alenu"
+                  },
+                  "leaf": "shacharit.concluding-prayers.alenu",
+                  "file": "shacharit/concluding-prayers/alenu.json"
+                },
+                {
+                  "title": {
+                    "he": "קדיש יתום",
+                    "en": "Mourner's Kaddish"
+                  },
+                  "leaf": "shacharit.concluding-prayers.mourners-kaddish",
+                  "file": "shacharit/concluding-prayers/mourners-kaddish.json"
+                },
+                {
+                  "title": {
+                    "he": "שיר של יום",
+                    "en": "Song of the Day"
+                  },
+                  "leaf": "shacharit.concluding-prayers.song-of-the-day",
+                  "file": "shacharit/concluding-prayers/song-of-the-day.json"
+                },
+                {
+                  "title": {
+                    "he": "ברכי נפשי",
+                    "en": "Barchi Nafshi"
+                  },
+                  "leaf": "shacharit.concluding-prayers.barchi-nafshi",
+                  "file": "shacharit/concluding-prayers/barchi-nafshi.json"
+                },
+                {
+                  "title": {
+                    "he": "לדוד",
+                    "en": "LeDavid"
+                  },
+                  "leaf": "shacharit.concluding-prayers.ledavid",
+                  "file": "shacharit/concluding-prayers/ledavid.json"
+                },
+                {
+                  "title": {
+                    "he": "קרבנות",
+                    "en": "Korbanot (Israel)"
+                  },
+                  "children": [
+                    {
+                      "title": {
+                        "he": "אין כאלוהינו",
+                        "en": "Ein Kelohenu"
+                      },
+                      "leaf": "shacharit.concluding-prayers.korbanot-israel.ein-kelohenu",
+                      "file": "shacharit/concluding-prayers/korbanot-israel/ein-kelohenu.json"
+                    },
+                    {
+                      "title": {
+                        "he": "פטום קטורת",
+                        "en": "Pitum HaKetoret"
+                      },
+                      "leaf": "shacharit.concluding-prayers.korbanot-israel.pitum-haketoret",
+                      "file": "shacharit/concluding-prayers/korbanot-israel/pitum-haketoret.json"
+                    },
+                    {
+                      "title": {
+                        "he": "קדיש יתום (**)",
+                        "en": "Mourner's Kaddish"
+                      },
+                      "leaf": "shacharit.concluding-prayers.korbanot-israel.mourners-kaddish",
+                      "file": "shacharit/concluding-prayers/korbanot-israel/mourners-kaddish.json"
+                    },
+                    {
+                      "title": {
+                        "he": "ברכו",
+                        "en": "Barchu"
+                      },
+                      "leaf": "shacharit.concluding-prayers.korbanot-israel.barchu",
+                      "file": "shacharit/concluding-prayers/korbanot-israel/barchu.json"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "he": "תפילות נוספות",
+                "en": "Post Service"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "שש זכירות",
+                    "en": "Six Remembrances"
+                  },
+                  "leaf": "shacharit.post-service.six-remembrances",
+                  "file": "shacharit/post-service/six-remembrances.json"
+                },
+                {
+                  "title": {
+                    "he": "י\"ג עיקרי אמונה",
+                    "en": "Thirteen Principles"
+                  },
+                  "leaf": "shacharit.post-service.thirteen-principles",
+                  "file": "shacharit/post-service/thirteen-principles.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "he": "תפילת מנחה",
+            "en": "Minchah"
+          },
+          "children": [
+            {
+              "title": {
+                "he": "אשרי",
+                "en": "Ashrei"
+              },
+              "leaf": "minchah.ashrei",
+              "file": "minchah/ashrei.json"
+            },
+            {
+              "title": {
+                "he": "עמידה",
+                "en": "Amida"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "אבות",
+                    "en": "Patriarchs"
+                  },
+                  "leaf": "minchah.amida.patriarchs",
+                  "file": "minchah/amida/patriarchs.json"
+                },
+                {
+                  "title": {
+                    "he": "גבורות",
+                    "en": "Divine Might"
+                  },
+                  "leaf": "minchah.amida.divine-might",
+                  "file": "minchah/amida/divine-might.json"
+                },
+                {
+                  "title": {
+                    "he": "קדושת השם",
+                    "en": "Holiness of God"
+                  },
+                  "leaf": "minchah.amida.holiness-of-god",
+                  "file": "minchah/amida/holiness-of-god.json"
+                },
+                {
+                  "title": {
+                    "he": "קדושה",
+                    "en": "Keduasha"
+                  },
+                  "leaf": "minchah.amida.keduasha",
+                  "file": "minchah/amida/keduasha.json"
+                },
+                {
+                  "title": {
+                    "he": "דעת",
+                    "en": "Knowledge"
+                  },
+                  "leaf": "minchah.amida.knowledge",
+                  "file": "minchah/amida/knowledge.json"
+                },
+                {
+                  "title": {
+                    "he": "תשובה",
+                    "en": "Repentance"
+                  },
+                  "leaf": "minchah.amida.repentance",
+                  "file": "minchah/amida/repentance.json"
+                },
+                {
+                  "title": {
+                    "he": "סליחה",
+                    "en": "Forgiveness"
+                  },
+                  "leaf": "minchah.amida.forgiveness",
+                  "file": "minchah/amida/forgiveness.json"
+                },
+                {
+                  "title": {
+                    "he": "גאולה",
+                    "en": "Redemption"
+                  },
+                  "leaf": "minchah.amida.redemption",
+                  "file": "minchah/amida/redemption.json"
+                },
+                {
+                  "title": {
+                    "he": "רפואה",
+                    "en": "Healing"
+                  },
+                  "leaf": "minchah.amida.healing",
+                  "file": "minchah/amida/healing.json"
+                },
+                {
+                  "title": {
+                    "he": "ברכת השנים",
+                    "en": "Prosperity"
+                  },
+                  "leaf": "minchah.amida.prosperity",
+                  "file": "minchah/amida/prosperity.json"
+                },
+                {
+                  "title": {
+                    "he": "קבוץ גליות",
+                    "en": "Gathering the Exiles"
+                  },
+                  "leaf": "minchah.amida.gathering-the-exiles",
+                  "file": "minchah/amida/gathering-the-exiles.json"
+                },
+                {
+                  "title": {
+                    "he": "משפט",
+                    "en": "Justice"
+                  },
+                  "leaf": "minchah.amida.justice",
+                  "file": "minchah/amida/justice.json"
+                },
+                {
+                  "title": {
+                    "he": "ברכת המינים",
+                    "en": "Against Enemies"
+                  },
+                  "leaf": "minchah.amida.against-enemies",
+                  "file": "minchah/amida/against-enemies.json"
+                },
+                {
+                  "title": {
+                    "he": "על הצדיקים",
+                    "en": "The Righteous"
+                  },
+                  "leaf": "minchah.amida.the-righteous",
+                  "file": "minchah/amida/the-righteous.json"
+                },
+                {
+                  "title": {
+                    "he": "בנין ירושלים",
+                    "en": "Rebuilding Jerusalem"
+                  },
+                  "leaf": "minchah.amida.rebuilding-jerusalem",
+                  "file": "minchah/amida/rebuilding-jerusalem.json"
+                },
+                {
+                  "title": {
+                    "he": "מלכות בית דוד",
+                    "en": "Kingdom of David"
+                  },
+                  "leaf": "minchah.amida.kingdom-of-david",
+                  "file": "minchah/amida/kingdom-of-david.json"
+                },
+                {
+                  "title": {
+                    "he": "שומע תפילה",
+                    "en": "Response to Prayer"
+                  },
+                  "leaf": "minchah.amida.response-to-prayer",
+                  "file": "minchah/amida/response-to-prayer.json"
+                },
+                {
+                  "title": {
+                    "he": "עבודה",
+                    "en": "Temple Service"
+                  },
+                  "leaf": "minchah.amida.temple-service",
+                  "file": "minchah/amida/temple-service.json"
+                },
+                {
+                  "title": {
+                    "he": "מודים",
+                    "en": "Thanksgiving"
+                  },
+                  "leaf": "minchah.amida.thanksgiving",
+                  "file": "minchah/amida/thanksgiving.json"
+                },
+                {
+                  "title": {
+                    "he": "ברכת כוהנים",
+                    "en": "Birkat Kohanim"
+                  },
+                  "leaf": "minchah.amida.birkat-kohanim",
+                  "file": "minchah/amida/birkat-kohanim.json"
+                },
+                {
+                  "title": {
+                    "he": "שים שלום",
+                    "en": "Peace"
+                  },
+                  "leaf": "minchah.amida.peace",
+                  "file": "minchah/amida/peace.json"
+                },
+                {
+                  "title": {
+                    "he": "אלוהי נצור",
+                    "en": "Concluding Passage"
+                  },
+                  "leaf": "minchah.amida.concluding-passage",
+                  "file": "minchah/amida/concluding-passage.json"
+                }
+              ]
+            },
+            {
+              "title": {
+                "he": "אחר העמידה",
+                "en": "Post Amidah"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "אבינו מלכנו",
+                    "en": "Avinu Malkenu"
+                  },
+                  "leaf": "minchah.post-amidah.avinu-malkenu",
+                  "file": "minchah/post-amidah/avinu-malkenu.json"
+                },
+                {
+                  "title": {
+                    "he": "תחנון",
+                    "en": "Tachanun"
+                  },
+                  "children": [
+                    {
+                      "title": {
+                        "he": "נפילת אפים",
+                        "en": "Nefilat Appayim"
+                      },
+                      "leaf": "minchah.post-amidah.tachanun.nefilat-appayim",
+                      "file": "minchah/post-amidah/tachanun/nefilat-appayim.json"
+                    },
+                    {
+                      "title": {
+                        "he": "שומר ישראל",
+                        "en": "Shomer Yisrael"
+                      },
+                      "leaf": "minchah.post-amidah.tachanun.shomer-yisrael",
+                      "file": "minchah/post-amidah/tachanun/shomer-yisrael.json"
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "he": "קדיש שלם",
+                    "en": "Kaddish Shalem"
+                  },
+                  "leaf": "minchah.post-amidah.kaddish-shalem",
+                  "file": "minchah/post-amidah/kaddish-shalem.json"
+                }
+              ]
+            },
+            {
+              "title": {
+                "he": "סיום תפילה",
+                "en": "Concluding Prayers"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "עלינו",
+                    "en": "Alenu"
+                  },
+                  "leaf": "minchah.concluding-prayers.alenu",
+                  "file": "minchah/concluding-prayers/alenu.json"
+                },
+                {
+                  "title": {
+                    "he": "קדיש יתום",
+                    "en": "Mourner's Kaddish"
+                  },
+                  "leaf": "minchah.concluding-prayers.mourners-kaddish",
+                  "file": "minchah/concluding-prayers/mourners-kaddish.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "he": "מעריב",
+            "en": "Maariv"
+          },
+          "children": [
+            {
+              "title": {
+                "he": "והוא רחום",
+                "en": "Vehu Rachum"
+              },
+              "leaf": "maariv.vehu-rachum",
+              "file": "maariv/vehu-rachum.json"
+            },
+            {
+              "title": {
+                "he": "ברכו",
+                "en": "Barchu"
+              },
+              "leaf": "maariv.barchu",
+              "file": "maariv/barchu.json"
+            },
+            {
+              "title": {
+                "he": "ברכות קריאת שמע",
+                "en": "Blessings of the Shema"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "המעריב ערבים",
+                    "en": "First Blessing before Shema"
+                  },
+                  "leaf": "maariv.blessings-of-the-shema.first-blessing-before-shema",
+                  "file": "maariv/blessings-of-the-shema/first-blessing-before-shema.json"
+                },
+                {
+                  "title": {
+                    "he": "אהבת עולם",
+                    "en": "Second Blessing before Shema"
+                  },
+                  "leaf": "maariv.blessings-of-the-shema.second-blessing-before-shema",
+                  "file": "maariv/blessings-of-the-shema/second-blessing-before-shema.json"
+                },
+                {
+                  "title": {
+                    "he": "שמע",
+                    "en": "Shema"
+                  },
+                  "leaf": "maariv.blessings-of-the-shema.shema",
+                  "file": "maariv/blessings-of-the-shema/shema.json"
+                },
+                {
+                  "title": {
+                    "he": "אמת ואמונה",
+                    "en": "First Blessing after Shema"
+                  },
+                  "leaf": "maariv.blessings-of-the-shema.first-blessing-after-shema",
+                  "file": "maariv/blessings-of-the-shema/first-blessing-after-shema.json"
+                },
+                {
+                  "title": {
+                    "he": "השכיבנו",
+                    "en": "Second Blessing after Shema"
+                  },
+                  "leaf": "maariv.blessings-of-the-shema.second-blessing-after-shema",
+                  "file": "maariv/blessings-of-the-shema/second-blessing-after-shema.json"
+                },
+                {
+                  "title": {
+                    "he": "ברוך ה׳ לעולם (outside of Israel)",
+                    "en": "Third Blessing after Shema"
+                  },
+                  "leaf": "maariv.blessings-of-the-shema.third-blessing-after-shema",
+                  "file": "maariv/blessings-of-the-shema/third-blessing-after-shema.json"
+                },
+                {
+                  "title": {
+                    "he": "חצי קדיש",
+                    "en": "Half Kaddish"
+                  },
+                  "leaf": "maariv.blessings-of-the-shema.half-kaddish",
+                  "file": "maariv/blessings-of-the-shema/half-kaddish.json"
+                }
+              ]
+            },
+            {
+              "title": {
+                "he": "עמידה",
+                "en": "Amidah"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "אבות",
+                    "en": "Patriarchs"
+                  },
+                  "leaf": "maariv.amidah.patriarchs",
+                  "file": "maariv/amidah/patriarchs.json"
+                },
+                {
+                  "title": {
+                    "he": "גבורות",
+                    "en": "Divine Might"
+                  },
+                  "leaf": "maariv.amidah.divine-might",
+                  "file": "maariv/amidah/divine-might.json"
+                },
+                {
+                  "title": {
+                    "he": "קדושת השם",
+                    "en": "Holiness of God"
+                  },
+                  "leaf": "maariv.amidah.holiness-of-god",
+                  "file": "maariv/amidah/holiness-of-god.json"
+                },
+                {
+                  "title": {
+                    "he": "דעת",
+                    "en": "Knowledge"
+                  },
+                  "leaf": "maariv.amidah.knowledge",
+                  "file": "maariv/amidah/knowledge.json"
+                },
+                {
+                  "title": {
+                    "he": "תשובה",
+                    "en": "Repentance"
+                  },
+                  "leaf": "maariv.amidah.repentance",
+                  "file": "maariv/amidah/repentance.json"
+                },
+                {
+                  "title": {
+                    "he": "סליחה",
+                    "en": "Forgiveness"
+                  },
+                  "leaf": "maariv.amidah.forgiveness",
+                  "file": "maariv/amidah/forgiveness.json"
+                },
+                {
+                  "title": {
+                    "he": "גאולה",
+                    "en": "Redemption"
+                  },
+                  "leaf": "maariv.amidah.redemption",
+                  "file": "maariv/amidah/redemption.json"
+                },
+                {
+                  "title": {
+                    "he": "רפואה",
+                    "en": "Healing"
+                  },
+                  "leaf": "maariv.amidah.healing",
+                  "file": "maariv/amidah/healing.json"
+                },
+                {
+                  "title": {
+                    "he": "ברכת השנים",
+                    "en": "Prosperity"
+                  },
+                  "leaf": "maariv.amidah.prosperity",
+                  "file": "maariv/amidah/prosperity.json"
+                },
+                {
+                  "title": {
+                    "he": "קיבוץ גלויות",
+                    "en": "Gathering the Exiles"
+                  },
+                  "leaf": "maariv.amidah.gathering-the-exiles",
+                  "file": "maariv/amidah/gathering-the-exiles.json"
+                },
+                {
+                  "title": {
+                    "he": "משפט",
+                    "en": "Justice"
+                  },
+                  "leaf": "maariv.amidah.justice",
+                  "file": "maariv/amidah/justice.json"
+                },
+                {
+                  "title": {
+                    "he": "ברכת המינים",
+                    "en": "Against Enemies"
+                  },
+                  "leaf": "maariv.amidah.against-enemies",
+                  "file": "maariv/amidah/against-enemies.json"
+                },
+                {
+                  "title": {
+                    "he": "על הצדיקים",
+                    "en": "The Righteous"
+                  },
+                  "leaf": "maariv.amidah.the-righteous",
+                  "file": "maariv/amidah/the-righteous.json"
+                },
+                {
+                  "title": {
+                    "he": "בניין ירושלים",
+                    "en": "Rebuilding Jerusalem"
+                  },
+                  "leaf": "maariv.amidah.rebuilding-jerusalem",
+                  "file": "maariv/amidah/rebuilding-jerusalem.json"
+                },
+                {
+                  "title": {
+                    "he": "מלכות בית דוד",
+                    "en": "Kingdom of David"
+                  },
+                  "leaf": "maariv.amidah.kingdom-of-david",
+                  "file": "maariv/amidah/kingdom-of-david.json"
+                },
+                {
+                  "title": {
+                    "he": "שומע תפילה",
+                    "en": "Response to Prayer"
+                  },
+                  "leaf": "maariv.amidah.response-to-prayer",
+                  "file": "maariv/amidah/response-to-prayer.json"
+                },
+                {
+                  "title": {
+                    "he": "עבודה",
+                    "en": "Temple Service"
+                  },
+                  "leaf": "maariv.amidah.temple-service",
+                  "file": "maariv/amidah/temple-service.json"
+                },
+                {
+                  "title": {
+                    "he": "מודים",
+                    "en": "Thanksgiving"
+                  },
+                  "leaf": "maariv.amidah.thanksgiving",
+                  "file": "maariv/amidah/thanksgiving.json"
+                },
+                {
+                  "title": {
+                    "he": "שים שלום",
+                    "en": "Peace"
+                  },
+                  "leaf": "maariv.amidah.peace",
+                  "file": "maariv/amidah/peace.json"
+                },
+                {
+                  "title": {
+                    "he": "אלוהי נצור",
+                    "en": "Concluding Passage"
+                  },
+                  "leaf": "maariv.amidah.concluding-passage",
+                  "file": "maariv/amidah/concluding-passage.json"
+                }
+              ]
+            },
+            {
+              "title": {
+                "he": "קדיש שלם",
+                "en": "Kaddish Shalem"
+              },
+              "leaf": "maariv.kaddish-shalem",
+              "file": "maariv/kaddish-shalem.json"
+            },
+            {
+              "title": {
+                "he": "תוספות למוצאי שבת",
+                "en": "Additions for Motza'ei Shabbat"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "ויהי נעם",
+                    "en": "Viyehi Noam"
+                  },
+                  "leaf": "maariv.additions-for-motzaei-shabbat.viyehi-noam",
+                  "file": "maariv/additions-for-motzaei-shabbat/viyehi-noam.json"
+                }
+              ]
+            },
+            {
+              "title": {
+                "he": "ספירת העומר",
+                "en": "Sefirat HaOmer"
+              },
+              "leaf": "maariv.sefirat-haomer",
+              "file": "maariv/sefirat-haomer.json"
+            },
+            {
+              "title": {
+                "he": "עלינו",
+                "en": "Alenu"
+              },
+              "leaf": "maariv.alenu",
+              "file": "maariv/alenu.json"
+            },
+            {
+              "title": {
+                "he": "קדיש יתום",
+                "en": "Mourner's Kaddish"
+              },
+              "leaf": "maariv.mourners-kaddish",
+              "file": "maariv/mourners-kaddish.json"
+            },
+            {
+              "title": {
+                "he": "לדוד",
+                "en": "LeDavid"
+              },
+              "leaf": "maariv.ledavid",
+              "file": "maariv/ledavid.json"
+            },
+            {
+              "title": {
+                "he": "ברכת הלבנה",
+                "en": "Birkat HaLevana"
+              },
+              "leaf": "maariv.birkat-halevana",
+              "file": "maariv/birkat-halevana.json"
+            },
+            {
+              "title": {
+                "he": "קריאת שמע על המיטה",
+                "en": "Keri'at Shema al Hamita"
+              },
+              "leaf": "maariv.keriat-shema-al-hamita",
+              "file": "maariv/keriat-shema-al-hamita.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "he": "חגים",
+        "en": "Festivals"
+      },
+      "children": [
+        {
+          "title": {
+            "he": "ראש חודש",
+            "en": "Rosh Chodesh"
+          },
+          "children": [
+            {
+              "title": {
+                "he": "הלל",
+                "en": "Hallel"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "ברכת הלל",
+                    "en": "Berakhah before the Hallel"
+                  },
+                  "leaf": "festivals.rosh-chodesh.hallel.berakhah-before-the-hallel",
+                  "file": "festivals/rosh-chodesh/hallel/berakhah-before-the-hallel.json"
+                },
+                {
+                  "title": {
+                    "he": "תהילים קיג",
+                    "en": "Psalm 113"
+                  },
+                  "leaf": "festivals.rosh-chodesh.hallel.psalm-113",
+                  "file": "festivals/rosh-chodesh/hallel/psalm-113.json"
+                },
+                {
+                  "title": {
+                    "he": "תהילים קיד",
+                    "en": "Psalm 114"
+                  },
+                  "leaf": "festivals.rosh-chodesh.hallel.psalm-114",
+                  "file": "festivals/rosh-chodesh/hallel/psalm-114.json"
+                },
+                {
+                  "title": {
+                    "he": "תהילים קטו",
+                    "en": "Psalm 115"
+                  },
+                  "leaf": "festivals.rosh-chodesh.hallel.psalm-115",
+                  "file": "festivals/rosh-chodesh/hallel/psalm-115.json"
+                },
+                {
+                  "title": {
+                    "he": "תהילים קטז",
+                    "en": "Psalm 116"
+                  },
+                  "leaf": "festivals.rosh-chodesh.hallel.psalm-116",
+                  "file": "festivals/rosh-chodesh/hallel/psalm-116.json"
+                },
+                {
+                  "title": {
+                    "he": "תהילים קיז",
+                    "en": "Psalm 117"
+                  },
+                  "leaf": "festivals.rosh-chodesh.hallel.psalm-117",
+                  "file": "festivals/rosh-chodesh/hallel/psalm-117.json"
+                },
+                {
+                  "title": {
+                    "he": "תהילים קיח",
+                    "en": "Psalm 118"
+                  },
+                  "leaf": "festivals.rosh-chodesh.hallel.psalm-118",
+                  "file": "festivals/rosh-chodesh/hallel/psalm-118.json"
+                },
+                {
+                  "title": {
+                    "he": "ברכה בסוף",
+                    "en": "Berakhah after the Hallel"
+                  },
+                  "leaf": "festivals.rosh-chodesh.hallel.berakhah-after-the-hallel",
+                  "file": "festivals/rosh-chodesh/hallel/berakhah-after-the-hallel.json"
+                }
+              ]
+            },
+            {
+              "title": {
+                "he": "מוסף עמידה לראש חודש",
+                "en": "Musaf Amidah for Rosh Chodesh"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "אבות",
+                    "en": "Avot"
+                  },
+                  "leaf": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.avot",
+                  "file": "festivals/rosh-chodesh/musaf-amidah-for-rosh-chodesh/avot.json"
+                },
+                {
+                  "title": {
+                    "he": "גבורות",
+                    "en": "Gevurot"
+                  },
+                  "leaf": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.gevurot",
+                  "file": "festivals/rosh-chodesh/musaf-amidah-for-rosh-chodesh/gevurot.json"
+                },
+                {
+                  "title": {
+                    "he": "קדושה",
+                    "en": "Kedushah"
+                  },
+                  "children": [
+                    {
+                      "title": {
+                        "he": "קדושת השם",
+                        "en": "Kedushat HaShem"
+                      },
+                      "leaf": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.kedushah.kedushat-hashem",
+                      "file": "festivals/rosh-chodesh/musaf-amidah-for-rosh-chodesh/kedushah/kedushat-hashem.json"
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "he": "קדושת היום",
+                    "en": "Sanctity of the Day"
+                  },
+                  "leaf": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.sanctity-of-the-day",
+                  "file": "festivals/rosh-chodesh/musaf-amidah-for-rosh-chodesh/sanctity-of-the-day.json"
+                },
+                {
+                  "title": {
+                    "he": "עבודה",
+                    "en": "Avodah"
+                  },
+                  "leaf": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.avodah",
+                  "file": "festivals/rosh-chodesh/musaf-amidah-for-rosh-chodesh/avodah.json"
+                },
+                {
+                  "title": {
+                    "he": "מודים",
+                    "en": "Hodayah"
+                  },
+                  "leaf": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah",
+                  "file": "festivals/rosh-chodesh/musaf-amidah-for-rosh-chodesh/hodayah.json"
+                },
+                {
+                  "title": {
+                    "he": "ברכת כהנים",
+                    "en": "Birkat Kohanim"
+                  },
+                  "leaf": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.birkat-kohanim",
+                  "file": "festivals/rosh-chodesh/musaf-amidah-for-rosh-chodesh/birkat-kohanim.json"
+                },
+                {
+                  "title": {
+                    "he": "שים שלום",
+                    "en": "Peace"
+                  },
+                  "leaf": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.peace",
+                  "file": "festivals/rosh-chodesh/musaf-amidah-for-rosh-chodesh/peace.json"
+                },
+                {
+                  "title": {
+                    "he": "אלוהי נצור",
+                    "en": "Passages Ending Amidah"
+                  },
+                  "leaf": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.passages-ending-amidah",
+                  "file": "festivals/rosh-chodesh/musaf-amidah-for-rosh-chodesh/passages-ending-amidah.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "he": "תפילות לשלוש רגלים",
+            "en": "Shalosh Regalim"
+          },
+          "children": [
+            {
+              "title": {
+                "he": "מוסף",
+                "en": "Mussaf"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "אבות",
+                    "en": "Avot"
+                  },
+                  "leaf": "festivals.shalosh-regalim.mussaf.avot",
+                  "file": "festivals/shalosh-regalim/mussaf/avot.json"
+                },
+                {
+                  "title": {
+                    "he": "גבורות",
+                    "en": "Gevurot"
+                  },
+                  "leaf": "festivals.shalosh-regalim.mussaf.gevurot",
+                  "file": "festivals/shalosh-regalim/mussaf/gevurot.json"
+                },
+                {
+                  "title": {
+                    "he": "קדושה",
+                    "en": "Kedusha"
+                  },
+                  "leaf": "festivals.shalosh-regalim.mussaf.kedusha",
+                  "file": "festivals/shalosh-regalim/mussaf/kedusha.json"
+                },
+                {
+                  "title": {
+                    "he": "קדושת השם",
+                    "en": "Sanctity of the Name"
+                  },
+                  "leaf": "festivals.shalosh-regalim.mussaf.sanctity-of-the-name",
+                  "file": "festivals/shalosh-regalim/mussaf/sanctity-of-the-name.json"
+                },
+                {
+                  "title": {
+                    "he": "קדושת היום",
+                    "en": "Sanctity of the Day"
+                  },
+                  "leaf": "festivals.shalosh-regalim.mussaf.sanctity-of-the-day",
+                  "file": "festivals/shalosh-regalim/mussaf/sanctity-of-the-day.json"
+                },
+                {
+                  "title": {
+                    "he": "עבודה",
+                    "en": "Avodah"
+                  },
+                  "leaf": "festivals.shalosh-regalim.mussaf.avodah",
+                  "file": "festivals/shalosh-regalim/mussaf/avodah.json"
+                },
+                {
+                  "title": {
+                    "he": "מודים",
+                    "en": "Modim"
+                  },
+                  "leaf": "festivals.shalosh-regalim.mussaf.modim",
+                  "file": "festivals/shalosh-regalim/mussaf/modim.json"
+                },
+                {
+                  "title": {
+                    "he": "ברכת כוהנים",
+                    "en": "Birkat Kohanim"
+                  },
+                  "leaf": "festivals.shalosh-regalim.mussaf.birkat-kohanim",
+                  "file": "festivals/shalosh-regalim/mussaf/birkat-kohanim.json"
+                },
+                {
+                  "title": {
+                    "he": "ברכת שלום",
+                    "en": "Peace"
+                  },
+                  "leaf": "festivals.shalosh-regalim.mussaf.peace",
+                  "file": "festivals/shalosh-regalim/mussaf/peace.json"
+                },
+                {
+                  "title": {
+                    "he": "סיום עמידה",
+                    "en": "Concluding Prayer"
+                  },
+                  "leaf": "festivals.shalosh-regalim.mussaf.concluding-prayer",
+                  "file": "festivals/shalosh-regalim/mussaf/concluding-prayer.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "he": "סוכות",
+            "en": "Sukkot"
+          },
+          "children": [
+            {
+              "title": {
+                "he": "תפילות בסוכה",
+                "en": "Prayers in the Sukkah"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "כשנכנסים לסוכה",
+                    "en": "Entering the Sukkah"
+                  },
+                  "leaf": "festivals.sukkot.prayers-in-the-sukkah.entering-the-sukkah",
+                  "file": "festivals/sukkot/prayers-in-the-sukkah/entering-the-sukkah.json"
+                },
+                {
+                  "title": {
+                    "he": "אושפיזין",
+                    "en": "Ushpizin"
+                  },
+                  "leaf": "festivals.sukkot.prayers-in-the-sukkah.ushpizin",
+                  "file": "festivals/sukkot/prayers-in-the-sukkah/ushpizin.json"
+                },
+                {
+                  "title": {
+                    "he": "כשיוצאים מן הסוכה",
+                    "en": "Leaving the Sukkah"
+                  },
+                  "leaf": "festivals.sukkot.prayers-in-the-sukkah.leaving-the-sukkah",
+                  "file": "festivals/sukkot/prayers-in-the-sukkah/leaving-the-sukkah.json"
+                }
+              ]
+            },
+            {
+              "title": {
+                "he": "נטילת לולב",
+                "en": "Blessing on Lulav"
+              },
+              "leaf": "festivals.sukkot.blessing-on-lulav",
+              "file": "festivals/sukkot/blessing-on-lulav.json"
+            },
+            {
+              "title": {
+                "he": "הושענות",
+                "en": "Hosha'anot"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "יום טוב ראשון של סוכות",
+                    "en": "First Day of Sukkot"
+                  },
+                  "leaf": "festivals.sukkot.hoshaanot.first-day-of-sukkot",
+                  "file": "festivals/sukkot/hoshaanot/first-day-of-sukkot.json"
+                },
+                {
+                  "title": {
+                    "he": "יום שני של סוכות",
+                    "en": "Second Day of Sukkot"
+                  },
+                  "leaf": "festivals.sukkot.hoshaanot.second-day-of-sukkot",
+                  "file": "festivals/sukkot/hoshaanot/second-day-of-sukkot.json"
+                },
+                {
+                  "title": {
+                    "he": "יום שלישי של סוכות",
+                    "en": "Third Day of Sukkot"
+                  },
+                  "leaf": "festivals.sukkot.hoshaanot.third-day-of-sukkot",
+                  "file": "festivals/sukkot/hoshaanot/third-day-of-sukkot.json"
+                },
+                {
+                  "title": {
+                    "he": "יום רביעי של סוכות",
+                    "en": "Fourth Day of Sukkot"
+                  },
+                  "leaf": "festivals.sukkot.hoshaanot.fourth-day-of-sukkot",
+                  "file": "festivals/sukkot/hoshaanot/fourth-day-of-sukkot.json"
+                },
+                {
+                  "title": {
+                    "he": "יום חמישי של סוכות",
+                    "en": "Fifth Day of Sukkot"
+                  },
+                  "leaf": "festivals.sukkot.hoshaanot.fifth-day-of-sukkot",
+                  "file": "festivals/sukkot/hoshaanot/fifth-day-of-sukkot.json"
+                },
+                {
+                  "title": {
+                    "he": "יום שישי של סוכות",
+                    "en": "Sixth Day of Sukkot"
+                  },
+                  "leaf": "festivals.sukkot.hoshaanot.sixth-day-of-sukkot",
+                  "file": "festivals/sukkot/hoshaanot/sixth-day-of-sukkot.json"
+                },
+                {
+                  "title": {
+                    "he": "הושענא רבה",
+                    "en": "Hosha'ana Rabba"
+                  },
+                  "leaf": "festivals.sukkot.hoshaanot.hoshaana-rabba",
+                  "file": "festivals/sukkot/hoshaanot/hoshaana-rabba.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "he": "חנוכה",
+            "en": "Chanukah"
+          },
+          "children": [
+            {
+              "title": {
+                "he": "סדר הדלקת נרות חנוכה",
+                "en": "Service for Lighting Chanukah Candles"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "ברכות הדלקת נרות חנוכה",
+                    "en": "Blessings on Chanukah Candles"
+                  },
+                  "leaf": "festivals.chanukah.service-for-lighting-chanukah-candles.blessings-on-chanukah-candles",
+                  "file": "festivals/chanukah/service-for-lighting-chanukah-candles/blessings-on-chanukah-candles.json"
+                },
+                {
+                  "title": {
+                    "he": "הנרות הללו",
+                    "en": "Hanerot Hallalu"
+                  },
+                  "leaf": "festivals.chanukah.service-for-lighting-chanukah-candles.hanerot-hallalu",
+                  "file": "festivals/chanukah/service-for-lighting-chanukah-candles/hanerot-hallalu.json"
+                },
+                {
+                  "title": {
+                    "he": "מעוז צור",
+                    "en": "Maoz Tzur"
+                  },
+                  "leaf": "festivals.chanukah.service-for-lighting-chanukah-candles.maoz-tzur",
+                  "file": "festivals/chanukah/service-for-lighting-chanukah-candles/maoz-tzur.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "he": "סליחות",
+            "en": "Selichot"
+          },
+          "children": [
+            {
+              "title": {
+                "he": "צום גדליה",
+                "en": "Fast of Gedalia"
+              },
+              "leaf": "festivals.selichot.fast-of-gedalia",
+              "file": "festivals/selichot/fast-of-gedalia.json"
+            },
+            {
+              "title": {
+                "he": "עשרה בטבת",
+                "en": "Ten of Tevet"
+              },
+              "leaf": "festivals.selichot.ten-of-tevet",
+              "file": "festivals/selichot/ten-of-tevet.json"
+            },
+            {
+              "title": {
+                "he": "תענית אסתר",
+                "en": "Fast of Esther"
+              },
+              "leaf": "festivals.selichot.fast-of-esther",
+              "file": "festivals/selichot/fast-of-esther.json"
+            },
+            {
+              "title": {
+                "he": "שבעה עשר בתמוז",
+                "en": "Seventeen of Tamuz"
+              },
+              "leaf": "festivals.selichot.seventeen-of-tamuz",
+              "file": "festivals/selichot/seventeen-of-tamuz.json"
+            },
+            {
+              "title": {
+                "he": "יום כיפור קטן",
+                "en": "Yom Kippur Katan"
+              },
+              "leaf": "festivals.selichot.yom-kippur-katan",
+              "file": "festivals/selichot/yom-kippur-katan.json"
+            },
+            {
+              "title": {
+                "he": "בהב",
+                "en": "BaHaB"
+              },
+              "leaf": "festivals.selichot.bahab",
+              "file": "festivals/selichot/bahab.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "he": "ברכות",
+        "en": "Berachot"
+      },
+      "children": [
+        {
+          "title": {
+            "he": "ברכת המזון",
+            "en": "Birkat HaMazon"
+          },
+          "leaf": "berachot.birkat-hamazon",
+          "file": "berachot/birkat-hamazon.json"
+        },
+        {
+          "title": {
+            "he": "ברכת הנהנין",
+            "en": "Birkat Hanehenin"
+          },
+          "children": [
+            {
+              "title": {
+                "he": "אכילה",
+                "en": "Eating"
+              },
+              "children": [
+                {
+                  "title": {
+                    "he": "ברכות ראשונות",
+                    "en": "Barachot Rishonot"
+                  },
+                  "leaf": "berachot.birkat-hanehenin.eating.barachot-rishonot",
+                  "file": "berachot/birkat-hanehenin/eating/barachot-rishonot.json"
+                },
+                {
+                  "title": {
+                    "he": "ברכות אחרונות",
+                    "en": "Brachot Achronot"
+                  },
+                  "children": [
+                    {
+                      "title": {
+                        "he": "על המחיה",
+                        "en": "Al Hamichyah"
+                      },
+                      "leaf": "berachot.birkat-hanehenin.eating.brachot-achronot.al-hamichyah",
+                      "file": "berachot/birkat-hanehenin/eating/brachot-achronot/al-hamichyah.json"
+                    },
+                    {
+                      "title": {
+                        "he": "בורא נפשות",
+                        "en": "Borei Nefashot"
+                      },
+                      "leaf": "berachot.birkat-hanehenin.eating.brachot-achronot.borei-nefashot",
+                      "file": "berachot/birkat-hanehenin/eating/brachot-achronot/borei-nefashot.json"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "he": "ברכות הראייה השמיעה והריח",
+                "en": "Blessings on Sights Sounds and Smells"
+              },
+              "leaf": "berachot.birkat-hanehenin.blessings-on-sights-sounds-and-smells",
+              "file": "berachot/birkat-hanehenin/blessings-on-sights-sounds-and-smells.json"
+            }
+          ]
+        },
+        {
+          "title": {
+            "he": "ברכת המצוות",
+            "en": "Birkhot Hamitzvot"
+          },
+          "leaf": "berachot.birkhot-hamitzvot",
+          "file": "berachot/birkhot-hamitzvot.json"
+        },
+        {
+          "title": {
+            "he": "מחיה המתים",
+            "en": "Asher Yatzar Etchem Badin"
+          },
+          "leaf": "berachot.asher-yatzar-etchem-badin",
+          "file": "berachot/asher-yatzar-etchem-badin.json"
+        },
+        {
+          "title": {
+            "he": "תפילת הדרך",
+            "en": "Tefillat HaDerech"
+          },
+          "leaf": "berachot.tefillat-haderech",
+          "file": "berachot/tefillat-haderech.json"
+        },
+        {
+          "title": {
+            "he": "הביננו",
+            "en": "Havinenu"
+          },
+          "leaf": "berachot.havinenu",
+          "file": "berachot/havinenu.json"
+        }
+      ]
+    },
+    {
+      "title": {
+        "he": "קדיש",
+        "en": "Kaddish"
+      },
+      "children": [
+        {
+          "title": {
+            "he": "חצי קדיש",
+            "en": "Half Kaddish"
+          },
+          "leaf": "kaddish.half-kaddish",
+          "file": "kaddish/half-kaddish.json"
+        },
+        {
+          "title": {
+            "he": "קדיש יתום",
+            "en": "Mourner's Kaddish"
+          },
+          "leaf": "kaddish.mourners-kaddish",
+          "file": "kaddish/mourners-kaddish.json"
+        },
+        {
+          "title": {
+            "he": "קדיש שלם",
+            "en": "Kaddish Shalem"
+          },
+          "leaf": "kaddish.kaddish-shalem",
+          "file": "kaddish/kaddish-shalem.json"
+        },
+        {
+          "title": {
+            "he": "קדיש דרבנן",
+            "en": "Kaddish d'Rabbanan"
+          },
+          "leaf": "kaddish.kaddish-drabbanan",
+          "file": "kaddish/kaddish-drabbanan.json"
+        },
+        {
+          "title": {
+            "he": "קדיש דאתחדתא",
+            "en": "Kaddish achar HaKevura"
+          },
+          "leaf": "kaddish.kaddish-achar-hakevura",
+          "file": "kaddish/kaddish-achar-hakevura.json"
+        },
+        {
+          "title": {
+            "he": "קדיש אחר השלמת מסכת",
+            "en": "Kaddish achar Hashlamat Meschet"
+          },
+          "leaf": "kaddish.kaddish-achar-hashlamat-meschet",
+          "file": "kaddish/kaddish-achar-hashlamat-meschet.json"
+        }
+      ]
+    }
+  ]
+}

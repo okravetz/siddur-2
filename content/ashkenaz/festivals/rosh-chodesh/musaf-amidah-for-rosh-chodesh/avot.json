@@ -1,0 +1,13 @@
+{
+  "id": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.avot",
+  "title": {"he":"אבות","en":"Avot"},
+  "source": {"ref":"Siddur Ashkenaz, Festivals, Rosh Chodesh, Musaf Amidah for Rosh Chodesh, Avot","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"}},
+  "segments": [
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.avot.1","he":"כִּי שֵׁם יְהֹוָה אֶקְרָא הָבוּ גֹֽדֶל לֵאלֹהֵֽינוּ:","en":"","src":0},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.avot.2","he":"אֲדנָי, שְׂפָתַי תִּפְתָּח. וּפִי יַגִּיד תְּהִלָּתֶךָ:","en":"","src":1},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.avot.3","he":"בָּרוּךְ אַתָּה ה', אֱלהֵינוּ וֵאלהֵי אֲבותֵינוּ, אֱלהֵי אַבְרָהָם. אֱלהֵי יִצְחָק וֵאלהֵי יַעֲקב. הָאֵל הַגָּדול הַגִּבּור וְהַנּורָא. אֵל עֶלְיון. גּומֵל חֲסָדִים טובִים. קונֵה הַכּל וְזוכֵר חַסְדֵי אָבות. וּמֵבִיא גּואֵל לִבְנֵי בְנֵיהֶם לְמַעַן שְׁמו בְּאַהֲבָה:","en":"","src":2},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.avot.4","he":"מֶלֶךְ עוזֵר וּמושִׁיעַ וּמָגֵן:","en":"","src":3},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.avot.5","he":"בָּרוּךְ אַתָּה ה'","en":"","src":4},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.avot.6","he":"מָגֵן אַבְרָהָם:","en":"","src":5}
+  ]
+}

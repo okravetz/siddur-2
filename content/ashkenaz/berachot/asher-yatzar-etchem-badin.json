@@ -1,0 +1,8 @@
+{
+  "id": "berachot.asher-yatzar-etchem-badin",
+  "title": {"he":"מחיה המתים","en":"Asher Yatzar Etchem Badin"},
+  "source": {"ref":"Siddur Ashkenaz, Berachot, Asher Yatzar Etchem Badin","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"}},
+  "segments": [
+    {"id":"berachot.asher-yatzar-etchem-badin.1","he":"ברוך אתה יי אלהינו מלך העולם, אשר יצר אתכם בדין, וזן וכלכל אתכם בדין, והמית אתכם בדין, ויודע מספר כלכם בדין, והוא עתיד להחיותכם ולקים אתכם בדין. ברוך אתה ד', מחיה המתים.","en":"","src":0}
+  ]
+}

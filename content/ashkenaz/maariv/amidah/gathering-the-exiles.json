@@ -1,0 +1,8 @@
+{
+  "id": "maariv.amidah.gathering-the-exiles",
+  "title": {"he":"קיבוץ גלויות","en":"Gathering the Exiles"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Maariv, Amidah, Gathering the Exiles","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"maariv.amidah.gathering-the-exiles.1","he":"<b>תְּקַע</b> בְּשׁוֹפָר גָּדוֹל לְחֵרוּתֵֽנוּ וְשָׂא נֵס לְקַבֵּץ גָּלֻיּוֹתֵֽינוּ וְקַבְּצֵֽנוּ יַֽחַד מֵאַרְבַּע כַּנְפוֹת הָאָֽרֶץ: בָּרוּךְ אַתָּה יְהֹוָה מְקַבֵּץ נִדְחֵי עַמּוֹ יִשְׂרָאֵל:","en":"Sound the great <i>shofar</i> for our liberty,<sup>1</sup> and raise a banner to gather our exiles, and gather us together from the four corners of the earth. Blessed are You, Adonoy, Gatherer of the dispersed of His people Israel.","notes":["The following six benedictions, beginning with this one, are prayers for the restoration of the spiritual-national life of the Jewish People. This tenth benediction is an impassioned prayer for the fulfillment of the prophecy, “And it will come to pass on that day, the great Shofar will be sounded; and those who were lost in the land of Assyria shall come and those who were dispersed in the land of Egypt; and they will worship Adonoy on the Holy Mountain at Jerusalem (Isaiah 27:13).—<i>Avudraham</i>"],"src":0}
+  ]
+}

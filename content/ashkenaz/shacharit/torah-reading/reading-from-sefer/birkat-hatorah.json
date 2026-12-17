@@ -1,0 +1,15 @@
+{
+  "id": "shacharit.torah-reading.reading-from-sefer.birkat-hatorah",
+  "title": {"he":"ברכת התורה","en":"Birkat HaTorah"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat HaTorah","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"shacharit.torah-reading.reading-from-sefer.birkat-hatorah.1","he":"<small>כשקורין אותו לתורה יאמר זה:</small>","en":"<i>The Kohein<sup>1</sup> walks up to the Torah and says:</i>","notes":["The following blessings are recited by every person called to the Torah."],"src":0},
+    {"id":"shacharit.torah-reading.reading-from-sefer.birkat-hatorah.2","he":"בָּרְ֒כוּ אֶת יְהֹוָה הַמְּ֒בֹרָךְ:","en":"Blessed Adonoy, who is blessed.","src":1},
+    {"id":"shacharit.torah-reading.reading-from-sefer.birkat-hatorah.3","he":"<small>קהל ועולה:</small>","en":"<i>The Congregation responds and the Kohein repeats:</i>","src":2},
+    {"id":"shacharit.torah-reading.reading-from-sefer.birkat-hatorah.4","he":"בָּרוּךְ יְהֹוָה הַמְּ֒בֹרָךְ לְעוֹלָם וָעֶד:","en":"Blessed is Adonoy, Who is blessed, forever and ever.","src":3},
+    {"id":"shacharit.torah-reading.reading-from-sefer.birkat-hatorah.5","he":"<small>ויאמר העולה:</small>","en":"<i>The Kohein says:</i>","src":4},
+    {"id":"shacharit.torah-reading.reading-from-sefer.birkat-hatorah.6","he":"בָּרוּךְ אַתָּה יְהֹוָה אֱלֺהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר בָּֽחַר בָּֽנוּ מִכָּל הָעַמִּים וְנָֽתַן לָֽנוּ אֶת תּוֹרָתוֹ: בָּרוּךְ אַתָּה יְהֹוָה נוֹתֵן הַתּוֹרָה:","en":"Blessed are You, Adonoy our God, King of the Universe, Who chose us from among all the peoples and gave us His Torah. Blessed are You, Adonoy, Giver of the Torah.","src":5},
+    {"id":"shacharit.torah-reading.reading-from-sefer.birkat-hatorah.7","he":"<small>לאחר הקריאה מברך:</small>","en":"<i>After the Torah is read, the Kohein says:</i>","src":6},
+    {"id":"shacharit.torah-reading.reading-from-sefer.birkat-hatorah.8","he":"בָּרוּךְ אַתָּה יְהֹוָה אֱלֺהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר נָֽתַן לָֽנוּ תּוֹרַת אֱמֶת וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵֽנוּ: בָּרוּךְ אַתָּה יְהֹוָה נוֹתֵן הַתּוֹרָה:","en":"Blessed are You, Adonoy our God, King of the Universe Who gave us the Torah of truth, and implanted eternal life within us. Blessed are You, Adonoy, Giver of the Torah.","src":7}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "berachot.birkat-hanehenin.eating.barachot-rishonot",
+  "title": {"he":"ברכות ראשונות","en":"Barachot Rishonot"},
+  "source": {"ref":"Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Barachot Rishonot","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"}},
+  "segments": [
+    {"id":"berachot.birkat-hanehenin.eating.barachot-rishonot.1","he":"<small>לפני אכילת לחם נוטל את ידיו ואומר:</small><br>בָּרוּךְ אַתָּה יְ‑יָ אֱ‑לֹהֵינוּ מֶלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו, וְצִוָּנוּ עַל נְטִילַת יָדָים:","en":"","src":0},
+    {"id":"berachot.birkat-hanehenin.eating.barachot-rishonot.2","he":"<small>על הלחם מברך:</small><br>בָּרוּךְ אַתָּה יְ‑יָ אֱ‑לֹהֵינוּ מֶלֶךְ הָעוֹלָם הַמּוֹצִיא לֶחֶם מִן הָאָרֶץ:","en":"","src":1},
+    {"id":"berachot.birkat-hanehenin.eating.barachot-rishonot.3","he":"<small>על תבשיל מחמשת מיני דגן ועל מיני מאפה מברך:</small><br>בָּרוּךְ אַתָּה יְ‑יָ אֱ‑לֹהֵינוּ מֶלֶךְ הָעוֹלָם בּוֹרֵא מִינֵי מְזוֹנוֹת:","en":"","src":2},
+    {"id":"berachot.birkat-hanehenin.eating.barachot-rishonot.4","he":"<small>על היין מברך:</small><br>בָּרוּךְ אַתָּה יְ‑יָ אֱ‑לֹהֵינוּ מֶלֶךְ הָעוֹלָם בּוֹרֵא פְּרִי הַגָּפֶן:","en":"","src":3},
+    {"id":"berachot.birkat-hanehenin.eating.barachot-rishonot.5","he":"<small>על כל פרי העץ מברך:</small><br>בָּרוּךְ אַתָּה יְ‑יָ אֱ‑לֹהֵינוּ מֶלֶךְ הָעוֹלָם בּוֹרֵא פְּרִי הָעֵץ:","en":"","src":4},
+    {"id":"berachot.birkat-hanehenin.eating.barachot-rishonot.6","he":"<small>על פרי האדמה מברך:</small><br>בָּרוּךְ אַתָּה יְ‑יָ אֱ‑לֹהֵינוּ מֶלֶךְ הָעוֹלָם בּוֹרֵא פְּרִי הָאֲדָמָה:","en":"","src":5},
+    {"id":"berachot.birkat-hanehenin.eating.barachot-rishonot.7","he":"<small>על בשר ודגים. חלב וביצה וגבינה. כמהין ופטריות וכדומה. גם על המשקים חוץ מיין אומר:</small><br>בָּרוּךְ אַתָּה יְ‑יָ אֱ‑לֹהֵינוּ מֶלֶךְ הָעוֹלָם שֶׁהַכֹּל נִהְיָה בִּדְבָרוֹ:","en":"","src":6}
+  ]
+}

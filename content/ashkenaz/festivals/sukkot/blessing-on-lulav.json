@@ -1,0 +1,10 @@
+{
+  "id": "festivals.sukkot.blessing-on-lulav",
+  "title": {"he":"נטילת לולב","en":"Blessing on Lulav"},
+  "source": {"ref":"Siddur Ashkenaz, Festivals, Sukkot, Blessing on Lulav","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"},"en":{"versionTitle":"Sefaria Community Translation","license":"CC0"}},
+  "segments": [
+    {"id":"festivals.sukkot.blessing-on-lulav.1","he":"בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוׂתָיו, וְצִוָּנוּ עַל נְטִילַת לוּלָב:","en":"Blessed are You, Lord our God, King of the Universe, who has sanctified us with His commandments and has commanded us about holding the lulav.","src":0},
+    {"id":"festivals.sukkot.blessing-on-lulav.2","he":"בפעם הראשון שמברך על הלולב מברך גם שהחיינו:","en":"<i>The first time during Sukkot that one makes a blessing on the lulav, one should also bless the following blessing:</i>","src":1},
+    {"id":"festivals.sukkot.blessing-on-lulav.3","he":"בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, שֶׁהֶחֱיָנוּ וְקִיְּמָנוּ וְהִגִּיעָנוּ לַזְמַן הַזֶּה:","en":"Blessed are You, Lord our God, King of the universe, who has granted us life and sustenance and permitted us to reach this season.","src":2}
+  ]
+}

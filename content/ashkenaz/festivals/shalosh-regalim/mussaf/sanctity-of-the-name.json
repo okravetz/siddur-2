@@ -1,0 +1,10 @@
+{
+  "id": "festivals.shalosh-regalim.mussaf.sanctity-of-the-name",
+  "title": {"he":"קדושת השם","en":"Sanctity of the Name"},
+  "source": {"ref":"Siddur Ashkenaz, Festivals, Shalosh Regalim, Mussaf, Sanctity of the Name","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"}},
+  "segments": [
+    {"id":"festivals.shalosh-regalim.mussaf.sanctity-of-the-name.1","he":"אַתָּה קָדושׁ וְשִׁמְךָ קָדושׁ. וּקְדושִׁים בְּכָל יום יְהַלְלוּךָ סֶּלָה:","en":"","src":0},
+    {"id":"festivals.shalosh-regalim.mussaf.sanctity-of-the-name.2","he":"כִּי אֵל מֶלֶךְ גָּדול וְקָדושׁ אָתָּה:","en":"","src":1},
+    {"id":"festivals.shalosh-regalim.mussaf.sanctity-of-the-name.3","he":"בָּרוּךְ אַתָּה ה' הָאֵל הַקָּדושׁ:","en":"","src":2}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "festivals.shalosh-regalim.mussaf.peace",
+  "title": {"he":"ברכת שלום","en":"Peace"},
+  "source": {"ref":"Siddur Ashkenaz, Festivals, Shalosh Regalim, Mussaf, Peace","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"}},
+  "segments": [
+    {"id":"festivals.shalosh-regalim.mussaf.peace.1","he":"שים שָׁלום טובָה וּבְרָכָה. חֵן וָחֶסֶד וְרַחֲמִים עָלֵינוּ וְעַל כָּל יִשרָאֵל עַמֶּךָ. בָּרְכֵנוּ אָבִינוּ כֻּלָּנוּ כְּאֶחָד יַחַד בְּאור פָּנֶיךָ. כִּי בְאור פָּנֶיךָ נָתַתָּ לָּנוּ ה' אֱלהֵינוּ תּורַת חַיִּים וְאַהֲבַת חֶסֶד. וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלום. וְטוב בְּעֵינֶיךָ לְבָרֵךְ אֶת כָּל עַמְּךָ יִשרָאֵל בְּכָל עֵת וּבְכָל שָׁעָה בִּשְׁלומֶךָ:","en":"","src":0},
+    {"id":"festivals.shalosh-regalim.mussaf.peace.2","he":"בָּרוּךְ אַתָּה ה'. הַמְבָרֵךְ אֶת עַמּו יִשרָאֵל בַּשָּׁלום:","en":"","src":1},
+    {"id":"festivals.shalosh-regalim.mussaf.peace.3","he":"יִהְיוּ לְרָצון אִמְרֵי פִי וְהֶגְיון לִבִּי לְפָנֶיךָ. ה' צוּרִי וְגואֲלִי:","en":"","src":2}
+  ]
+}

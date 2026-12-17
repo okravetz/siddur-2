@@ -1,0 +1,8 @@
+{
+  "id": "shacharit.preparatory-prayers.elokai-neshama",
+  "title": {"he":"אלהי נשמה","en":"Elokai Neshama"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"shacharit.preparatory-prayers.elokai-neshama.1","he":"<b>אֱלֹהַי</b> נְשָׁמָה שֶׁנָּתַֽתָּ בִּי טְהוֹרָה הִיא אַתָּה בְרָאתָהּ אַתָּה יְצַרְתָּהּ אַתָּה נְפַחְתָּהּ בִּי וְאַתָּה מְשַׁמְּ֒רָהּ בְּקִרְבִּי וְאַתָּה עָתִיד לִטְּ֒לָהּ מִמֶּֽנִּי וּלְהַחֲזִירָהּ בִּי לֶעָתִיד לָבֹא, כָּל זְמַן שֶׁהַנְּ֒שָׁמָה בְקִרְבִּי מוֹדֶה אֲנִי לְפָנֶֽיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי רִבּוֹן כָּל הַמַּעֲשִׂים אֲדוֹן כָּל הַנְּ֒שָׁמוֹת: בָּרוּךְ אַתָּה יְהֹוָה הַמַּחֲזִיר נְשָׁמוֹת לִפְגָרִים מֵתִים:","en":"My God! the soul which You bestowed in me is pure; You created it, You formed it, You breathed it into me and You preserve it within me. You will eventually take it from me, and restore it in me in the time to come.<sup>1</sup> So long as the soul is within me I give thanks to You, Adonoy my God,<sup>2</sup> and God of my fathers, Lord of all creatures, Master of all souls. Blessed are You, Adonoy, Who restores souls to dead bodies.<sup>3</sup>","notes":["This statement refers to the time when the dead will be resurrected.","Thus it is said, “I will praise Adonoy with my life, I will sing to my God with my being” (Psalms 146:2).","This is a reference to God’s restoring of the soul each morning following its departure while the person sleeps."],"src":0}
+  ]
+}

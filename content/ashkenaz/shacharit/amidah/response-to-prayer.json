@@ -1,0 +1,8 @@
+{
+  "id": "shacharit.amidah.response-to-prayer",
+  "title": {"he":"שומע תפילה","en":"Response to Prayer"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Shacharit, Amidah, Response to Prayer","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"shacharit.amidah.response-to-prayer.1","he":"<b>שְׁמַע קוֹלֵֽנוּ</b> יְהֹוָה אֱלֹהֵֽינוּ חוּס וְרַחֵם עָלֵֽינוּ וְקַבֵּל בְּרַחֲמִים וּבְרָצוֹן אֶת־תְּפִלָּתֵֽנוּ כִּי אֵל שׁוֹמֵֽעַ תְּפִלּוֹת וְתַחֲנוּנִים אָֽתָּה וּמִלְּ֒פָנֶֽיךָ מַלְכֵּֽנוּ רֵיקָם אַל־תְּשִׁיבֵֽנוּ כִּי אַתָּה שׁוֹמֵֽעַ תְּפִלַּת עַמְּ֒ךָ יִשְׂרָאֵל בְּרַחֲמִים: בָּרוּךְ אַתָּה יְהֹוָה שׁוֹמֵֽעַ תְּפִלָּה:","en":"Hear our voice, Adonoy, our God;<sup>1</sup> spare us and have compassion on us, and accept our prayers compassionately and willingly, for You are Almighty Who hears prayers and supplications; and do not turn us away empty-handed from Your Presence, our King,<sup>2</sup> for You hear the prayers of Your people, Israel, with compassion. Blessed are You, Adonoy, Who hears prayers.","notes":["The last of the intermediate benedictions petitions God to answer all our preceding prayers.","At this point, the worshiper may add any private petition, and ask God’s help for himself, for his household, or for his community."],"src":0}
+  ]
+}

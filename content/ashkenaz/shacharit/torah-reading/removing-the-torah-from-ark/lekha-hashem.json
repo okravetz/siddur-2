@@ -1,0 +1,10 @@
+{
+  "id": "shacharit.torah-reading.removing-the-torah-from-ark.lekha-hashem",
+  "title": {"he":"לך השם","en":"Lekha Hashem"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Lekha Hashem","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"shacharit.torah-reading.removing-the-torah-from-ark.lekha-hashem.1","he":"<small>שליח ציבור:</small>","en":"<i>The Chazzan says:</i>","src":0},
+    {"id":"shacharit.torah-reading.removing-the-torah-from-ark.lekha-hashem.2","he":"<b>גַּדְּ֒לוּ לַיהוָֹה אִתִּי וּנְרוֹמְ֒מָה שְׁמוֹ יַחְדָּו:</b>","en":"<b>Declare the greatness of Adonoy, with me. and let us exalt His Name together.</b>","src":1},
+    {"id":"shacharit.torah-reading.removing-the-torah-from-ark.lekha-hashem.3","he":"<small>והקהל עונים:</small> לְךָ יְהֹוָה הַגְּ֒דֻלָּה וְהַגְּ֒בוּרָה וְהַתִּפְאֶֽרֶת וְהַנֵּֽצַח וְהַהוֹד כִּי כֹל בַּשָּׁמַֽיִם וּבָאָֽרֶץ לְךָ יְהֹוָה הַמַּמְלָכָה וְהַמִּתְנַשֵּׂא לְכֹל לְרֹאשׁ: רוֹמְ֒מוּ יְהֹוָה אֱלֺהֵֽינוּ וְהִשְׁתַּחֲווּ לַהֲדֹם רַגְלָיו קָדוֹשׁ הוּא: רוֹמְ֒מוּ יְהֹוָה אֱלֺהֵֽינוּ וְהִשְׁתַּחֲווּ לְהַר קָדְשׁוֹ כִּי קָדוֹשׁ יְהֹוָה אֱלֺהֵֽינוּ:","en":"<i>The Congregation responds:</i> Yours, Adonoy, is the greatness, the might, the glory, the victory, and the beauty, for everything in heaven and on earth [is Yours]; Yours, Adonoy, is the kingdom, and You are uplifted over all rulers. Exalt Adonoy, our God, and prostrate yourselves at His footstool, Holy is He. Exalt Adonoy, Our God, and prostrate yourselves at His holy mountain for Adonoy, our God, is holy.","src":2}
+  ]
+}

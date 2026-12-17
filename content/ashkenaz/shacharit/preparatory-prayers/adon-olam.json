@@ -1,0 +1,17 @@
+{
+  "id": "shacharit.preparatory-prayers.adon-olam",
+  "title": {"he":"אדון עולם","en":"Adon Olam"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"shacharit.preparatory-prayers.adon-olam.1","he":"<b>אֲדוֹן עוֹלָם</b> אֲשֶׁר מָלַךְ, בְּטֶֽרֶם כָּל יְצִיר נִבְרָא:","en":"Master of the Universe Who reigned before any creature was created.","src":0},
+    {"id":"shacharit.preparatory-prayers.adon-olam.2","he":"לְעֵת נַעֲשָׂה בְחֶפְצוֹ כֹּל, אֲזַי מֶֽלֶךְ שְׁמוֹ נִקְרָא:","en":"At the time when all was made by His will, then was His Name proclaimed King.","src":1},
+    {"id":"shacharit.preparatory-prayers.adon-olam.3","he":"וְאַחֲרֵי כִּכְלוֹת הַכֹּל, לְבַדּוֹ יִמְלֹךְ נוֹרָא:","en":"And after all things shall cease to be the Awesome One will reign alone.","src":2},
+    {"id":"shacharit.preparatory-prayers.adon-olam.4","he":"וְהוּא הָיָה וְהוּא הֹוֶה, וְהוּא יִהְיֶה בְּתִפְאָרָה:","en":"He was, He is, and He shall be in glory.","src":3},
+    {"id":"shacharit.preparatory-prayers.adon-olam.5","he":"וְהוּא אֶחָד וְאֵין שֵׁנִי, לְהַמְשִׁיל לוֹ לְהַחְבִּֽירָה:","en":"He is One, and there is no second to compare to Him, to associate [with Him].","src":4},
+    {"id":"shacharit.preparatory-prayers.adon-olam.6","he":"בְּלִי רֵאשִׁית בְּלִי תַכְלִית, וְלוֹ הָעֹז וְהַמִּשְׂרָה:","en":"Without beginning, without end, power and dominion are His.","src":5},
+    {"id":"shacharit.preparatory-prayers.adon-olam.7","he":"וְהוּא אֵלִי וְחַי גּוֹאֲלִי, וְצוּר חֶבְלִי בְּעֵת צָרָה:","en":"He is my God and my ever-living Redeemer, the Rock of my destiny on the day of distress.","src":6},
+    {"id":"shacharit.preparatory-prayers.adon-olam.8","he":"וְהוּא נִסִּי וּמָנוֹס לִי, מְנָת כּוֹסִי בְּיוֹם אֶקְרָא:","en":"He is my flag<sup>1</sup> and my refuge; He is the portion of my cup on the day I call.<sup>2</sup>","notes":["It is to Him that I rally and through Him that I am identified.—<i>Etz Yosef</i>","He answers me."],"src":7},
+    {"id":"shacharit.preparatory-prayers.adon-olam.9","he":"בְּיָדוֹ אַפְקִיד רוּחִי, בְּעֵת אִישַׁן וְאָעִֽירָה:","en":"Into His hand I entrust my spirit [both] when I sleep and when I awaken.","src":8},
+    {"id":"shacharit.preparatory-prayers.adon-olam.10","he":"וְעִם רוּחִי גְּוִיָּתִי, יְהֹוָה לִי וְלֹא אִירָא:","en":"And with my spirit my body [too], Adonoy is with me, I shall not fear.","src":9}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "berachot.havinenu",
+  "title": {"he":"הביננו","en":"Havinenu"},
+  "source": {"ref":"Siddur Ashkenaz, Berachot, Havinenu","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"},"en":{"versionTitle":"Sefaria Community Translation","license":"CC0"}},
+  "segments": [
+    {"id":"berachot.havinenu.1","he":"הֲבִינֵנוּ ה' אֱ-לֹהֵינו ּלָדַעַת דְּרָכֶיךָ,","en":"(recite first three blessings of Amidah first, then say:) Grant us, Lord our God,  understanding to know Thy ways,","src":0},
+    {"id":"berachot.havinenu.2","he":"וּמוֹל אֶת לְבָבֵנוּ לְיִרְאָתֶךָ,","en":"and open our hearts to Thy awe,","src":1},
+    {"id":"berachot.havinenu.3","he":"וְתִסְלַח לָנוּ לִהְיוֹת גְּאוּלִים,","en":"and forgive us, so that we may be redeemed,","src":2},
+    {"id":"berachot.havinenu.4","he":"וְרַחֲקֵנוּ מִמַּכְאוֹב,","en":"and keep us far away from pain,","src":3},
+    {"id":"berachot.havinenu.5","he":"וְדַשְּׁנֵנוּ בִּנְאוֹת אַרְצֶךָ,","en":"and satisfy us with the pleasant produce of Thy earth,","src":4},
+    {"id":"berachot.havinenu.6","he":"וּנְפוּצוֹתֵינוּ מֵאַרְבַּע תְּקַבֵּץ,","en":"and gather our dispersed from the four (corners of the earth),","src":5},
+    {"id":"berachot.havinenu.7","he":"וְהַתּוֹעִים עַל דַּעְתְּךָ יִשָׁפֵטוּ,","en":"judge those who stray from Thy opinion,","src":6},
+    {"id":"berachot.havinenu.8","he":"וְעַל הַרְשָׁעִים תָּנִיף יָדֶךָ,","en":"and may Thy Hand be upon the wicked to humble them,","src":7},
+    {"id":"berachot.havinenu.9","he":"וְיִשְׂמְחוּ צַדִיקִים בְּבִנְיַן עִירֶךָ","en":"and may the righteous rejoice over the rebuilding of Thy City","src":8},
+    {"id":"berachot.havinenu.10","he":"וּבְתִקוּן הֵיכָלֶךָ,","en":"and in the restoration of Thy Temple,","src":9},
+    {"id":"berachot.havinenu.11","he":"וּבִצְמִיחַת קֶרֶן לְדָוִד עַבְדֶּךָ","en":"and in the flowering pride of David Thy servant,","src":10},
+    {"id":"berachot.havinenu.12","he":"וּבְעֲרִיכַת נֵר לְבֶן־יִשַׁי מְשִׁיחֶךָ.","en":"and in the preparation of a lamp for the son of Jesse, Thy anointed Messiah,","src":11},
+    {"id":"berachot.havinenu.13","he":"טֶרֶם נִקְרָא אַתָּה תַעֲנֶה.","en":"before we call, may You answer,","src":12},
+    {"id":"berachot.havinenu.14","he":"בָּרוּךְ אַתָּה ה', שׁוֹמֵעַ תְּפִילָּה.","en":"Blessed art Thou, O Lord, Who hears prayer. (Continue with last three blessings of Amidah)","src":13}
+  ]
+}

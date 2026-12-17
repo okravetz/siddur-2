@@ -1,0 +1,24 @@
+{
+  "id": "festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah",
+  "title": {"he":"מודים","en":"Hodayah"},
+  "source": {"ref":"Siddur Ashkenaz, Festivals, Rosh Chodesh, Musaf Amidah for Rosh Chodesh, Hodayah","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"}},
+  "segments": [
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah.1","he":"מודִים אֲנַחְנוּ לָךְ. שָׁאַתָּה הוּא ה' אֱלהֵינוּ וֵאלהֵי אֲבותֵינוּ לְעולָם וָעֶד. צוּר חַיֵּינוּ. מָגֵן יִשְׁעֵנוּ אַתָּה הוּא לְדור וָדור:","en":"","src":0},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah.2","he":"נודֶה לְּךָ וּנְסַפֵּר תְּהִלָּתֶךָ עַל חַיֵּינוּ הַמְּסוּרִים בְּיָדֶךָ. וְעַל נִשְׁמותֵינוּ הַפְּקוּדות לָךְ. וְעַל נִסֶּיךָ שֶׁבְּכָל יום עִמָּנוּ. וְעַל נִפְלְאותֶיךָ וְטובותֶיךָ שֶׁבְּכָל עֵת. עֶרֶב וָבקֶר וְצָהֳרָיִם:","en":"","src":1},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah.3","he":"הַטּוב כִּי לא כָלוּ רַחֲמֶיךָ. וְהַמְרַחֵם כִּי לא תַמּוּ חֲסָדֶיךָ. מֵעולָם קִוִּינוּ לָךְ:","en":"","src":2},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah.4","he":"","en":"","src":3},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah.5","he":"מודים דרבנן:","en":"","src":4},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah.6","he":"מודִים אֲנַחְנוּ לָךְ. שָׁאַתָּה הוּא ה' אֱלהֵינוּ וֵאלהֵי אֲבותֵינוּ. אֱלהֵי כָל בָּשר. יוצְרֵנוּ יוצֵר בְּרֵאשִׁית. בְּרָכות וְהודָאות לְשִׁמְךָ הַגָּדול וְהַקָּדושׁ. עַל שֶׁהֶחֱיִיתָנוּ וְקִיַּמְתָּנוּ. כֵּן תְּחַיֵּנוּ וּתְקַיְּמֵנוּ. וְתֶאֱסוף גָּלֻיּותֵינוּ לְחַצְרות קָדְשֶׁךָ. לִשְׁמור חֻקֶּיךָ. וְלַעֲשות רְצונֶךָ. וּלְעָבְדְךָ בְּלֵבָב שָׁלֵם. עַל שֶׁאֲנַחְנוּ מודִים לָךְ. בָּרוּךְ אֵל הַהודָאות:","en":"","src":5},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah.7","he":"","en":"","src":6},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah.8","he":"בחנוכה אומרים זה:","en":"","src":7},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah.9","he":"עַל הַנִּסִּים וְעַל הַפֻּרְקָן וְעַל הַגְּבוּרות וְעַל הַתְּשׁוּעות וְעַל הַמִּלְחָמות שֶׁעָשיתָ לַאֲבותֵינוּ בַּיָּמִים הָהֵם בִּזְּמַן הַזֶּה:","en":"","src":8},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah.10","he":"לחנוכה:","en":"","src":9},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah.11","he":"בִּימֵי מַתִּתְיָהוּ בֶּן יוחָנָן כּהֵן גָּדול חַשְׁמונַאִי וּבָנָיו. כְּשֶׁעָמְדָה מַלְכוּת יָוָן הָרְשָׁעָה עַל עַמְּךָ יִשרָאֵל לְהַשְׁכִּיחָם תּורָתֶךָ וּלְהַעֲבִירָם מֵחֻקֵּי רְצונֶךָ:","en":"","src":10},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah.12","he":"וְאַתָּה בְּרַחֲמֶיךָ הָרַבִּים עָמַדְתָּ לָהֶם בְּעֵת צָרָתָם. רַבְתָּ אֶת רִיבָם. דַנְתָּ אֶת דִּינָם. נָקַמְתָּ אֶת נִקְמָתָם. מָסַרְתָּ גִבּורִים בְּיַד חַלָּשִׁים. וְרַבִּים בְּיַד מְעַטִּים. וּטְמֵאִים בְּיַד טְהורִים. וּרְשָׁעִים בְּיַד צַדִּיקִים. וְזֵדִים בְּיַד עוסְקֵי תורָתֶךָ. וּלְךָ עָשיתָ שֵׁם גָּדול וְקָדושׁ בְּעולָמֶךָ. וּלְעַמְּךָ יִשרָאֵל עָשיתָ תְּשׁוּעָה גְדולָה וּפֻרְקָן כְּהַיּום הַזֶּה:","en":"","src":11},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah.13","he":"וְאַחַר כֵּן בָּאוּ בָנֶיךָ לִדְבִיר בֵּיתֶךָ. וּפִנּוּ אֶת הֵיכָלֶךָ. וְטִהֲרוּ אֶת מִקְדָּשֶׁךָ. וְהִדְלִיקוּ נֵרות בְּחַצְרות קָדְשֶׁךָ. וְקָבְעוּ שְׁמונַת יְמֵי חֲנֻכָּה אֵלּוּ. לְהודות וּלְהַלֵּל לְשִׁמְךָ הַגָּדול:","en":"","src":12},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah.14","he":"","en":"","src":13},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah.15","he":"וְעַל כֻּלָּם יִתְבָּרַךְ וְיִתְרומַם שִׁמְךָ מַלְכֵּנוּ תָּמִיד לְעולָם וָעֶד:","en":"","src":14},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah.16","he":"וְכל הַחַיִּים יודוּךָ סֶּלָה. וִיהַלְלוּ אֶת שִׁמְךָ בֶּאֱמֶת הָאֵל יְשׁוּעָתֵנוּ וְעֶזְרָתֵנוּ סֶלָה:","en":"","src":15},
+    {"id":"festivals.rosh-chodesh.musaf-amidah-for-rosh-chodesh.hodayah.17","he":"בָּרוּךְ אַתָּה ה'. הַטּוב שִׁמְךָ וּלְךָ נָאֶה לְהודות:","en":"","src":16}
+  ]
+}

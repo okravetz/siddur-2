@@ -1,0 +1,11 @@
+{
+  "id": "shacharit.concluding-prayers.korbanot-israel.barchu",
+  "title": {"he":"ברכו","en":"Barchu"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Korbanot (Israel), Barchu","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"shacharit.concluding-prayers.korbanot-israel.barchu.1","he":"<small>ואומר שליח צבור:</small>","en":"<i>The Chazzan says:</i>","src":0},
+    {"id":"shacharit.concluding-prayers.korbanot-israel.barchu.2","he":"<b>בָּרְ֒כוּ אֶת יְהֹוָה הַמְּ֒בֹרָךְ:</b>","en":"<b>Bless Adonoy Who is blessed.</b>","src":1},
+    {"id":"shacharit.concluding-prayers.korbanot-israel.barchu.3","he":"<small>ועונין הקהל:</small>","en":"<i>The Congregation responds and the Chazzan repeats:</i>","src":2},
+    {"id":"shacharit.concluding-prayers.korbanot-israel.barchu.4","he":"<b>בָּרוּךְ</b> יְהֹוָה הַמְּ֒בֹרָךְ לְעוֹלָם וָעֶד:","en":"Blessed is Adonoy, Who is blessed forever and ever.","src":3}
+  ]
+}

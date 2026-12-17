@@ -1,0 +1,8 @@
+{
+  "id": "festivals.rosh-chodesh.hallel.berakhah-before-the-hallel",
+  "title": {"he":"ברכת הלל","en":"Berakhah before the Hallel"},
+  "source": {"ref":"Siddur Ashkenaz, Festivals, Rosh Chodesh, Hallel, Berakhah before the Hallel","he":{"versionTitle":"Daat Siddur Ashkenaz","license":"Public Domain"}},
+  "segments": [
+    {"id":"festivals.rosh-chodesh.hallel.berakhah-before-the-hallel.1","he":"בָּרוּךְ אַתָּה ה' אֱלהֵינוּ מֶלֶךְ הָעולָם. אֲשֶׁר קִדְּשָׁנוּ בְּמִצְותָיו וְצִוָּנוּ לִקְרא אֶת הַהַלֵּל:","en":"","src":0}
+  ]
+}

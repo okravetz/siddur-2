@@ -1,0 +1,9 @@
+{
+  "id": "shacharit.preparatory-prayers.tzitzit",
+  "title": {"he":"ציצית","en":"Tzitzit"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"shacharit.preparatory-prayers.tzitzit.1","he":"<b>בָּרוּךְ</b> אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָֽׁנוּ בְּמִצְוֹתָיו וְצִוָּֽנוּ עַל־מִצְוַת צִיצִת:","en":"Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the commandment of <i>tsitsit.</i>","src":0},
+    {"id":"shacharit.preparatory-prayers.tzitzit.2","he":"<b>יְהִי רָצוֹן</b> מִלְּ֒פָנֶיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי שֶׁתְּ֒הֵא חֲשׁוּבָה מִצְוַת צִיצִית לְפָנֶֽיךָ כְּאִלּוּ קִיַּמְתִּֽיהָ בְּכָל פְּרָטֶֽיהָ וְדִקְדּוּקֶֽיהָ וְכַוָּנוֹתֶֽיהָ וְתַרְיַ\"ג מִצְווֹת הַתְּ֒לוּיוֹת בָּהּ, אָמֵן סֶלָה:","en":"May it be Your will Adonoy, my God, and God of my fathers, to consider [my fulfillment of] the <i>mitzva</i> of <i>tzitzis</i> before You as though I had fulfilled it in every detail, accurately and with full intent, and the 613<sup>1</sup> commandments that depend on it. Amein, Selah.","notes":["The numerical value of the word צִיצִית is 600 which, with the 8 threads and 5 knots of the צִיצִית itself, makes 613, the exact number of the <i>mitzvos</i> of the Torah. This symbolizes the Talmudic statement (Maseches Nedarim 25a) that the wearing of <i>tzitzis</i> equals the observance of the whole Torah."],"src":1}
+  ]
+}

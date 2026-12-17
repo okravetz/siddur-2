@@ -1,0 +1,10 @@
+{
+  "id": "shacharit.torah-reading.returning-sefer-to-aron.yehalelu",
+  "title": {"he":"יהללו","en":"Yehalelu"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Returning Sefer to Aron, Yehalelu","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"shacharit.torah-reading.returning-sefer-to-aron.yehalelu.1","he":"<small>בשני ובחמישי ושאר ימים שמוציאין ספר תורה אומרים יהללו כשמחזירים הס\"ת למקומו. ואומר החזן:</small>","en":"<i>On Mondays, Thursdays and other days when the Torah is read, as the Sefer Torah is returned to the Ark the Chazzan takes the Torah and says:</i>","src":0},
+    {"id":"shacharit.torah-reading.returning-sefer-to-aron.yehalelu.2","he":"<b>יְהַלְ֒לוּ אֶת־שֵׁם יְהֹוָה כִּי־נִשְׂגָּב שְׁמוֹ לְבַדּוֹ:</b>","en":"<b>They will praise the Name of Adonoy for His Name alone is exalted.</b>","src":1},
+    {"id":"shacharit.torah-reading.returning-sefer-to-aron.yehalelu.3","he":"<small>קהל:</small> <b>הוֹדוֹ</b> עַל־אֶֽרֶץ וְשָׁמָֽיִם: וַיָּֽרֶם קֶֽרֶן לְעַמּוֹ תְּהִלָּה לְכָל־חֲסִידָיו לִבְנֵי יִשְׂרָאֵל עַם קְרֹבוֹ הַלְ֒לוּיָהּ:","en":"<i>Chazzan and congregation:</i> His majesty is over the earth and the skies. He will raise the might of His people, [which is] praise for all His pious ones, for the children of Israel, the people near to Him. Praise God.","src":2}
+  ]
+}

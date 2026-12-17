@@ -1,0 +1,9 @@
+{
+  "id": "minchah.amida.redemption",
+  "title": {"he":"גאולה","en":"Redemption"},
+  "source": {"ref":"Siddur Ashkenaz, Weekday, Minchah, Amida, Redemption","he":{"versionTitle":"The Metsudah siddur, 1981","license":"CC-BY"},"en":{"versionTitle":"Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981","license":"CC-BY"}},
+  "segments": [
+    {"id":"minchah.amida.redemption.1","he":"<b>רְאֵה</b> בְעָנְיֵֽנוּ וְרִיבָה רִיבֵֽנוּ וּגְאָלֵֽנוּ מְהֵרָה לְמַֽעַן שְׁמֶֽךָ כִּי גּוֹאֵל חָזָק אָֽתָּה: בָּרוּךְ אַתָּה יְהֹוָה גּוֹאֵל יִשְׂרָאֵל:","en":"Look upon our affliction, and defend our cause: and redeem us speedily<sup>1</sup> for the sake of Your Name; because You are a Mighty Redeemer. Blessed are You, Adonoy, Redeemer of Israel.","notes":["As an outgrowth of our penitence and our forgiveness we pray that we may be deemed worthy of Divine redemption.—<i>Kuzari</i>"],"src":0},
+    {"id":"minchah.amida.redemption.2","he":"<small>(בתענית ציבור אומר כאן הש\"ץ <b>עֲנֵֽנוּ</b>)</small>","en":"<i>(On Fast Days, the Chazzan says “Answer us” and concludes, “Blessed are ... Who responds at times of trouble.”)</i>","src":1}
+  ]
+}
