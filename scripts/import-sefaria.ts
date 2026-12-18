@@ -143,6 +143,7 @@ function extractNotes(html: string): { text: string; notes: string[]; ok: boolea
 interface TocEntry {
   title: { he: string; en: string };
   leaf?: string; // leaf id
+  ref?: string; // Sefaria ref of the leaf
   file?: string; // path relative to outDir
   children?: TocEntry[];
 }
@@ -226,7 +227,7 @@ async function importLeaf(path: string[], node: IndexNode): Promise<TocEntry | n
       segments.map((s) => '    ' + JSON.stringify(s)).join(',\n') +
       '\n  ]\n}\n',
   );
-  return { title: leaf.title, leaf: leafId, file };
+  return { title: leaf.title, leaf: leafId, ref, file };
 }
 
 async function walk(node: IndexNode, path: string[]): Promise<TocEntry | null> {
@@ -263,7 +264,20 @@ async function main() {
   await rm(outDir, { recursive: true, force: true });
   let raw = 0;
   let all = '';
-  for (const [file, text] of [...files, ['manifest.json', JSON.stringify(manifest, null, 2) + '\n'] as const]) {
+  // Sefaria's table of contents for the whole book, so navigation works offline. Only the fields the app reads.
+  const pickIndex = (n: any): any => ({
+    ...(n.key ? { key: n.key } : {}),
+    ...(n.default ? { default: true } : {}),
+    titles: (n.titles ?? []).filter((t: any) => t.primary).map((t: any) => ({ text: t.text, lang: t.lang, primary: true })),
+    ...(n.nodes ? { nodes: n.nodes.map(pickIndex) } : {}),
+  });
+  const indexJson = JSON.stringify({ title: index.title, heTitle: index.heTitle, schema: pickIndex(index.schema) }) + '\n';
+
+  for (const [file, text] of [
+    ...files,
+    ['manifest.json', JSON.stringify(manifest, null, 2) + '\n'] as const,
+    ['index.json', indexJson] as const,
+  ]) {
     await mkdir(dirname(join(outDir, file)), { recursive: true });
     await writeFile(join(outDir, file), text);
     raw += Buffer.byteLength(text);
